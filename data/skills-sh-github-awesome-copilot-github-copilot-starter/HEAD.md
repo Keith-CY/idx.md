@@ -38,6 +38,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/github-copilot-starter
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-11-26T17:27:50.409Z
-content_sha256: 14c018af9c2614ccbc360c16055584e2ef3c71592b49580c284074eee63eca0a
+retrieved_at: 2026-11-30T19:50:50.565Z
+content_sha256: 00463e6701f6169fafc96083cbd927c7aaa6e3b9f5101c38174f618a849cbc80
 ---

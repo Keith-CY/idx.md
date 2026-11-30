@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp",
-  "generated_at": "2026-11-26T17:27:54.138Z",
+  "generated_at": "2026-11-30T19:50:57.939Z",
   "records": [
     {
       "id": "skills/skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp#head",
       "kind": "head",
       "path": "/data/skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp/HEAD.md",
-      "text": "title: skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp\nsummary: # MCP Bootstrap — Quick Reference Everything an agent needs to start calling the FlowStudio MCP server. ``` Endpoint: https://mcp.flowstudio.app/mcp Protocol: JSON-RPC 2.0 over HTTP POST Transport: Streamable HTTP — single POST per request, no SSE, no WebSocket Auth: x-api-key header with JWT token (NOT Bearer) ``` ## Required Headers ```\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/flowstudio-power-automate-mcp/references/MCP-BOOTSTRAP.md",
+      "text": "title: skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp\nsummary: # MCP Bootstrap — Quick Reference Everything an agent needs to start calling the FlowStudio MCP server. ``` Endpoint: https://mcp.flowstudio.app/mcp Protocol: JSON-RPC 2.0 over HTTP POST Transport: Streamable HTTP — single POST per request, no SSE, no WebSocket Auth: x-api-key header with your FlowStudio key (Authorization: Bearer <key> also works) ``` ## Required Headers ```\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/flowstudio-power-automate-mcp/references/MCP-BOOTSTRAP.md",
       "metadata": {
         "stable_id": "skills/skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp",
         "topic": "skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/flowstudio-power-automate-mcp/references/MCP-BOOTSTRAP.md",
-        "retrieved_at": "2026-11-26T17:27:54.138Z",
-        "content_sha256": "a0f100df8c50311819350c33b5880402332185ac7a480689236b5cf1231b64cf"
+        "retrieved_at": "2026-11-30T19:50:57.939Z",
+        "content_sha256": "295e7f28dc117500242cbe704756d8a6ab73e7e6e668544fd6620e13ea2c8a44"
       }
     }
   ]

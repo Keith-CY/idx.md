@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-github-awesome-copilot-winapp-cli",
-  "generated_at": "2026-11-26T17:27:50.131Z",
+  "generated_at": "2026-11-30T19:50:50.071Z",
   "records": [
     {
       "id": "skills/skills-sh-github-awesome-copilot-winapp-cli#head",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/microsoft/WinAppCli/main/docs/usage.md",
-        "retrieved_at": "2026-11-26T17:27:50.131Z",
-        "content_sha256": "ffcce3d1c1e02b040b5736476daa4995076815d1362ad1243f3a11c8839944ef"
+        "retrieved_at": "2026-11-30T19:50:50.071Z",
+        "content_sha256": "a27f5a22bfb37f9532c88dfaee74811fdc3a38e62adc7e5c5c3cc3caaa7445f9"
       }
     }
   ]
