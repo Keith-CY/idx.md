@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-mastra-ai-skills-mastra",
-  "generated_at": "2026-11-30T19:50:48.354Z",
+  "generated_at": "2026-12-02T03:47:44.251Z",
   "records": [
     {
       "id": "skills/skills-sh-mastra-ai-skills-mastra#head",
       "kind": "head",
       "path": "/data/skills-sh-mastra-ai-skills-mastra/HEAD.md",
-      "text": "title: skills-sh-mastra-ai-skills-mastra\nsummary: # Create Mastra Reference Complete guide for creating new Mastra projects. Includes both quickstart CLI method and detailed manual installation. **Official documentation: [mastra.ai/docs](https://mastra.ai/docs)** ## Get started Ask: **\"How would you like to create your Mastra project?\"** 1. **Quick Setup**: Copy and run: `npm create mastra@latest` 2. **Guided Setup**: I walk you through each step, you approve commands 3. **Automatic Setup**: I create everything, just give me your API key > **For AI agents:** The CLI is interactive. Use **Automatic Setup** to create files using the steps in \"Automatic Setup / Manual Installation\" below. ## Prerequisites\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/mastra-ai/skills/HEAD/skills/mastra/references/create-mastra.md",
+      "text": "title: skills-sh-mastra-ai-skills-mastra\nsummary: # Create Mastra Reference Complete guide for creating new Mastra projects. Includes both quickstart CLI method and detailed manual installation. **Official documentation: [mastra.ai/docs](https://mastra.ai/docs)** ## Get started Ask: **\"How would you like to create your Mastra project?\"** 1. **Quick Setup**: Copy and run: `npm create mastra@latest` 2. **Guided Setup**: I walk you through each step, you approve commands 3. **Automatic Setup**: I create everything; you add your API key to `.env` yourself (never paste it into the chat) > **For AI agents:** The CLI is interactive. Use **Automatic Setup** to create files using the steps in \"Automatic Setup / Manual Installation\" below. ## Prerequisites\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/mastra-ai/skills/HEAD/skills/mastra/references/create-mastra.md",
       "metadata": {
         "stable_id": "skills/skills-sh-mastra-ai-skills-mastra",
         "topic": "skills-sh-mastra-ai-skills-mastra",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/mastra-ai/skills/HEAD/skills/mastra/references/create-mastra.md",
-        "retrieved_at": "2026-11-30T19:50:48.354Z",
-        "content_sha256": "3cc7a4367f7bc9c010329fa15e506adf606fa290d16fac85b0ce9ea13a5b0277"
+        "retrieved_at": "2026-12-02T03:47:44.251Z",
+        "content_sha256": "bc47967140896889ecbc3f66425ebce21097f437d5843b098110bb5abd672162"
       }
     }
   ]

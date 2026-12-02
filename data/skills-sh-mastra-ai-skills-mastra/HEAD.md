@@ -18,7 +18,8 @@ summary: >-
 
   2. **Guided Setup**: I walk you through each step, you approve commands
 
-  3. **Automatic Setup**: I create everything, just give me your API key
+  3. **Automatic Setup**: I create everything; you add your API key to `.env`
+  yourself (never paste it into the chat)
 
   > **For AI agents:** The CLI is interactive. Use **Automatic Setup** to create
   files using the steps in "Automatic Setup / Manual Installation" below.
@@ -33,6 +34,6 @@ upstream_ref: https://skills.sh/mastra-ai/skills/mastra
 github_stars: 35
 github_forks: 3
 github_is_organization: true
-retrieved_at: 2026-11-30T19:50:48.354Z
-content_sha256: 3cc7a4367f7bc9c010329fa15e506adf606fa290d16fac85b0ce9ea13a5b0277
+retrieved_at: 2026-12-02T03:47:44.251Z
+content_sha256: bc47967140896889ecbc3f66425ebce21097f437d5843b098110bb5abd672162
 ---

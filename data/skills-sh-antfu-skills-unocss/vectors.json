@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-antfu-skills-unocss",
-  "generated_at": "2026-11-30T19:51:41.900Z",
+  "generated_at": "2026-12-02T03:48:05.345Z",
   "records": [
     {
       "id": "skills/skills-sh-antfu-skills-unocss#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/antfu/skills/HEAD/skills/unocss/references/core-config.md",
-        "retrieved_at": "2026-11-30T19:51:41.900Z",
+        "retrieved_at": "2026-12-02T03:48:05.345Z",
         "content_sha256": "3e8f96fafb6f1e64a6c81044d1bdc2f1ef70804baa6387ddfdc18352c6b92a25"
       }
     }

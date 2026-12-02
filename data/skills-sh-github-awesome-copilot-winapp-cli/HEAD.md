@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/winapp-cli
 github_stars: 932
 github_forks: 38
 github_is_organization: true
-retrieved_at: 2026-11-30T19:50:50.071Z
-content_sha256: a27f5a22bfb37f9532c88dfaee74811fdc3a38e62adc7e5c5c3cc3caaa7445f9
+retrieved_at: 2026-12-02T03:47:45.121Z
+content_sha256: ace8b738c00964cba3954d11fe9682096dcb38294130e544ebf515149147edd9
 ---

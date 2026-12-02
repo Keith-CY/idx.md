@@ -5,30 +5,33 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.332
+  ## 0.3.334
 
-  - Added `tool_result_meta[].rewritten_by_plugin`, set when a mod's
-  `session.append` hook changed a tool result
+  - Added `duration_ms` to `task_notification` for shell commands: how long the
+  command ran
 
-  - Added the `PreSkillShellCommand` hook event with its input and output types
+  - Added `consumer_terms_review_in_terminal` and `consumer_terms_accept_on_web`
+  to `startup_failure_reason`, for a start that ends because the updated
+  Consumer Terms wait for an answer
 
-  - Fixed auto mode missing mid-turn user messages where feature flags aren't
-  fetched, as on clouds or with telemetry off, from Opus 4.8 on. They count as
-  the user's: mark other text `isSynthetic: true`
+  - Added `old_cell_type` to `NotebookEdit` tool results for `replace` and
+  `delete` operations
 
-  - Changed `Query.setPermissionMode()` to resolve with `{ mode }`, the mode now
-  in effect, or `undefined`; code that holds its promise as `Promise<void>` no
-  longer compiles
+  - Added `tool_use_result` to a subagent's PushNotification result message, and
+  to its WebFetch result message when the fetch got no page
 
-  - Updated to parity with Claude Code v2.1.332
+  - Added `resume_target_not_found` to `startup_failure_reason`, for the result
+  Claude Code writes when `--resume` finds no conversation to load
 
-  ## 0.3.331
+  - Fixed `SYSTEM_PROMPT_DYNAMIC_BOUNDARY` being ignored on Bedrock, Agent
+  Platform, Foundry, gateways or with experimental betas off: the text above it
+  gets a cache breakpoint. The text sent is unchanged
 
-  - Added `sideload_flags_disabled` to `startup_failure_reason`, for a start
-  that managed `disableSideloadFlags` refuses over a flag or launch option
+  - Fixed the browser SDK's WebSocket transport leaving a pending write and a
+  connection behind when closed or aborted before it connected
 
-  - Added `processing_at` to `getCcrEvent()`, and fixed browser SDK `sse`
-  queries dropping the server's queued notices
+  - Fixed a tool call to an in-process MCP server ending early when the server
+  sent a request of its own with the same id
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -38,6 +41,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-11-30T19:51:31.374Z
-content_sha256: 11ef46252890750b64644ee7dcb48e8c51e2cc32b281e56ea2415a552dc57bdd
+retrieved_at: 2026-12-02T03:48:01.983Z
+content_sha256: ffaa7e2d1a0c4f6b302e9713550ed1f6e3efa21b6dbf6b89561727c2c716f220
 ---
