@@ -19,6 +19,6 @@ upstream_ref: https://github.com/openclaw/openclaw/blob/main/skills/gh-issues/SK
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-03T08:35:04.327Z
+retrieved_at: 2026-12-04T15:36:52.388Z
 content_sha256: 14531626d8196cb26baa8a9c5c3ea8ad941aae903ef8033c9225410ed1e37a3b
 ---

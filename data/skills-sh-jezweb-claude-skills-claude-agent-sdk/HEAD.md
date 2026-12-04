@@ -5,6 +5,20 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
+  ## 0.3.336
+
+  - Added `config` to `PermissionDecisionClassification`, so a host can report a
+  permission answer that it made without asking anyone
+
+  - Fixed SDK-hosted Remote Control sessions losing messages and tool results
+  when an upload was rejected: it is now sent again in smaller parts, leaving
+  out oversized content
+
+  - Fixed `query()` throwing only an exit code, without the error's text, when a
+  background agent reported back after a failed turn
+
+  - Updated to parity with Claude Code v2.1.336
+
   ## 0.3.335
 
   - Added the `Interrupt` hook event and `InterruptHookInput` type
@@ -15,20 +29,6 @@ summary: >-
 
   - Changed the Agent tool's `tool_use_result` so `content` no longer opens with
   the list of tools a subagent called
-
-  - Changed Read's PDF page results: read the images from `tool_result`, or in a
-  `PostToolUse` hook the call waits for, not from `file.outputDir` afterwards
-
-  - Updated to parity with Claude Code v2.1.335
-
-  ## 0.3.334
-
-  - Added `duration_ms` to `task_notification` for shell commands: how long the
-  command ran
-
-  - Added `consumer_terms_review_in_terminal` and `consumer_terms_accept_on_web`
-  to `startup_failure_reason`, for a start that ends because the updated
-  Consumer Terms wait for an answer
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -38,6 +38,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-03T08:31:22.082Z
-content_sha256: 09dceb1ba864773ac1aad0bde3e85f89a64d6d9498ec09ccc2fd529c479bc382
+retrieved_at: 2026-12-04T15:32:57.909Z
+content_sha256: c4af9fa829ac3f50d8379ec7e8dc962e8674d804f7dcf231d0869b61a5e1a557
 ---

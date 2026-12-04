@@ -19,6 +19,6 @@ upstream_ref: https://github.com/coreyhaines31/marketingskills/blob/main/skills/
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-03T08:34:58.920Z
+retrieved_at: 2026-12-04T15:36:46.858Z
 content_sha256: f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00
 ---

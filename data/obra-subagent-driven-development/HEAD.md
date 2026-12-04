@@ -39,6 +39,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/subagent-driv
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-03T08:34:53.158Z
+retrieved_at: 2026-12-04T15:32:26.300Z
 content_sha256: 1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d
 ---
