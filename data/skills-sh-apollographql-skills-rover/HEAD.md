@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/apollographql/skills/rover
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-04T15:32:46.642Z
+retrieved_at: 2026-12-05T16:00:40.533Z
 content_sha256: 605534026cac4c60e3a4dc33b1b97c6c9fe6e6c1a9d4bc5b60aa92d02bf5c48a
 ---

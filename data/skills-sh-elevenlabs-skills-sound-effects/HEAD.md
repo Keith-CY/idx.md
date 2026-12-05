@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/elevenlabs/skills/sound-effects
 github_stars: 119
 github_forks: 11
 github_is_organization: true
-retrieved_at: 2026-12-04T15:33:10.569Z
+retrieved_at: 2026-12-05T16:01:03.613Z
 content_sha256: 40e28b7366308d7e22130b4688d1b9194b31567563e6cf0ecf6cd8cc5d957f0e
 ---

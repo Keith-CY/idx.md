@@ -36,6 +36,6 @@ upstream_ref: https://skills.sh/waynesutton/convexskills/convex-functions
 github_stars: 335
 github_forks: 27
 github_is_organization: false
-retrieved_at: 2026-12-04T15:35:17.137Z
+retrieved_at: 2026-12-05T16:02:58.579Z
 content_sha256: f17409082b0fbf9ce5a826c12ea589e035df6039ec5715fc7fe9d71bd148e151
 ---

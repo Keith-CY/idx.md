@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/supercent-io/skills-template/plannotator
 github_stars: 3402
 github_forks: 204
 github_is_organization: false
-retrieved_at: 2026-12-04T15:32:12.623Z
+retrieved_at: 2026-12-05T16:00:08.117Z
 content_sha256: 7489263be9c4a8612decef80bdcb756e6ff283fdc34999e71cffab3c8b6fa203
 ---

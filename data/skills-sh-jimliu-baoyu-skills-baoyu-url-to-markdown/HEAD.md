@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-url-to-markdown
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-04T15:32:11.899Z
+retrieved_at: 2026-12-05T16:00:07.380Z
 content_sha256: 4702a513e4de22d43536f0c71b3cd952e6f8f8c92cf2619e490b2f7a3a739171
 ---

@@ -5,30 +5,33 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.336
+  ## 0.3.337
 
-  - Added `config` to `PermissionDecisionClassification`, so a host can report a
-  permission answer that it made without asking anyone
+  - Added `reason: "unfinished_at_resume"` and `task_type` to the
+  `task_notification` message that closes a task left unfinished by an earlier
+  process
 
-  - Fixed SDK-hosted Remote Control sessions losing messages and tool results
-  when an upload was rejected: it is now sent again in smaller parts, leaving
-  out oversized content
+  - Added `api-request-route` entries to transcripts and session stores, naming
+  the API provider a conversation may have used; `forkSession` copies them
 
-  - Fixed `query()` throwing only an exit code, without the error's text, when a
-  background agent reported back after a failed turn
+  - Added `auto_mode_unchecked` to `permission_denials` entries for actions auto
+  mode could not check
 
-  - Updated to parity with Claude Code v2.1.336
+  - Fixed `--replay-user-messages` never echoing a message whose turn was
+  interrupted by a follow-up before any output
 
-  ## 0.3.335
+  - Changed the error of a failed `rewindFiles()` to hold the reason alone,
+  without "Failed to rewind: " in front
 
-  - Added the `Interrupt` hook event and `InterruptHookInput` type
+  - Changed auto mode to read a message sent with `origin: { kind: 'human' }`
+  together with the question from Claude that it answers; set it only on text
+  that a person typed
 
-  - Added `utilization_precise` to the `get_usage` response's rate-limit windows
-  and `model_scoped` rows: the same percentage to one decimal place, when the
-  server sends it
+  - Changed a run with an action that auto mode could not check to end with
+  `is_error: true` and throw; `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1`
+  opts out
 
-  - Changed the Agent tool's `tool_use_result` so `content` no longer opens with
-  the list of tools a subagent called
+  - Updated to parity with Claude Code v2.1.337
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -38,6 +41,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-04T15:32:57.909Z
-content_sha256: c4af9fa829ac3f50d8379ec7e8dc962e8674d804f7dcf231d0869b61a5e1a557
+retrieved_at: 2026-12-05T16:00:51.471Z
+content_sha256: c5a39f8431f4c964679a69250f86793a3e3c6c35cd81d9eedecf78d6a0037acd
 ---

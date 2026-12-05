@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-danger-x-to-markdown
 github_stars: 5324
 github_forks: 600
 github_is_organization: false
-retrieved_at: 2026-12-04T15:33:07.603Z
+retrieved_at: 2026-12-05T16:01:00.633Z
 content_sha256: a1c236894bdbf9755e60b9723aae5acdc3a7bc62c748b5af6a56b2e2cefba932
 ---
