@@ -41,6 +41,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-05T16:00:51.471Z
+retrieved_at: 2026-12-06T16:03:12.870Z
 content_sha256: c5a39f8431f4c964679a69250f86793a3e3c6c35cd81d9eedecf78d6a0037acd
 ---

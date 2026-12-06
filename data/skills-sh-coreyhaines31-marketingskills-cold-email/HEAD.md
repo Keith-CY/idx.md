@@ -36,6 +36,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/cold-email
 github_stars: 9230
 github_forks: 1250
 github_is_organization: false
-retrieved_at: 2026-12-05T16:01:01.719Z
+retrieved_at: 2026-12-06T16:03:22.936Z
 content_sha256: 9d5368645025aa632316b3c7de999762e2f8743fb54aae0b59adfa011b212c5a
 ---

@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-googleworkspace-cli-gws-workflow",
-  "generated_at": "2026-12-05T16:00:14.928Z",
+  "generated_at": "2026-12-06T16:02:35.767Z",
   "records": [
     {
       "id": "skills/skills-sh-googleworkspace-cli-gws-workflow#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/googleworkspace/cli/HEAD/skills/gws-workflow-standup-report/SKILL.md",
-        "retrieved_at": "2026-12-05T16:00:14.928Z",
+        "retrieved_at": "2026-12-06T16:02:35.767Z",
         "content_sha256": "678cacadf6459205b2459ef79cca9a96ef1c68be1130c03f32ee26f6b9d4da66"
       }
     }
