@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-post-to-wechat
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-06T16:02:24.913Z
+retrieved_at: 2026-12-07T20:23:04.959Z
 content_sha256: e2f61d4155a96815ffdfed5aebc61785203b5a46922ed730b46803d080277366
 ---

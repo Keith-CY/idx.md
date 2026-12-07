@@ -35,6 +35,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/content-strategy
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-06T16:02:22.939Z
+retrieved_at: 2026-12-07T20:23:03.129Z
 content_sha256: efc796ae9596d1efcb876683db2d9b7c10c83e76e1cb69e527097907d5b4fc3f
 ---

@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-jezweb-claude-skills-claude-agent-sdk",
-  "generated_at": "2026-12-06T16:03:12.870Z",
+  "generated_at": "2026-12-07T20:23:53.987Z",
   "records": [
     {
       "id": "skills/skills-sh-jezweb-claude-skills-claude-agent-sdk#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
-        "retrieved_at": "2026-12-06T16:03:12.870Z",
+        "retrieved_at": "2026-12-07T20:23:53.987Z",
         "content_sha256": "c5a39f8431f4c964679a69250f86793a3e3c6c35cd81d9eedecf78d6a0037acd"
       }
     }
