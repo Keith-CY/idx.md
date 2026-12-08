@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-github-awesome-copilot-github-copilot-starter",
-  "generated_at": "2026-12-07T20:23:13.626Z",
+  "generated_at": "2026-12-08T19:17:11.916Z",
   "records": [
     {
       "id": "skills/skills-sh-github-awesome-copilot-github-copilot-starter#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/docs/README.instructions.md",
-        "retrieved_at": "2026-12-07T20:23:13.626Z",
+        "retrieved_at": "2026-12-08T19:17:11.916Z",
         "content_sha256": "00463e6701f6169fafc96083cbd927c7aaa6e3b9f5101c38174f618a849cbc80"
       }
     }

@@ -28,6 +28,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/containerize-aspnet-frame
 github_stars: 761
 github_forks: 351
 github_is_organization: true
-retrieved_at: 2026-12-07T20:23:14.659Z
-content_sha256: 196c98da14855cc790e1022186dba9b2b4ea4704aafb286aef65ca918c14dd2f
+retrieved_at: 2026-12-08T19:17:13.090Z
+content_sha256: 32496dccee51f75a70a394579aa261aa88ba9e6e5ae3a32204d6b7e5df304ba5
 ---

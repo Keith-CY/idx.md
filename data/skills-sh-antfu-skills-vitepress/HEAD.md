@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/antfu/skills/vitepress
 github_stars: 4218
 github_forks: 211
 github_is_organization: false
-retrieved_at: 2026-12-07T20:23:16.682Z
+retrieved_at: 2026-12-08T19:17:15.070Z
 content_sha256: 298f2f47a9de10a8f4d5e790f8e4e457f7727cbd6c1fc9f222655438922a4b0a
 ---

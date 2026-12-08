@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-jezweb-claude-skills-claude-agent-sdk",
-  "generated_at": "2026-12-07T20:23:53.987Z",
+  "generated_at": "2026-12-08T19:12:54.776Z",
   "records": [
     {
       "id": "skills/skills-sh-jezweb-claude-skills-claude-agent-sdk#head",
       "kind": "head",
       "path": "/data/skills-sh-jezweb-claude-skills-claude-agent-sdk/HEAD.md",
-      "text": "title: skills-sh-jezweb-claude-skills-claude-agent-sdk\nsummary: # Changelog ## 0.3.337 - Added `reason: \"unfinished_at_resume\"` and `task_type` to the `task_notification` message that closes a task left unfinished by an earlier process - Added `api-request-route` entries to transcripts and session stores, naming the API provider a conversation may have used; `forkSession` copies them - Added `auto_mode_unchecked` to `permission_denials` entries for actions auto mode could not check - Fixed `--replay-user-messages` never echoing a message whose turn was interrupted by a follow-up before any output - Changed the error of a failed `rewindFiles()` to hold the reason alone, without \"Failed to rewind: \" in front - Changed auto mode to read a message sent with `origin: { kind: 'human' }` together with the question from Claude that it answers; set it only on text that a person typed - Changed a run with an action that auto mode could not check to end with `is_error: true` and throw; `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` opts out - Updated to parity with Claude Code v2.1.337\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
+      "text": "title: skills-sh-jezweb-claude-skills-claude-agent-sdk\nsummary: # Changelog ## 0.3.339 - Added the `askWhenAutoModeCannotCheck` option: where auto mode's safety check isn't available, actions go to `canUseTool` instead of being refused. Set it only if a person answers - Fixed a reply's partly streamed text being lost when the connection broke off and no retry finished it; the text is now kept as an assistant message marked `aborted: true` - Fixed apps started inside a local Desktop Code session waiting on a background status request after each turn - Removed the unused `ClaudeDesignInput` and `ClaudeDesignOutput` types from `sdk-tools.d.ts` - Updated to parity with Claude Code v2.1.339 ## 0.3.338 - Updated to parity with Claude Code v2.1.338 ## 0.3.337\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
       "metadata": {
         "stable_id": "skills/skills-sh-jezweb-claude-skills-claude-agent-sdk",
         "topic": "skills-sh-jezweb-claude-skills-claude-agent-sdk",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
-        "retrieved_at": "2026-12-07T20:23:53.987Z",
-        "content_sha256": "c5a39f8431f4c964679a69250f86793a3e3c6c35cd81d9eedecf78d6a0037acd"
+        "retrieved_at": "2026-12-08T19:12:54.776Z",
+        "content_sha256": "f9f21aeda08a9a1ad9ef8600a09323671aa04474a06d97dc57bef1fb8bf60e32"
       }
     }
   ]
