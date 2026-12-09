@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "knowledge-work-plugins-partner-built-common-room-skills-call-prep-skill",
-  "generated_at": "2026-12-08T19:12:59.910Z",
+  "generated_at": "2026-12-09T21:55:29.296Z",
   "records": [
     {
       "id": "skills/knowledge-work-plugins-partner-built-common-room-skills-call-prep-skill#head",
@@ -20,8 +20,8 @@
           "plugin-skill"
         ],
         "source_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/call-prep/SKILL.md",
-        "retrieved_at": "2026-12-08T19:12:59.910Z",
-        "content_sha256": "652c42776860edfa9b81c77aac0b545bb7748a708e01c001f356acc11d7e9f58"
+        "retrieved_at": "2026-12-09T21:55:29.296Z",
+        "content_sha256": "3ab3182742fe02b05b745fcd7b5e170d7721381ebb7d5687185249c512ffd44f"
       }
     }
   ]

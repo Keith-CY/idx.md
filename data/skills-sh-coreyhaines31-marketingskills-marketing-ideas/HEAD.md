@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/marketing-ideas
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-08T19:17:01.899Z
+retrieved_at: 2026-12-09T21:54:31.732Z
 content_sha256: 8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b
 ---

@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp",
-  "generated_at": "2026-12-08T19:17:19.843Z",
+  "generated_at": "2026-12-09T21:54:50.239Z",
   "records": [
     {
       "id": "skills/skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/flowstudio-power-automate-mcp/references/MCP-BOOTSTRAP.md",
-        "retrieved_at": "2026-12-08T19:17:19.843Z",
+        "retrieved_at": "2026-12-09T21:54:50.239Z",
         "content_sha256": "295e7f28dc117500242cbe704756d8a6ab73e7e6e668544fd6620e13ea2c8a44"
       }
     }

@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-mastra-ai-skills-mastra",
-  "generated_at": "2026-12-08T19:17:09.544Z",
+  "generated_at": "2026-12-09T21:54:39.943Z",
   "records": [
     {
       "id": "skills/skills-sh-mastra-ai-skills-mastra#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/mastra-ai/skills/HEAD/skills/mastra/references/create-mastra.md",
-        "retrieved_at": "2026-12-08T19:17:09.544Z",
+        "retrieved_at": "2026-12-09T21:54:39.943Z",
         "content_sha256": "bc47967140896889ecbc3f66425ebce21097f437d5843b098110bb5abd672162"
       }
     }

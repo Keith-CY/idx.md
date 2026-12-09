@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-github-awesome-copilot-microsoft-skill-creator",
-  "generated_at": "2026-12-08T19:17:10.795Z",
+  "generated_at": "2026-12-09T21:54:41.138Z",
   "records": [
     {
       "id": "skills/skills-sh-github-awesome-copilot-microsoft-skill-creator#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/microsoft-skill-creator/references/skill-templates.md",
-        "retrieved_at": "2026-12-08T19:17:10.795Z",
+        "retrieved_at": "2026-12-09T21:54:41.138Z",
         "content_sha256": "7d98e8889e6c8859bb6d9520ea753adf0f69690c33f050ce3225eba51b604fcb"
       }
     }

@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/flowstudio-power-automate
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-08T19:17:19.843Z
+retrieved_at: 2026-12-09T21:54:50.239Z
 content_sha256: 295e7f28dc117500242cbe704756d8a6ab73e7e6e668544fd6620e13ea2c8a44
 ---

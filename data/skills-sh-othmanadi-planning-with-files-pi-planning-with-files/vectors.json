@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-othmanadi-planning-with-files-pi-planning-with-files",
-  "generated_at": "2026-12-08T19:17:20.110Z",
+  "generated_at": "2026-12-09T21:54:50.521Z",
   "records": [
     {
       "id": "skills/skills-sh-othmanadi-planning-with-files-pi-planning-with-files#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/othmanadi/planning-with-files/HEAD/.pi/skills/planning-with-files/templates/task_plan.md",
-        "retrieved_at": "2026-12-08T19:17:20.110Z",
+        "retrieved_at": "2026-12-09T21:54:50.521Z",
         "content_sha256": "3f5f7c1a7d7d57d0238b6c30998be4b7f9170d1b667f59e69a9bed7577dcf600"
       }
     }

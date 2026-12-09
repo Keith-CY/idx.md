@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/write-coding-standards-fr
 github_stars: 487
 github_forks: 128
 github_is_organization: true
-retrieved_at: 2026-12-08T19:17:10.226Z
+retrieved_at: 2026-12-09T21:54:40.536Z
 content_sha256: 59edca97ac503fe03f8f4f70298351a2d03b5865ecb9e8e20d49395d64d21f6f
 ---

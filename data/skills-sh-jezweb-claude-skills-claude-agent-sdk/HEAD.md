@@ -5,29 +5,32 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.339
+  ## 0.3.341
 
-  - Added the `askWhenAutoModeCannotCheck` option: where auto mode's safety
-  check isn't available, actions go to `canUseTool` instead of being refused.
-  Set it only if a person answers
+  - Added the `customHeadersHelper` setting: a command that prints HTTP headers
+  as JSON, which are added to model requests and to requests to a Claude apps
+  gateway
 
-  - Fixed a reply's partly streamed text being lost when the connection broke
-  off and no retry finished it; the text is now kept as an assistant message
-  marked `aborted: true`
+  - Added a warning when the sandbox is turned on but can't start on Linux or
+  WSL: a message in the conversation with `stream-json` output, and a line on
+  stderr otherwise
 
-  - Fixed apps started inside a local Desktop Code session waiting on a
-  background status request after each turn
+  - Added a line on stderr when a marketplace or plugin from managed settings
+  can't be installed; apps that merge stderr into stdout will see it
 
-  - Removed the unused `ClaudeDesignInput` and `ClaudeDesignOutput` types from
-  `sdk-tools.d.ts`
+  - Fixed one invalid definition in the `agents` option silently dropping every
+  agent; valid agents now load, and a warning lists the problems
 
-  - Updated to parity with Claude Code v2.1.339
+  - Fixed `resumeSessionAt` with `forkSession` failing for a message from before
+  a compaction
 
-  ## 0.3.338
+  - Changed `plugin_errors` in the init message to also list managed plugins
+  that are missing because they or their marketplace weren't installed, so a
+  check on it can newly fail
 
-  - Updated to parity with Claude Code v2.1.338
+  - Updated to parity with Claude Code v2.1.341
 
-  ## 0.3.337
+  ## 0.3.340
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -37,6 +40,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-08T19:12:54.776Z
-content_sha256: f9f21aeda08a9a1ad9ef8600a09323671aa04474a06d97dc57bef1fb8bf60e32
+retrieved_at: 2026-12-09T21:55:23.879Z
+content_sha256: 1efe2c0e3e83fe9f132574818da5dc2b0736ab552c0747b6d5ce1f1f0dd13a90
 ---

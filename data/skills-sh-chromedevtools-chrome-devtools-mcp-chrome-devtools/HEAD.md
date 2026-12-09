@@ -2,25 +2,16 @@
 stable_id: skills/skills-sh-chromedevtools-chrome-devtools-mcp-chrome-devtools
 type: skills
 title: skills-sh-chromedevtools-chrome-devtools-mcp-chrome-devtools
-summary: >-
+summary: |-
   # Troubleshooting
-
   ## General tips
-
-  - Run `npx chrome-devtools-mcp@latest --help` to test if the MCP server runs
-  on your machine.
-
-  - Make sure that your MCP client uses the same npm and node version as your
-  terminal.
-
+  - Run `npx chrome-devtools-mcp@latest --help` to test if the MCP server runs on your machine.
+  - Make sure that your MCP client uses the same npm and node version as your terminal.
   - When configuring your MCP client, try using the `--yes` argument to `npx` to
     auto-accept installation prompt.
   - Find a specific error in the output of the `chrome-devtools-mcp` server.
     Usually, if your client is an IDE, logs would be in the Output pane.
-  - Search the [GitHub repository issues and
-  discussions](https://github.com/ChromeDevTools/chrome-devtools-mcp) for help
-  or existing similar problems.
-
+  - Search the [Chromium issue tracker](https://issues.chromium.org/issues?q=componentid:2369434) or [GitHub discussions](https://github.com/ChromeDevTools/chrome-devtools-mcp/discussions) for help or existing similar problems.
   ## Debugging
 tags:
   - skills-sh
@@ -31,6 +22,6 @@ upstream_ref: https://skills.sh/chromedevtools/chrome-devtools-mcp/chrome-devtoo
 github_stars: 26831
 github_forks: 1565
 github_is_organization: true
-retrieved_at: 2026-12-08T19:13:07.988Z
-content_sha256: 2014aa575f62c56de59aef7ec221e9159a82053d9a3124393dc4e4d704182dc0
+retrieved_at: 2026-12-09T21:55:36.595Z
+content_sha256: e904743cd9ca9682eb39ba138687c8e8997ec671c6b49fd25b2ca95efb921b24
 ---

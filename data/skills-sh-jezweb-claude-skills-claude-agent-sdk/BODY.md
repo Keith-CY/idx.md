@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.3.341
+
+- Added the `customHeadersHelper` setting: a command that prints HTTP headers as JSON, which are added to model requests and to requests to a Claude apps gateway
+- Added a warning when the sandbox is turned on but can't start on Linux or WSL: a message in the conversation with `stream-json` output, and a line on stderr otherwise
+- Added a line on stderr when a marketplace or plugin from managed settings can't be installed; apps that merge stderr into stdout will see it
+- Fixed one invalid definition in the `agents` option silently dropping every agent; valid agents now load, and a warning lists the problems
+- Fixed `resumeSessionAt` with `forkSession` failing for a message from before a compaction
+- Changed `plugin_errors` in the init message to also list managed plugins that are missing because they or their marketplace weren't installed, so a check on it can newly fail
+- Updated to parity with Claude Code v2.1.341
+
+## 0.3.340
+
+- Added `lockedEffortLevel` to the `Settings` type: a managed setting for an effort level that people can't change
+- Added `CLAUDE_CODE_ENABLE_BG_SHELL_PRESSURE_REAP`: with it set, an idle headless session stops its background commands when memory runs critically low
+- Fixed forked sessions telling Claude that background tasks still running in the original session had stopped
+- Changed the `acceptEdits` permission mode to no longer cover `mv`: it goes to `canUseTool` unless a rule such as `Bash(mv *)` allows it
+- Deprecated the peer dependency `@modelcontextprotocol/sdk` (MCP SDK v1): a 0.3.x release, 7 days or more after this one, replaces it with `@modelcontextprotocol/server` `^2.3.0` (MCP SDK v2)
+- Deprecated imports from `@modelcontextprotocol/sdk` in an app that does not declare it: add it to your own dependencies now, because the release with the v2 peer removes it
+- Deprecated the MCP SDK v1 server in `createSdkMcpServer().instance`: the release with the v2 peer makes it v2, with a new type. `createSdkMcpServer({ name, tools })` and `tool()` keep their arguments
+- Updated to parity with Claude Code v2.1.340
+
 ## 0.3.339
 
 - Added the `askWhenAutoModeCannotCheck` option: where auto mode's safety check isn't available, actions go to `canUseTool` instead of being refused. Set it only if a person answers
