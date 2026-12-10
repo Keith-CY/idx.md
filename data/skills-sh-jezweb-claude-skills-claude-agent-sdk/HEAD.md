@@ -5,32 +5,34 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.341
+  ## 0.3.345
 
-  - Added the `customHeadersHelper` setting: a command that prints HTTP headers
-  as JSON, which are added to model requests and to requests to a Claude apps
-  gateway
+  - Added `settingsDelivery: 'initialize'`, which sends inline `settings` and
+  `sandbox` to Claude Code once it has started, and not on its command line;
+  needs Claude Code 2.1.327 or newer
 
-  - Added a warning when the sandbox is turned on but can't start on Linux or
-  WSL: a message in the conversation with `stream-json` output, and a line on
-  stderr otherwise
+  - Added `@anthropic-ai/claude-agent-sdk/testing` (alpha), which exports
+  `runSessionStoreConformance` for testing a `SessionStore` adapter in any test
+  runner
 
-  - Added a line on stderr when a marketplace or plugin from managed settings
-  can't be installed; apps that merge stderr into stdout will see it
+  - Added optional `model` and `context_window` fields to `BaseHookInput`
 
-  - Fixed one invalid definition in the `agents` option silently dropping every
-  agent; valid agents now load, and a warning lists the problems
+  - Added `permissions.webFetchAllowRulesSkipAsk` and
+  `sandbox.allowManagedExcludedCommandsOnly` to the `Settings` type
 
-  - Fixed `resumeSessionAt` with `forkSession` failing for a message from before
-  a compaction
+  - Fixed `setModel()` being ignored for a whole turn when it arrived just as
+  the turn started
 
-  - Changed `plugin_errors` in the init message to also list managed plugins
-  that are missing because they or their marketplace weren't installed, so a
-  check on it can newly fail
+  - Fixed the browser SDK's event stream dropping background-task progress that
+  the server sends without storing it
 
-  - Updated to parity with Claude Code v2.1.341
+  - Changed tool calls written after `AskUserQuestion` in the same reply: those
+  that have not started get a skipped result once it is answered, and only
+  read-only tools start before
 
-  ## 0.3.340
+  - Changed the `sandbox` option: an inline `settings` `allowRead` inside the
+  option's `denyRead` no longer applies; list it in the option's `allowRead`
+  instead
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -40,6 +42,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-09T21:55:23.879Z
-content_sha256: 1efe2c0e3e83fe9f132574818da5dc2b0736ab552c0747b6d5ce1f1f0dd13a90
+retrieved_at: 2026-12-10T23:40:26.536Z
+content_sha256: c85417d19a1e337a9bcb3cf7bcabdf7b1bb52aa782331707b8f62c0904a3939f
 ---

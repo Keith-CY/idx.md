@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-code-javascript
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-09T21:55:35.557Z
+retrieved_at: 2026-12-10T23:40:32.106Z
 content_sha256: a312c301a1501eb26417e115933f1a05bc8d10132e43687948a0718cc6288d35
 ---

@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxt-modules
 github_stars: 564
 github_forks: 27
 github_is_organization: false
-retrieved_at: 2026-12-09T21:57:45.246Z
+retrieved_at: 2026-12-10T23:41:15.245Z
 content_sha256: 407ecc10d30e7a8bae78a2494e2f3d788450f5891fd8646e5e5e46df42adfd53
 ---

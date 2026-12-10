@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/containerize-aspnetcore
 github_stars: 4838
 github_forks: 1954
 github_is_organization: true
-retrieved_at: 2026-12-09T21:54:42.832Z
+retrieved_at: 2026-12-10T23:41:54.245Z
 content_sha256: 7d018f93887853a8751cd02ee8046481be96403a5ca6ca0dd21c93e4cef87555
 ---

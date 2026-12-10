@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/microsoft/playwright-cli/playwright-cli
 github_stars: 4106
 github_forks: 154
 github_is_organization: true
-retrieved_at: 2026-12-09T21:55:34.563Z
-content_sha256: 54e801c9663fc2b6d68ceb058cb1c360724c2499f42acc7852a68e83e5b5f37c
+retrieved_at: 2026-12-10T23:40:31.638Z
+content_sha256: 659d700e0bdf3aab40ae6cdfc2fc79448e442d60314594b68ebc2e80deb3a16c
 ---

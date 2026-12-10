@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-anthropics-claude-plugins-official-claude-automation-recommender",
-  "generated_at": "2026-12-09T21:57:44.932Z",
+  "generated_at": "2026-12-10T23:41:15.126Z",
   "records": [
     {
       "id": "skills/skills-sh-anthropics-claude-plugins-official-claude-automation-recommender#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/HEAD/plugins/claude-code-setup/skills/claude-automation-recommender/references/mcp-servers.md",
-        "retrieved_at": "2026-12-09T21:57:44.932Z",
+        "retrieved_at": "2026-12-10T23:41:15.126Z",
         "content_sha256": "aeec144d88c208adb095be5d78d3fe336175595d6a98b05acab944c4c289c312"
       }
     }

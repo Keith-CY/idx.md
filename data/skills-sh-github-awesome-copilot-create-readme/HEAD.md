@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/create-readme
 github_stars: 857
 github_forks: 486
 github_is_organization: true
-retrieved_at: 2026-12-09T21:54:39.366Z
-content_sha256: c94501dd4e1635ecbd1e59401803b27ccfec287683fa855eb19841fe24e959f8
+retrieved_at: 2026-12-10T23:41:52.204Z
+content_sha256: b3325219c6ff380598882f949d76c2b5f1f7b965838f38be9edca2f9288433ea
 ---
