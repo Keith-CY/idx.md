@@ -22,10 +22,9 @@ summary: >-
   **Announce at start:** "I'm using the finishing-a-development-branch skill to
   complete this work."
 
-  ## Step 1: Verify Tests
+  ## Never-committed files are not yours to delete
 
-  Run the project's full test suite (`npm test` / `cargo test` / `pytest` / `go
-  test ./...`).
+  A file in a worktree that was never committed (anything `git status
 tags:
   - obra
   - source-obra-superpowers
@@ -35,6 +34,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/finishing-a-d
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-10T23:41:40.316Z
-content_sha256: 8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65
+retrieved_at: 2026-12-12T00:02:49.725Z
+content_sha256: 7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
 ---

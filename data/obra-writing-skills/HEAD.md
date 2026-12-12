@@ -21,9 +21,8 @@ summary: >-
 
   **Personal skills live in your runtime's skills directory**
   (`~/.claude/skills/` on Claude Code) — see
-  [codex-tools.md](../using-superpowers/references/codex-tools.md) or
   [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the
-  path on those runtimes. Codex, Copilot CLI, and Gemini CLI all also recognize
+  path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recognize
   `~/.agents/skills/` as a cross-runtime alias.
 
   You write test cases (pressure scenarios with subagents), watch them fail
@@ -41,6 +40,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/writing-skill
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-10T23:41:40.592Z
-content_sha256: 8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe
+retrieved_at: 2026-12-12T00:02:49.939Z
+content_sha256: cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
 ---

@@ -24,7 +24,7 @@ summary: >-
 
   **Mandatory:**
 
-  - After each task in subagent-driven development
+  - After completing major feature
 tags:
   - obra
   - source-obra-superpowers
@@ -34,6 +34,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/requesting-co
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-10T23:41:40.380Z
-content_sha256: 2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc
+retrieved_at: 2026-12-12T00:02:49.764Z
+content_sha256: 945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
 ---

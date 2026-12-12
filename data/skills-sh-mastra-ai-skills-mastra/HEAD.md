@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/mastra-ai/skills/mastra
 github_stars: 35
 github_forks: 3
 github_is_organization: true
-retrieved_at: 2026-12-10T23:41:52.515Z
+retrieved_at: 2026-12-12T00:03:03.090Z
 content_sha256: bc47967140896889ecbc3f66425ebce21097f437d5843b098110bb5abd672162
 ---

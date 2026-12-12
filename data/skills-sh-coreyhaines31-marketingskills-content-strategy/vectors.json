@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-coreyhaines31-marketingskills-content-strategy",
-  "generated_at": "2026-12-10T23:41:48.860Z",
+  "generated_at": "2026-12-12T00:02:59.178Z",
   "records": [
     {
       "id": "skills/skills-sh-coreyhaines31-marketingskills-content-strategy#head",
       "kind": "head",
       "path": "/data/skills-sh-coreyhaines31-marketingskills-content-strategy/HEAD.md",
-      "text": "title: skills-sh-coreyhaines31-marketingskills-content-strategy\nsummary: # Headless CMS Guide Reference for choosing, modeling, and implementing a headless CMS for marketing content. ## When to Use This Reference Use this when selecting a CMS for a new project, designing content models for marketing sites, setting up editorial workflows, or connecting CMS content to programmatic pages. --- ## Headless vs Traditional CMS A headless CMS separates content management from presentation. Content is stored in a structured backend and delivered via API to any frontend. ### When Headless Makes Sense - Multiple frontends consume the same content (web, mobile, email) - Developers want full control over the frontend stack\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/content-strategy/references/headless-cms.md",
+      "text": "title: skills-sh-coreyhaines31-marketingskills-content-strategy\nsummary: # Headless CMS Guide Reference for choosing, modeling, and implementing a headless CMS for marketing content. ## Contents - [When to Use This Reference](#when-to-use-this-reference) - [Headless vs Traditional CMS](#headless-vs-traditional-cms) - [Content Modeling for Marketing](#content-modeling-for-marketing) - [Editorial Workflows](#editorial-workflows) - [Platform Comparison](#platform-comparison) - [Integration with Marketing Skills](#integration-with-marketing-skills) - [Implementation Checklist](#implementation-checklist)\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/content-strategy/references/headless-cms.md",
       "metadata": {
         "stable_id": "skills/skills-sh-coreyhaines31-marketingskills-content-strategy",
         "topic": "skills-sh-coreyhaines31-marketingskills-content-strategy",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/content-strategy/references/headless-cms.md",
-        "retrieved_at": "2026-12-10T23:41:48.860Z",
-        "content_sha256": "efc796ae9596d1efcb876683db2d9b7c10c83e76e1cb69e527097907d5b4fc3f"
+        "retrieved_at": "2026-12-12T00:02:59.178Z",
+        "content_sha256": "1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09"
       }
     }
   ]

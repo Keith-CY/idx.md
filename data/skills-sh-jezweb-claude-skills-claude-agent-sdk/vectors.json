@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-jezweb-claude-skills-claude-agent-sdk",
-  "generated_at": "2026-12-10T23:40:26.536Z",
+  "generated_at": "2026-12-12T00:01:20.207Z",
   "records": [
     {
       "id": "skills/skills-sh-jezweb-claude-skills-claude-agent-sdk#head",
       "kind": "head",
       "path": "/data/skills-sh-jezweb-claude-skills-claude-agent-sdk/HEAD.md",
-      "text": "title: skills-sh-jezweb-claude-skills-claude-agent-sdk\nsummary: # Changelog ## 0.3.345 - Added `settingsDelivery: 'initialize'`, which sends inline `settings` and `sandbox` to Claude Code once it has started, and not on its command line; needs Claude Code 2.1.327 or newer - Added `@anthropic-ai/claude-agent-sdk/testing` (alpha), which exports `runSessionStoreConformance` for testing a `SessionStore` adapter in any test runner - Added optional `model` and `context_window` fields to `BaseHookInput` - Added `permissions.webFetchAllowRulesSkipAsk` and `sandbox.allowManagedExcludedCommandsOnly` to the `Settings` type - Fixed `setModel()` being ignored for a whole turn when it arrived just as the turn started - Fixed the browser SDK's event stream dropping background-task progress that the server sends without storing it - Changed tool calls written after `AskUserQuestion` in the same reply: those that have not started get a skipped result once it is answered, and only read-only tools start before - Changed the `sandbox` option: an inline `settings` `allowRead` inside the option's `denyRead` no longer applies; list it in the option's `allowRead` instead\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
+      "text": "title: skills-sh-jezweb-claude-skills-claude-agent-sdk\nsummary: # Changelog ## 0.3.346 - Added `sandbox.allowNewRepositories` to the `Settings` type: on macOS, it lets sandboxed commands clone or create git repositories in the working directory - Added an optional `part` field (`firstCell`, `totalCells`) to the Read tool's notebook output, set when `cells` holds only some of the notebook - Added an optional `notText` field to the Read tool's file output, which says why Edit and Write would refuse the file - Fixed shell commands with a `timeout` over `BASH_MAX_TIMEOUT_MS` being stopped early after they moved to the background - Fixed skills with `context: fork` reporting only success when their agent hit `maxTurns` or wasn't loaded - Fixed MCP tools not updating when a server sends `tools/list_changed` without declaring `tools.listChanged` - Fixed `sessionStore` resume failing on macOS and Linux once the login expired, and on macOS not finding a Keychain login when `CLAUDE_CONFIG_DIR` is set - Fixed `SpareProcess.claim()` failing as busy when another session had sent a message to the `prewarm()` process\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
       "metadata": {
         "stable_id": "skills/skills-sh-jezweb-claude-skills-claude-agent-sdk",
         "topic": "skills-sh-jezweb-claude-skills-claude-agent-sdk",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/CHANGELOG.md",
-        "retrieved_at": "2026-12-10T23:40:26.536Z",
-        "content_sha256": "c85417d19a1e337a9bcb3cf7bcabdf7b1bb52aa782331707b8f62c0904a3939f"
+        "retrieved_at": "2026-12-12T00:01:20.207Z",
+        "content_sha256": "719bcb056e0c7c38a524a79024997267ab724240e2deddd636cd12d7d8c17d59"
       }
     }
   ]

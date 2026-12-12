@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-coreyhaines31-marketingskills-ai-seo",
-  "generated_at": "2026-12-10T23:41:49.450Z",
+  "generated_at": "2026-12-12T00:02:59.914Z",
   "records": [
     {
       "id": "skills/skills-sh-coreyhaines31-marketingskills-ai-seo#head",
       "kind": "head",
       "path": "/data/skills-sh-coreyhaines31-marketingskills-ai-seo/HEAD.md",
-      "text": "title: skills-sh-coreyhaines31-marketingskills-ai-seo\nsummary: # How Each AI Platform Picks Sources Each AI search platform has its own search index, ranking logic, and content preferences. This guide covers what matters for getting cited on each one. Sources cited throughout: Princeton GEO study (KDD 2024), SE Ranking's domain study (Nov 2025), Sellm.io's ranking-factor model, and Profound's citation data (2025). Most are vendor research with correlational methods. **Evidence order.** Weigh claims in this order: (1) official engine documentation and webmaster guidance, (2) controlled experiments and primary research, (3) large observational datasets, (4) practitioner case studies and commentary. When official guidance and observational data conflict, follow the documentation for eligibility and crawler controls and test the observation. Every number below is a dated snapshot of a moving system; re-check it before quoting it to a client. --- ## The Fundamentals Every AI platform shares three baseline requirements: 1. **Your content must be in their index** — Each platform uses a different search backend (Google, Bing, Brave, or their own). If you're not indexed, you can't be cited. 2. **Your content must be crawlable for discovery** — Allow the relevant search-discovery path through robots.txt and your WAF; model-training controls are separate. 3. **Your content must be extractable** — AI systems pull passages, not pages. Clear structure and self-contained paragraphs win.\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/ai-seo/references/platform-ranking-factors.md",
+      "text": "title: skills-sh-coreyhaines31-marketingskills-ai-seo\nsummary: # How Each AI Platform Picks Sources Each AI search platform has its own search index, ranking logic, and content preferences. This guide covers what matters for getting cited on each one. Sources cited throughout: Princeton GEO study (KDD 2024), SE Ranking's domain study (Nov 2025), Sellm.io's ranking-factor model, and Profound's citation data (2025). Most are vendor research with correlational methods. **Evidence order.** Weigh claims in this order: (1) official engine documentation and webmaster guidance, (2) controlled experiments and primary research, (3) large observational datasets, (4) practitioner case studies and commentary. When official guidance and observational data conflict, follow the documentation for eligibility and crawler controls and test the observation. Every number below is a dated snapshot of a moving system; re-check it before quoting it to a client. ## Contents - [The Fundamentals](#the-fundamentals) - [Google AI Overviews](#google-ai-overviews) - [EEA Aggregator and Supplier Features](#eea-aggregator-and-supplier-features) - [ChatGPT](#chatgpt) - [Perplexity](#perplexity)\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/ai-seo/references/platform-ranking-factors.md",
       "metadata": {
         "stable_id": "skills/skills-sh-coreyhaines31-marketingskills-ai-seo",
         "topic": "skills-sh-coreyhaines31-marketingskills-ai-seo",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/ai-seo/references/platform-ranking-factors.md",
-        "retrieved_at": "2026-12-10T23:41:49.450Z",
-        "content_sha256": "e0f87a59b5db0911bf9ba8155436d2948ada5557096e633601c6a81cebc0bb20"
+        "retrieved_at": "2026-12-12T00:02:59.914Z",
+        "content_sha256": "1dcde87bc9aa790cc91ef6f85634b94c3969d19e357e204d549a6875cb212d9e"
       }
     }
   ]

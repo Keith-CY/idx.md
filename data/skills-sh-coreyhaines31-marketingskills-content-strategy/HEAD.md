@@ -8,24 +8,21 @@ summary: >-
   Reference for choosing, modeling, and implementing a headless CMS for
   marketing content.
 
-  ## When to Use This Reference
+  ## Contents
 
-  Use this when selecting a CMS for a new project, designing content models for
-  marketing sites, setting up editorial workflows, or connecting CMS content to
-  programmatic pages.
+  - [When to Use This Reference](#when-to-use-this-reference)
 
-  ---
+  - [Headless vs Traditional CMS](#headless-vs-traditional-cms)
 
-  ## Headless vs Traditional CMS
+  - [Content Modeling for Marketing](#content-modeling-for-marketing)
 
-  A headless CMS separates content management from presentation. Content is
-  stored in a structured backend and delivered via API to any frontend.
+  - [Editorial Workflows](#editorial-workflows)
 
-  ### When Headless Makes Sense
+  - [Platform Comparison](#platform-comparison)
 
-  - Multiple frontends consume the same content (web, mobile, email)
+  - [Integration with Marketing Skills](#integration-with-marketing-skills)
 
-  - Developers want full control over the frontend stack
+  - [Implementation Checklist](#implementation-checklist)
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -35,6 +32,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/content-strategy
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-10T23:41:48.860Z
-content_sha256: efc796ae9596d1efcb876683db2d9b7c10c83e76e1cb69e527097907d5b4fc3f
+retrieved_at: 2026-12-12T00:02:59.178Z
+content_sha256: 1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09
 ---

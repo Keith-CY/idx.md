@@ -20,22 +20,18 @@ summary: >-
   Every number below is a dated snapshot of a moving system; re-check it before
   quoting it to a client.
 
-  ---
+  ## Contents
 
-  ## The Fundamentals
+  - [The Fundamentals](#the-fundamentals)
 
-  Every AI platform shares three baseline requirements:
+  - [Google AI Overviews](#google-ai-overviews)
 
-  1. **Your content must be in their index** — Each platform uses a different
-  search backend (Google, Bing, Brave, or their own). If you're not indexed, you
-  can't be cited.
+  - [EEA Aggregator and Supplier
+  Features](#eea-aggregator-and-supplier-features)
 
-  2. **Your content must be crawlable for discovery** — Allow the relevant
-  search-discovery path through robots.txt and your WAF; model-training controls
-  are separate.
+  - [ChatGPT](#chatgpt)
 
-  3. **Your content must be extractable** — AI systems pull passages, not pages.
-  Clear structure and self-contained paragraphs win.
+  - [Perplexity](#perplexity)
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -45,6 +41,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/ai-seo
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-10T23:41:49.450Z
-content_sha256: e0f87a59b5db0911bf9ba8155436d2948ada5557096e633601c6a81cebc0bb20
+retrieved_at: 2026-12-12T00:02:59.914Z
+content_sha256: 1dcde87bc9aa790cc91ef6f85634b94c3969d19e357e204d549a6875cb212d9e
 ---

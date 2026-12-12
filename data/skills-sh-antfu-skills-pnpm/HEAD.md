@@ -35,6 +35,6 @@ upstream_ref: https://skills.sh/antfu/skills/pnpm
 github_stars: 3463
 github_forks: 159
 github_is_organization: false
-retrieved_at: 2026-12-10T23:40:23.787Z
+retrieved_at: 2026-12-12T00:01:16.992Z
 content_sha256: 1b0b33b75d982353cc98a9c8a65bb08cf3ae1cee31056f2334e18a77a87a97c2
 ---

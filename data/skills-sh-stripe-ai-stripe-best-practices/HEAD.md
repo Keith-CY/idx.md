@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/stripe/ai/stripe-best-practices
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-10T23:41:58.404Z
+retrieved_at: 2026-12-12T00:03:08.508Z
 content_sha256: 5797b68695e6a542b17f92efd086dda970d64336ad910100c811e8415ef21586
 ---
