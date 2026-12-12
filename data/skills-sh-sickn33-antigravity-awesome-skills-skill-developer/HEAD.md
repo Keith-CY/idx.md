@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/skill-develop
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-12T00:01:14.578Z
-content_sha256: 340a66dc9a527da89509459454de7c21a224ae6f0eeef70b6cbee610e7d2e16e
+retrieved_at: 2026-12-12T22:51:23.698Z
+content_sha256: 63fd872db92ec29919eb18fe0a788ef6b8b2fc37a5174b5018a4b05b8f091329
 ---

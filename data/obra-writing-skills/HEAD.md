@@ -40,6 +40,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/writing-skill
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-12T00:02:49.939Z
+retrieved_at: 2026-12-12T22:50:59.931Z
 content_sha256: cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
 ---
