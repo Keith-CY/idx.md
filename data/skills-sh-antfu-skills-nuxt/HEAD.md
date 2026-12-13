@@ -35,6 +35,6 @@ upstream_ref: https://skills.sh/antfu/skills/nuxt
 github_stars: 4218
 github_forks: 211
 github_is_organization: false
-retrieved_at: 2026-12-12T22:50:43.518Z
+retrieved_at: 2026-12-13T22:30:47.895Z
 content_sha256: 3c788eed4be2aab884e60241fa682444e2dd389b90b718f8a0a56c12d6cd1cff
 ---
