@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-comic
 github_stars: 4718
 github_forks: 521
 github_is_organization: false
-retrieved_at: 2026-12-13T22:26:47.443Z
+retrieved_at: 2026-12-15T03:00:39.678Z
 content_sha256: 4e9e697e957d74d55813ff20a21327f1ab645a25b359c0ed763c1af25259e523
 ---

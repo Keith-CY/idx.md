@@ -34,6 +34,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/requesting-co
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-13T22:30:21.473Z
+retrieved_at: 2026-12-15T03:00:08.061Z
 content_sha256: 945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
 ---

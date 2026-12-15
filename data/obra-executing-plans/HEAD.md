@@ -33,6 +33,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/executing-pla
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-13T22:30:21.232Z
+retrieved_at: 2026-12-15T03:00:07.777Z
 content_sha256: a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
 ---

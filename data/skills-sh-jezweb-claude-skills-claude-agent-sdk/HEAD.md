@@ -5,33 +5,32 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.346
+  ## 0.3.347
 
-  - Added `sandbox.allowNewRepositories` to the `Settings` type: on macOS, it
-  lets sandboxed commands clone or create git repositories in the working
-  directory
+  - Added `skippedForFailedBackup` to the `rewindFiles()` result, also on dry
+  runs: how many files it left alone because a backup had failed
 
-  - Added an optional `part` field (`firstCell`, `totalCells`) to the Read
-  tool's notebook output, set when `cells` holds only some of the notebook
+  - Added `task_id` to the `get_task_output` control response, so that clients
+  sharing a session can tell which task a reply is for
 
-  - Added an optional `notText` field to the Read tool's file output, which says
-  why Edit and Write would refuse the file
+  - Added MCP tasks for subagents, and on Bedrock, Vertex and Foundry or with
+  telemetry off, in sessions with `CLAUDE_AUTO_BACKGROUND_TASKS=1` and streaming
+  input
 
-  - Fixed shell commands with a `timeout` over `BASH_MAX_TIMEOUT_MS` being
-  stopped early after they moved to the background
+  - Fixed `getSessionMessages()` leaving out a session's later turns after a
+  question or permission prompt that was left unanswered
 
-  - Fixed skills with `context: fork` reporting only success when their agent
-  hit `maxTurns` or wasn't loaded
+  - Fixed plugins in the user's `enabledPlugins` settings missing from
+  pre-started sessions when they weren't installed on the machine
 
-  - Fixed MCP tools not updating when a server sends `tools/list_changed`
-  without declaring `tools.listChanged`
+  - Fixed `renameSession()` and `tagSession()` on a running session being undone
+  when a large message or tool result followed
 
-  - Fixed `sessionStore` resume failing on macOS and Linux once the login
-  expired, and on macOS not finding a Keychain login when `CLAUDE_CONFIG_DIR` is
-  set
+  - Fixed a firewall's or proxy's 403 starting with "Failed to authenticate";
+  `error` is still `authentication_failed`
 
-  - Fixed `SpareProcess.claim()` failing as busy when another session had sent a
-  message to the `prewarm()` process
+  - Fixed `/model` not switching back to the session's first model after
+  `setModel()` had changed it
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -41,6 +40,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-13T22:26:53.056Z
-content_sha256: 719bcb056e0c7c38a524a79024997267ab724240e2deddd636cd12d7d8c17d59
+retrieved_at: 2026-12-15T03:00:45.226Z
+content_sha256: d518b493ef70794bce84e7bcda453bf6b609b6a1dfffe24b5c754c1ff453ed00
 ---
