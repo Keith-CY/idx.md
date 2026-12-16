@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "obra-finishing-a-development-branch",
-  "generated_at": "2026-12-15T03:00:07.880Z",
+  "generated_at": "2026-12-16T02:43:15.793Z",
   "records": [
     {
       "id": "skills/obra-finishing-a-development-branch#head",
@@ -18,7 +18,7 @@
           "source-obra-superpowers"
         ],
         "source_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/finishing-a-development-branch/SKILL.md",
-        "retrieved_at": "2026-12-15T03:00:07.880Z",
+        "retrieved_at": "2026-12-16T02:43:15.793Z",
         "content_sha256": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9"
       }
     }

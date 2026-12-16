@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/apollographql/skills/apollo-mcp-server
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-15T03:00:44.738Z
+retrieved_at: 2026-12-16T02:43:31.585Z
 content_sha256: 84aae2c6fd698fe19b41983dc4e197c434d209f7022d10d5f70d0dfe37033c7e
 ---
