@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "obra-writing-skills",
-  "generated_at": "2026-12-16T02:43:16.132Z",
+  "generated_at": "2026-12-17T13:54:24.282Z",
   "records": [
     {
       "id": "skills/obra-writing-skills#head",
@@ -18,7 +18,7 @@
           "source-obra-superpowers"
         ],
         "source_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md",
-        "retrieved_at": "2026-12-16T02:43:16.132Z",
+        "retrieved_at": "2026-12-17T13:54:24.282Z",
         "content_sha256": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233"
       }
     }

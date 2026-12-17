@@ -5,30 +5,29 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.348
+  ## 0.3.351
 
-  - Added `attachments` to `UserPromptSubmitHookInput`: the images and documents
-  sent with the prompt, with a file path for each image
+  - Updated to parity with Claude Code v2.1.351
 
-  - Added a `usage_limit` field (`rate_limit_type`, `resets_at`) to
-  `SDKAPIRetryMessage`, sent while unattended retry mode
-  (`CLAUDE_CODE_RETRY_WATCHDOG`) waits for a usage limit to reset
+  ## 0.3.350
 
-  - Fixed `includePartialMessages` sending an interrupted reply's `message_stop`
-  only after the interrupt notice
+  - Updated to parity with Claude Code v2.1.350
 
-  - Fixed the `anthropic-user-profile-id` custom header having no effect on
-  Amazon Bedrock: the ID now goes in the request body, for models that accept it
+  ## 0.3.349
 
-  - Changed auto mode to check an MCP tool that `toolAliases` puts in place of
-  `Bash` in the same way as it checks `Bash`
+  - Fixed `setMcpServers()` ending the session or reporting an internal error
+  for a server with an invalid `command`, `args` or remote `url`; that server
+  now gets a clear entry in `errors`
 
-  - Changed AskUserQuestion answers marked `replied_in_chat` to wait up to 10
-  seconds for the user's message before Claude responds
+  - Fixed `setMcpServers()` failing to start a stdio MCP server whose config
+  leaves out `args`
 
-  - Updated to parity with Claude Code v2.1.348
+  - Fixed `forkSession()` copies losing earlier messages after a very long
+  message
 
-  ## 0.3.347
+  - Fixed sessions resumed with the `forkSession` option taking over the
+  original session's `/goal` while the original was still open in another
+  process; the copy now leaves the goal with the original
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -38,6 +37,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-16T02:43:31.789Z
-content_sha256: 9d7f850a371c07f4d151b7db541c46afe8f6aa52e930fc3bbfbdc865a3839423
+retrieved_at: 2026-12-17T13:54:54.463Z
+content_sha256: ac8b606d693ba26c4f8b285c5c7cf7dee39e3998e3cd86289710814def5c2f6c
 ---

@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/anthropics/claude-plugins-official/claude-automa
 github_stars: 8532
 github_forks: 835
 github_is_organization: true
-retrieved_at: 2026-12-16T02:44:30.661Z
+retrieved_at: 2026-12-17T13:57:06.661Z
 content_sha256: aeec144d88c208adb095be5d78d3fe336175595d6a98b05acab944c4c289c312
 ---

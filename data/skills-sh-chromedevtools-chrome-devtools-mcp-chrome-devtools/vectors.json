@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-chromedevtools-chrome-devtools-mcp-chrome-devtools",
-  "generated_at": "2026-12-16T02:43:38.084Z",
+  "generated_at": "2026-12-17T13:55:07.199Z",
   "records": [
     {
       "id": "skills/skills-sh-chromedevtools-chrome-devtools-mcp-chrome-devtools#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/docs/troubleshooting.md",
-        "retrieved_at": "2026-12-16T02:43:38.084Z",
+        "retrieved_at": "2026-12-17T13:55:07.199Z",
         "content_sha256": "e904743cd9ca9682eb39ba138687c8e8997ec671c6b49fd25b2ca95efb921b24"
       }
     }
