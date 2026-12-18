@@ -36,6 +36,6 @@ upstream_ref: https://skills.sh/base44/skills/base44-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-17T13:54:53.645Z
+retrieved_at: 2026-12-18T13:31:45.828Z
 content_sha256: 8ac40913237c722c7553e2c33baf0671bbec4ce8061323d06d20d11637a0260e
 ---

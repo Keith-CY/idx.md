@@ -34,6 +34,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/finishing-a-d
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-17T13:54:23.539Z
+retrieved_at: 2026-12-18T13:30:58.446Z
 content_sha256: 7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
 ---
