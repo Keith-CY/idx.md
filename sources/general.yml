@@ -27244,3 +27244,13 @@
     - plugin-command
     - category-productivity-tasks
   upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/commands/brainstorm.md
+- type: skills
+  slug: healthvietnam-medical-qa-research
+  source_url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/skills/medical-qa-research/SKILL.md
+  title: medical-qa-research
+  summary: Evidence-based multilingual medical, medication, symptom, and preventive-care research across 8 languages backed by Health Vietnam Remote MCP citations and red-flag safety screening.
+  tags:
+    - category-health-fitness
+    - category-search-research
+  license: CC-BY-4.0
+  upstream_ref: https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md
