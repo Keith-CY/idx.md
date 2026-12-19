@@ -39,6 +39,6 @@ upstream_ref: https://skills.sh/cloudflare/vinext/migrate-to-vinext
 github_stars: 4002
 github_forks: 99
 github_is_organization: true
-retrieved_at: 2026-12-18T13:32:20.942Z
+retrieved_at: 2026-12-19T12:52:51.851Z
 content_sha256: bbdfbc0448e1379a65496b39d6670b60be8b643d200c76d77fbde276797b703b
 ---

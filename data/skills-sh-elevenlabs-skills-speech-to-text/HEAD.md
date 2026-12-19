@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/elevenlabs/skills/speech-to-text
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-18T13:31:43.206Z
+retrieved_at: 2026-12-19T12:52:45.742Z
 content_sha256: 4009e3126c941507e848faa8ab760afeacf47582be19af2a10c2a487771e8fa3
 ---

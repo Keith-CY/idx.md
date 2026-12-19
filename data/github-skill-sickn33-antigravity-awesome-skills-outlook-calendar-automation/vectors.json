@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "github-skill-sickn33-antigravity-awesome-skills-outlook-calendar-automation",
-  "generated_at": "2026-12-18T13:39:43.586Z",
+  "generated_at": "2026-12-19T12:54:02.336Z",
   "records": [
     {
       "id": "skills/github-skill-sickn33-antigravity-awesome-skills-outlook-calendar-automation#head",
@@ -21,7 +21,7 @@
           "github-repo-antigravity-awesome-skills"
         ],
         "source_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/outlook-calendar-automation/SKILL.md",
-        "retrieved_at": "2026-12-18T13:39:43.586Z",
+        "retrieved_at": "2026-12-19T12:54:02.336Z",
         "content_sha256": "90ed6dc6f394799db18a893ef6b4027c97bc06acec810b641681218fb68f4f7f"
       }
     }
