@@ -18,6 +18,6 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-19T12:52:39.519Z
+retrieved_at: 2026-12-21T16:28:30.451Z
 content_sha256: 1f5e40ac7cea793dff344f331be95bf2bd6fd8e03c6734aedae2d514707ec59b
 ---

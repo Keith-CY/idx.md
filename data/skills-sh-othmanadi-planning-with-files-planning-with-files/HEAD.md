@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/othmanadi/planning-with-files/planning-with-file
 github_stars: 16661
 github_forks: 1525
 github_is_organization: false
-retrieved_at: 2026-12-19T12:52:26.768Z
+retrieved_at: 2026-12-21T16:28:07.788Z
 content_sha256: 3f5f7c1a7d7d57d0238b6c30998be4b7f9170d1b667f59e69a9bed7577dcf600
 ---

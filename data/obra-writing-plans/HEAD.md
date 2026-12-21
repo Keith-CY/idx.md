@@ -40,6 +40,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/writing-plans
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-19T12:52:32.826Z
+retrieved_at: 2026-12-21T16:28:18.885Z
 content_sha256: 8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
 ---

@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "github-skill-sickn33-antigravity-awesome-skills-hubspot-integration",
-  "generated_at": "2026-12-19T12:54:02.284Z",
+  "generated_at": "2026-12-21T16:31:32.418Z",
   "records": [
     {
       "id": "skills/github-skill-sickn33-antigravity-awesome-skills-hubspot-integration#head",
@@ -21,8 +21,8 @@
           "github-repo-antigravity-awesome-skills"
         ],
         "source_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/hubspot-integration/SKILL.md",
-        "retrieved_at": "2026-12-19T12:54:02.284Z",
-        "content_sha256": "43df08cf8f5c2787b23705656597f4ac1f254174caaf6b28c2ec5102a4bf0012"
+        "retrieved_at": "2026-12-21T16:31:32.418Z",
+        "content_sha256": "0b448f8fae3c754d5359715de37f37b6303a0d810668ab811ef01daf7e8ac730"
       }
     }
   ]

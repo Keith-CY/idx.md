@@ -18,6 +18,6 @@ upstream_ref: https://github.com/openai/openai-agents-python/blob/main/.agents/s
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-19T12:54:00.704Z
-content_sha256: a14f15abd9684da75acd8eca16e6b44a90151830135deb23bb0578fc83e57485
+retrieved_at: 2026-12-21T16:31:29.717Z
+content_sha256: 8fef61405bfe32bd1c017ccfa9c455b4f169d21814a2b78c6083e163ec06737f
 ---

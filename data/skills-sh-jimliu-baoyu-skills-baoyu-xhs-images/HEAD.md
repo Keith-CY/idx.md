@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-xhs-images
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-19T12:52:25.388Z
+retrieved_at: 2026-12-21T16:28:05.217Z
 content_sha256: a27274cd87c1e72ffe82bda9406b74c70abf0dbfbcbb7ff741a3d33d2769ced6
 ---

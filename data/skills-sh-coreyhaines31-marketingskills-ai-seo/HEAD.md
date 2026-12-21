@@ -41,6 +41,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/ai-seo
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-19T12:52:24.636Z
+retrieved_at: 2026-12-21T16:28:03.909Z
 content_sha256: de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef
 ---
