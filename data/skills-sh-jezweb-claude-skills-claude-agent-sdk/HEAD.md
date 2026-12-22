@@ -5,35 +5,30 @@ title: skills-sh-jezweb-claude-skills-claude-agent-sdk
 summary: >-
   # Changelog
 
-  ## 0.3.353
+  ## 0.3.355
 
-  - Added an optional `openBlockers` field to the TaskUpdate tool's
-  `tool_use_result`: with agent teams on, the IDs of unfinished tasks that block
-  the task it assigned or started
+  - Updated to parity with Claude Code v2.1.355
 
-  - Added `tool_use_result` to the result of a subagent that another subagent
-  started
+  ## 0.3.354
 
-  - Fixed `result` being empty when a reply switched to a fallback model partway
-  through
+  - Added `stoppedByMessage` to Grep and Glob output when a new message stops
+  the search; `timedOut` is now also true for an interrupted search
 
-  - Fixed every turn failing with a 400 error when `systemPrompt` or the main
-  agent's `prompt` was only whitespace
+  - Fixed structured output reporting success when the content filter stopped
+  the reply (regression in 0.3.353)
 
-  - Fixed MCP tool calls to HTTP servers failing when only the server's
-  notification stream had dropped
+  - Fixed `query()` ending before a background subagent that had just been woken
+  could report, which lost its answer
 
-  - Fixed `setMcpServers()` leaving an SDK MCP server's old tools after it was
-  removed and added again while servers were still connecting, and an
-  `alwaysLoad` server's tools after it was removed
+  - Fixed `query()` with a string prompt stopping background subagents and
+  workflows after 10 minutes while a scheduled wakeup was pending (queries with
+  `hooks` or SDK MCP servers keep that limit)
 
-  - Fixed Claude being told that the user refused its tool calls when a
-  `PreToolUse` callback couldn't run because the app had closed Claude Code's
-  input
+  - Fixed `outputFormat` returning no `structured_output` when `agent` names an
+  agent with a `tools` list
 
-  - Fixed a prompt sent after a `PreToolUse` hook deferred a new tool call
-  telling Claude that the result was missing; the call now gets a `tool_result`
-  saying it wasn't run
+  - Fixed `forkSession` dropping skill instructions and the active `/goal` when
+  `upToMessageId` is the output of `/compact`
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -43,6 +38,6 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-21T16:28:42.305Z
-content_sha256: 906fb4c8e014efdef769a981625427e3676ad0d8fa2b8d8054bea578f26e5690
+retrieved_at: 2026-12-22T14:43:33.796Z
+content_sha256: 9a88ad1101465cc1a426704f3bddb06750000611f40978cf9f6eaa52cc07b555
 ---

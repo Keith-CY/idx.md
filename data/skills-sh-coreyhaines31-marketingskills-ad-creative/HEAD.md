@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/ad-creative
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-21T16:28:04.292Z
+retrieved_at: 2026-12-22T14:47:32.847Z
 content_sha256: ee8a065aabbda068b88bf5f39e156a74164f18588d80e946993f136278963086
 ---
