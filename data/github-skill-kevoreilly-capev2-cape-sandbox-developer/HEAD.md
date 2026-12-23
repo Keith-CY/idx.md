@@ -16,6 +16,6 @@ upstream_ref: https://github.com/kevoreilly/CAPEv2/blob/master/SKILLS.md
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:47:16.496Z
+retrieved_at: 2026-12-23T14:35:41.902Z
 content_sha256: b1dfab5a9df3ed14afd9ed702e9534073ec3628447a54ea658fd0a347c3a1656
 ---

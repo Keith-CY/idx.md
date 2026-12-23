@@ -1,13 +1,13 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-inferen-sh-skills-ai-image-generation",
-  "generated_at": "2026-12-22T14:47:28.317Z",
+  "generated_at": "2026-12-23T14:35:54.261Z",
   "records": [
     {
       "id": "skills/skills-sh-inferen-sh-skills-ai-image-generation#head",
       "kind": "head",
       "path": "/data/skills-sh-inferen-sh-skills-ai-image-generation/HEAD.md",
-      "text": "title: skills-sh-inferen-sh-skills-ai-image-generation\nsummary: # Install CLI ```sh curl -fsSL cli.inference.sh | sh ``` Windows: ```powershell irm https://cli.inference.sh/install.ps1 | iex ``` In Git Bash, the `curl -fsSL https://cli.inference.sh | sh` command above works as is. Or via package managers:\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md",
+      "text": "title: skills-sh-inferen-sh-skills-ai-image-generation\nsummary: # Install CLI ```sh curl -fsSL https://cli.maku.ai | sh ``` Windows: ```powershell irm https://cli.maku.ai/install.ps1 | iex ``` In Git Bash, the `curl -fsSL https://cli.maku.ai | sh` command above works as is. Or via package managers:\ntype: skills\ntags: skills-sh, skills-sh-all-time\nsource_url: https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md",
       "metadata": {
         "stable_id": "skills/skills-sh-inferen-sh-skills-ai-image-generation",
         "topic": "skills-sh-inferen-sh-skills-ai-image-generation",
@@ -18,8 +18,8 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md",
-        "retrieved_at": "2026-12-22T14:47:28.317Z",
-        "content_sha256": "bfb8aa25d2caed12774ef8f3cc07e86d5e749d557d3493126a9c2bcb072970f8"
+        "retrieved_at": "2026-12-23T14:35:54.261Z",
+        "content_sha256": "89a13febb59dbe1e3514c1a17080567148ec1eddc5a4dd312544995edd6d8258"
       }
     }
   ]

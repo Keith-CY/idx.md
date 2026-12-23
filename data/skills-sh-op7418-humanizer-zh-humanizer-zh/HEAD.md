@@ -27,6 +27,6 @@ upstream_ref: https://skills.sh/op7418/humanizer-zh/humanizer-zh
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:43:00.834Z
+retrieved_at: 2026-12-23T14:31:25.208Z
 content_sha256: 95627fd4437d886f98032ccc62d79136e6310f1fc04e354bb86431795ff206df
 ---

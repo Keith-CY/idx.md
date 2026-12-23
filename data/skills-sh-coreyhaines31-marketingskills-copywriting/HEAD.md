@@ -37,6 +37,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/copywriting
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-22T14:47:29.674Z
+retrieved_at: 2026-12-23T14:35:55.549Z
 content_sha256: d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf
 ---

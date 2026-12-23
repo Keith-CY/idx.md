@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/cloudflare/skills/agents-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:43:06.374Z
+retrieved_at: 2026-12-23T14:31:30.200Z
 content_sha256: e073a081f0494d583f1ea380f6e75389131e198e2b11c44f623d9d50011687f2
 ---

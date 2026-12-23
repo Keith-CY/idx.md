@@ -9,7 +9,7 @@ summary: >-
 
   ```bash
 
-  curl -fsSL https://cli.inference.sh | sh
+  curl -fsSL https://cli.maku.ai | sh
 
   ```
 
@@ -17,7 +17,7 @@ summary: >-
 
   ```bash
 
-  belt login
+  maku login
 
   ```
 
@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/infsh-cli
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-22T14:47:28.544Z
-content_sha256: 27eb823038ff84bd8b1510dc6606109e32214f18472ab739bdd14db48601b9c8
+retrieved_at: 2026-12-23T14:35:54.498Z
+content_sha256: d11ac1fe55307d6cabf3e4702ed8677dd1fbbc1ef19059f4470bcb4fd654d3d9
 ---

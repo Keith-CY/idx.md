@@ -7,7 +7,7 @@ summary: >-
 
   ```sh
 
-  curl -fsSL cli.inference.sh | sh
+  curl -fsSL https://cli.maku.ai | sh
 
   ```
 
@@ -15,12 +15,12 @@ summary: >-
 
   ```powershell
 
-  irm https://cli.inference.sh/install.ps1 | iex
+  irm https://cli.maku.ai/install.ps1 | iex
 
   ```
 
-  In Git Bash, the `curl -fsSL https://cli.inference.sh | sh` command above
-  works as is.
+  In Git Bash, the `curl -fsSL https://cli.maku.ai | sh` command above works as
+  is.
 
   Or via package managers:
 tags:
@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/ai-image-generation
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-22T14:47:28.317Z
-content_sha256: bfb8aa25d2caed12774ef8f3cc07e86d5e749d557d3493126a9c2bcb072970f8
+retrieved_at: 2026-12-23T14:35:54.261Z
+content_sha256: 89a13febb59dbe1e3514c1a17080567148ec1eddc5a4dd312544995edd6d8258
 ---

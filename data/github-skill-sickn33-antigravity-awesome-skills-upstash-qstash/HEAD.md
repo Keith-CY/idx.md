@@ -17,6 +17,6 @@ upstream_ref: https://github.com/sickn33/antigravity-awesome-skills/blob/main/sk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:47:21.720Z
+retrieved_at: 2026-12-23T14:35:47.616Z
 content_sha256: 05de6b8d56727bae0a27e44dc14e9551cebc402c3fdd2f7426cced12e1122594
 ---

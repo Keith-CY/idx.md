@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/elevenlabs/skills/agents
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:45:49.558Z
+retrieved_at: 2026-12-23T14:34:12.677Z
 content_sha256: d5e00d4d36b0f756503a3bd826b4c8e880d3405f22d87d33976b8b553adcd7f8
 ---

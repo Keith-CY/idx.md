@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.357
+
+- Updated to parity with Claude Code v2.1.357
+
+## 0.3.356
+
+- Updated to parity with Claude Code v2.1.356
+
 ## 0.3.355
 
 - Updated to parity with Claude Code v2.1.355

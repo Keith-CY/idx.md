@@ -16,6 +16,6 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-22T14:43:39.496Z
+retrieved_at: 2026-12-23T14:32:04.083Z
 content_sha256: f6cc94ac60298497d6d974b11a4ccc8b00227596d859b6881afae89c7282b8a0
 ---

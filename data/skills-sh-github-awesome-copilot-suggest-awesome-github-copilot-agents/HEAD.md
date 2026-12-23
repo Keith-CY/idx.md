@@ -36,6 +36,6 @@ upstream_ref: https://skills.sh/github/awesome-copilot/suggest-awesome-github-co
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-22T14:47:42.018Z
-content_sha256: e61f687022ed8bd55ffdf724dd85adf7671341379a5c7d1740fc254cf8d02e7a
+retrieved_at: 2026-12-23T14:36:07.363Z
+content_sha256: b8a830dd7f3b7e0ba4e86768ad9ebff9609840718a6dc4e981f7d2fb16e9262f
 ---
