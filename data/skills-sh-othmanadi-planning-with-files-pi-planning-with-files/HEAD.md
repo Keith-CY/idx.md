@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/othmanadi/planning-with-files/pi-planning-with-f
 github_stars: 16661
 github_forks: 1525
 github_is_organization: false
-retrieved_at: 2026-12-23T14:36:15.506Z
+retrieved_at: 2026-12-24T14:31:57.947Z
 content_sha256: 3f5f7c1a7d7d57d0238b6c30998be4b7f9170d1b667f59e69a9bed7577dcf600
 ---

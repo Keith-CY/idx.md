@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-inferen-sh-skills-agent-tools",
-  "generated_at": "2026-12-23T14:35:54.371Z",
+  "generated_at": "2026-12-24T14:31:47.764Z",
   "records": [
     {
       "id": "skills/skills-sh-inferen-sh-skills-agent-tools#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/inferen-sh/skills/HEAD/tools/agent-tools/references/authentication.md",
-        "retrieved_at": "2026-12-23T14:35:54.371Z",
+        "retrieved_at": "2026-12-24T14:31:47.764Z",
         "content_sha256": "21c0fcc4fa9e27bea519f1fdf4d064cab32d1e2cccc8d7fd9a4b18b45b978099"
       }
     }

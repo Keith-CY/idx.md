@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/ai-image-generation
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-23T14:35:54.261Z
+retrieved_at: 2026-12-24T14:31:47.661Z
 content_sha256: 89a13febb59dbe1e3514c1a17080567148ec1eddc5a4dd312544995edd6d8258
 ---

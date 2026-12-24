@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-base44-skills-base44-sdk",
-  "generated_at": "2026-12-23T14:31:57.737Z",
+  "generated_at": "2026-12-24T14:32:15.125Z",
   "records": [
     {
       "id": "skills/skills-sh-base44-skills-base44-sdk#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/base44/skills/HEAD/skills/base44-sdk/references/QUICK_REFERENCE.md",
-        "retrieved_at": "2026-12-23T14:31:57.737Z",
+        "retrieved_at": "2026-12-24T14:32:15.125Z",
         "content_sha256": "8ac40913237c722c7553e2c33baf0671bbec4ce8061323d06d20d11637a0260e"
       }
     }

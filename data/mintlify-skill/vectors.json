@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "mintlify-skill",
-  "generated_at": "2026-12-23T14:31:27.439Z",
+  "generated_at": "2026-12-24T14:32:00.597Z",
   "records": [
     {
       "id": "skills/mintlify-skill#head",
@@ -15,7 +15,7 @@
         "title": "mintlify-skill",
         "tags": [],
         "source_url": "https://www.mintlify.com/docs/skill.md",
-        "retrieved_at": "2026-12-23T14:31:27.439Z",
+        "retrieved_at": "2026-12-24T14:32:00.597Z",
         "content_sha256": "8bbd71773e65895c4ac40a1453f4d38bb89c372fc236cfc6bd339161c988094f"
       }
     }

@@ -33,6 +33,6 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/churn-prevention
 github_stars: 9230
 github_forks: 1250
 github_is_organization: false
-retrieved_at: 2026-12-23T14:32:09.938Z
+retrieved_at: 2026-12-24T14:32:20.257Z
 content_sha256: 4a69de9a8b989d830948b09eafdc220da9d7ccc09a869707b2bffb2093dae4d9
 ---

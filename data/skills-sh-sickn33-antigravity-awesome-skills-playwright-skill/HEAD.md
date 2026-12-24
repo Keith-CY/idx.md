@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/playwright-sk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-23T14:36:15.860Z
+retrieved_at: 2026-12-24T14:31:58.135Z
 content_sha256: f7970d98b2898548d9b68398cde8947b9ad37b1f03924d356bd202c29c8d2371
 ---
