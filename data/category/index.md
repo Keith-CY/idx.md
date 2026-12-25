@@ -4,14 +4,13 @@
 | --- | ---: | --- |
 | AI & LLMs | 1 | /category/ai-llms/index.md |
 | Calendar & Scheduling | 1 | /category/calendar-scheduling/index.md |
-| Coding Agents & IDEs | 2 | /category/coding-agents-ides/index.md |
-| Communication | 10 | /category/communication/index.md |
-| Data & Analytics | 10 | /category/data-analytics/index.md |
-| Finance | 9 | /category/finance/index.md |
-| Git & GitHub | 3 | /category/git-github/index.md |
-| Marketing & Sales | 18 | /category/marketing-sales/index.md |
-| Productivity Tasks | 19 | /category/productivity-tasks/index.md |
-| Search & Research | 11 | /category/search-research/index.md |
+| Coding Agents & IDEs | 1 | /category/coding-agents-ides/index.md |
+| Communication | 6 | /category/communication/index.md |
+| Data & Analytics | 3 | /category/data-analytics/index.md |
+| Finance | 6 | /category/finance/index.md |
+| Git & GitHub | 2 | /category/git-github/index.md |
+| Marketing & Sales | 9 | /category/marketing-sales/index.md |
+| Productivity Tasks | 7 | /category/productivity-tasks/index.md |
+| Search & Research | 6 | /category/search-research/index.md |
 | Security & Passwords | 1 | /category/security-passwords/index.md |
-| Transportation | 1 | /category/transportation/index.md |
-| Uncategorized | 425 | /category/uncategorized/index.md |
+| Uncategorized | 188 | /category/uncategorized/index.md |

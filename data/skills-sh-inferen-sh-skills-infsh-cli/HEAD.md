@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/infsh-cli
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.824Z
+retrieved_at: 2026-12-25T14:25:33.415Z
 content_sha256: d11ac1fe55307d6cabf3e4702ed8677dd1fbbc1ef19059f4470bcb4fd654d3d9
 ---

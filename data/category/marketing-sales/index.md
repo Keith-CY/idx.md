@@ -3,7 +3,7 @@
 | Category | Marketing & Sales |
 | --- | --- |
 | Slug | marketing-sales |
-| Count | 18 |
+| Count | 9 |
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-brand-review-skill
@@ -26,36 +26,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.475Z
+retrieved_at: 2026-12-25T14:28:18.187Z
 content_sha256: 759f29397a908c32521080247292a4e1c52ac01643bea70ccd6e807e86c1fa4b
 ---
 |/data/knowledge-work-plugins-marketing-skills-brand-review-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-campaign-plan-skill
-type: skills
-title: campaign-plan
-summary: Generate a full campaign brief with objectives, audience, messaging,
-  channel strategy, content calendar, and success metrics. Use when planning a
-  product launch, lead-gen push, or awareness campaign, when you need a
-  week-by-week content calendar with dependencies, or when translating a
-  marketing goal into a structured, executable plan.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/campaign-plan/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/campaign-plan/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.786Z
-content_sha256: f0b146074b64ee0fd52f7864e30191eab83878c8c1e3e7cf24754e13c7dbfad3
----
-|/data/knowledge-work-plugins-marketing-skills-campaign-plan-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-competitive-brief-skill
@@ -78,7 +52,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.682Z
+retrieved_at: 2026-12-25T14:28:18.913Z
 content_sha256: c1e5442facbc3206ac6a77392bef009fe9aff4ba7c2678e2f4118be2f6be82b3
 ---
 |/data/knowledge-work-plugins-marketing-skills-competitive-brief-skill|
@@ -103,36 +77,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:05.354Z
+retrieved_at: 2026-12-25T14:26:02.022Z
 content_sha256: 17f0bfd536502a91c760accaa1ae6c0c76c3812973571729664133e282c5dded
 ---
 |/data/knowledge-work-plugins-marketing-skills-content-creation-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-draft-content-skill
-type: skills
-title: draft-content
-summary: Draft blog posts, social media, email newsletters, landing pages, press
-  releases, and case studies with channel-specific formatting and SEO
-  recommendations. Use when writing any marketing content, when you need
-  headline or subject line options, or when adapting a message for a specific
-  platform, audience, and brand voice.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/draft-content/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/draft-content/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.649Z
-content_sha256: 0bfe029dcc039ff71a76b0fec3c5d900fba0e447eb9dcd505ab25b14be3577fd
----
-|/data/knowledge-work-plugins-marketing-skills-draft-content-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-email-sequence-skill
@@ -155,7 +103,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.617Z
+retrieved_at: 2026-12-25T14:28:18.677Z
 content_sha256: 4303252cbe340b19945b3e58d46430fdf42ea47b3e26d985e3ef1d6da5e36021
 ---
 |/data/knowledge-work-plugins-marketing-skills-email-sequence-skill|
@@ -181,139 +129,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.549Z
+retrieved_at: 2026-12-25T14:28:18.437Z
 content_sha256: 997397e23ba5124cdcbbf17e4be9f5cb36f2a2145b5648e02b2852c91c3cc140
 ---
 |/data/knowledge-work-plugins-marketing-skills-performance-report-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-seo-audit-skill
-type: skills
-title: seo-audit
-summary: Run a comprehensive SEO audit — keyword research, on-page analysis,
-  content gaps, technical checks, and competitor comparison. Use when assessing
-  a site's SEO health, when finding keyword opportunities and content gaps
-  competitors own, or when you need a prioritized action plan split into quick
-  wins and strategic investments.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/seo-audit/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/seo-audit/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.741Z
-content_sha256: 25008ccdda6f4d9b7ba05f11120d0b9cc976c2d0b04f3d86605e63b1a54a8c40
----
-|/data/knowledge-work-plugins-marketing-skills-seo-audit-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-account-research-skill
-type: skills
-title: account-research
-summary: Research a company or person and get actionable sales intel. Works
-  standalone with web search, supercharged when you connect enrichment tools or
-  your CRM. Trigger with "research [company]", "look up [person]", "intel on
-  [prospect]", "who is [name] at [company]", or "tell me about [company]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/account-research/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/account-research/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.775Z
-content_sha256: 1f5e40ac7cea793dff344f331be95bf2bd6fd8e03c6734aedae2d514707ec59b
----
-|/data/knowledge-work-plugins-sales-skills-account-research-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-call-prep-skill
-type: skills
-title: call-prep
-summary: Prepare for a sales call with account context, attendee research, and
-  suggested agenda. Works standalone with user input and web research,
-  supercharged when you connect your CRM, email, chat, or transcripts. Trigger
-  with "prep me for my call with [company]", "I'm meeting with [company] prep
-  me", "call prep [company]", or "get me ready for [meeting]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/call-prep/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.675Z
-content_sha256: 4f772694f3f8fc1ef0d8bb8bb868f6c44661160f57c99dd8c9ebf97f7fe2a947
----
-|/data/knowledge-work-plugins-sales-skills-call-prep-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-call-summary-skill
-type: skills
-title: call-summary
-summary: Process call notes or a transcript — extract action items, draft
-  follow-up email, generate internal summary. Use when pasting rough notes or a
-  transcript after a discovery, demo, or negotiation call, drafting a customer
-  follow-up, logging the activity for your CRM, or capturing objections and next
-  steps for your team.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/call-summary/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-summary/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.083Z
-content_sha256: a709cb16a6439ed2e5e74bff918821f51b3f263d63277048957739baf429710f
----
-|/data/knowledge-work-plugins-sales-skills-call-summary-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-competitive-intelligence-skill
-type: skills
-title: competitive-intelligence
-summary: Research your competitors and build an interactive battlecard. Outputs
-  an HTML artifact with clickable competitor cards and a comparison matrix.
-  Trigger with "competitive intel", "research competitors", "how do we compare
-  to [competitor]", "battlecard for [competitor]", or "what's new with
-  [competitor]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/competitive-intelligence/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/competitive-intelligence/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.717Z
-content_sha256: aa0041f9133e8901fcdd4768b907c5c8f50c4f15edcce8c04b0d3a8a9a6e6811
----
-|/data/knowledge-work-plugins-sales-skills-competitive-intelligence-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-sales-skills-create-an-asset-skill
@@ -334,7 +153,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.881Z
+retrieved_at: 2026-12-25T14:26:05.072Z
 content_sha256: 771b65ed674b0478a7e31f4ea430fadfb685ec2a51150b48254baf09cf994db6
 ---
 |/data/knowledge-work-plugins-sales-skills-create-an-asset-skill|
@@ -359,7 +178,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.824Z
+retrieved_at: 2026-12-25T14:26:04.829Z
 content_sha256: 2ff4943356a8a7fd5e4d3fdb22719a1070b588c1f72375cd2d2804b2bdd49e78
 ---
 |/data/knowledge-work-plugins-sales-skills-daily-briefing-skill|
@@ -383,61 +202,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.918Z
+retrieved_at: 2026-12-25T14:26:05.200Z
 content_sha256: 1f28e9a07e9464e9eef71859d94d28cae955b1d2291a4d76665a71fa232f37f8
 ---
 |/data/knowledge-work-plugins-sales-skills-draft-outreach-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-forecast-skill
-type: skills
-title: forecast
-summary: Generate a weighted sales forecast with best/likely/worst scenarios,
-  commit vs. upside breakdown, and gap analysis. Use when preparing a quarterly
-  forecast call, assessing gap-to-quota from a pipeline CSV, deciding which
-  deals to commit vs. call upside, or checking pipeline coverage against your
-  number.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/forecast/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/forecast/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.188Z
-content_sha256: 23b355ac3f994c729bf6271b7e0533dcf1ae2f4bd51104696624ef009cace37e
----
-|/data/knowledge-work-plugins-sales-skills-forecast-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-pipeline-review-skill
-type: skills
-title: pipeline-review
-summary: Analyze pipeline health — prioritize deals, flag risks, get a weekly
-  action plan. Use when running a weekly pipeline review, deciding which deals
-  to focus on this week, spotting stale or stuck opportunities, auditing for
-  hygiene issues like bad close dates, or identifying single-threaded deals.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/pipeline-review/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/pipeline-review/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.133Z
-content_sha256: 36baa5f9c9a64a4c9eb036676ebe6af7a2ebd168e4f21ac1bf3c385ad2e47028
----
-|/data/knowledge-work-plugins-sales-skills-pipeline-review-skill|
 
 ---
 stable_id: playbooks/playbook-scenario-content-marketing
@@ -454,7 +222,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.274Z
+retrieved_at: 2026-12-25T14:29:56.404Z
 content_sha256: d71ccd45f40f23342c317548510b1eb8bbc39f4ed6d1a889b141aa8b5a036349
 ---
 |/data/playbook-scenario-content-marketing|

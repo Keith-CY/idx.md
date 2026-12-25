@@ -3,32 +3,31 @@ stable_id: skills/skills-sh-assistant-ui-skills-assistant-ui
 type: skills
 title: skills-sh-assistant-ui-skills-assistant-ui
 summary: >-
-  # assistant-ui Architecture
+  # How assistant-ui fits together
 
-  ## Layers
+  ## The layers
 
-  Each layer depends only on the layers below it.
+  | Layer | Owns | Where it lives |
 
-  ### UI: elements and primitives
+  | --- | --- | --- |
 
-  Primitives from `@assistant-ui/react` are unstyled, Radix-style parts
-  (`ThreadPrimitive.Root`, `ComposerPrimitive.Input`, `MessagePrimitive.Parts`,
-  ...) that read and write through the aui client, never against the backend
-  directly. Elements are styled compositions of those primitives that the CLI
-  copies into `components/assistant-ui/elements/`; runtime-connected ones carry
-  the `.aui.tsx` suffix and standalone ones take props.
+  | Elements | Styling and layout | Your project,
+  `components/assistant-ui/elements/` |
 
-  ### The aui client
+  | Primitives | Behavior, accessibility, keyboard support; no styles |
+  `@assistant-ui/react` |
 
-  `useAui()` returns an `AssistantClient`: one property accessor per registered
-  scope plus `subscribe` and `on`. Application code uses it instead of the
-  runtime object.
+  | The `aui` client | One way to read state and call actions for every scope |
+  `@assistant-ui/store`, re-exported by `@assistant-ui/react` |
 
-  ```tsx
+  | Runtime | Messages, composer, the current run, branches, threads |
+  `@assistant-ui/core`, plus an adapter package for the backend |
 
-  import { useAui, useAuiState, useAuiEvent } from "@assistant-ui/react";
+  | Backend | The model call, server tools, keys, authorization | Your server or
+  an agent platform |
 
-  const aui = useAui();
+  | Assistant Cloud, optional | Stored threads, files, run reports, scores | A
+  hosted service |
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -38,6 +37,6 @@ upstream_ref: https://skills.sh/assistant-ui/skills/assistant-ui
 github_stars: 5
 github_forks: 2
 github_is_organization: true
-retrieved_at: 2026-12-24T14:32:13.859Z
-content_sha256: 00cee1aff4625b7865384ede0fc064e9915f640dfc3df70f2916c1677382a56c
+retrieved_at: 2026-12-25T14:26:16.408Z
+content_sha256: f79bc736f739e546657a34c1ba850009bd505489236920784445b4268ea99d13
 ---

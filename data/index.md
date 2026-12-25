@@ -23,126 +23,10 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:00.364Z
+retrieved_at: 2026-12-25T14:25:53.773Z
 content_sha256: 7b5990d3f6ffcb35a5cc96dfd30085980e5f276196aadc7d441d10d09b43471e
 ---
 |/data/agentskills-skill|
-
----
-stable_id: skills/carmahhawwari-ui-design-brain-skill
-type: skills
-title: carmahhawwari-ui-design-brain-skill
-summary: >-
-  ---
-
-  name: ui-design-brain
-
-  description: Generate production-grade UI using real component patterns and
-  best practices from 60+ documented interface components. Use when the user
-  asks to build web interfaces, pages, dashboards, forms, navigation, or any UI
-  — ensures modern, minimal, SaaS-quality output grounded in design system
-  conventions rather than generic AI patterns.
-
-  license: Complete terms in LICENSE.txt
-
-  ---
-
-  # UI Design Brain
-
-  This skill provides a curated knowledge base of 60+ UI component patterns
-  sourced from [component.gallery](https://component.gallery) and enriched with
-  best practices, layout guidance, and usage rules. It replaces generic guessing
-  with real design-system knowledge when generating interfaces.
-
-  **Before writing any UI code**, consult this skill to select the right
-  components and follow their best practices. Read
-  [components.md](components.md) for the full reference.
-
-  ## When to Use This Skill
-
-  Apply whenever the user asks to build, design, or generate:
-tags: []
-source_url: https://raw.githubusercontent.com/carmahhawwari/ui-design-brain/main/SKILL.md
-license: ""
-upstream_ref: https://github.com/carmahhawwari/ui-design-brain
-github_stars: 641
-github_forks: 58
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:10.184Z
-content_sha256: 89e6ee68cef797d2b5c822043c478972db0dfda1ccef534f87c1687f4c3f6ec0
----
-|/data/carmahhawwari-ui-design-brain-skill|
-
----
-stable_id: example/github-markup-readme
-type: example
-title: github-markup-readme
-summary: >-
-  GitHub Markup
-
-  =============
-
-  This library is the **first step** of a journey that every markup file in a
-  repository goes on before it is rendered on GitHub.com:
-
-  1. `github-markup` selects an _underlying library_ to convert the raw markup
-  to HTML. See the list of [supported markup formats](#markups) below.
-
-  1. The HTML is sanitized, aggressively removing things that could harm you and
-  your kin—such as `script` tags, inline-styles, and `class` or `id` attributes.
-
-  1. Syntax highlighting is performed on code blocks. See
-  [github/linguist](https://github.com/github/linguist#syntax-highlighting) for
-  more information about syntax highlighting.
-
-  1. The HTML is passed through other filters that add special sauce, such as
-  emoji, task lists, named anchors, CDN caching for images, and autolinking.
-
-  1. The resulting HTML is rendered on GitHub.com.
-
-  Please note that **only the first step** is covered by this gem — the rest
-  happens on GitHub.com.  In particular, `markup` itself does no sanitization of
-  the resulting HTML, as it expects that to be covered by whatever pipeline is
-  consuming the HTML.
-
-  Please see our [contributing guidelines](CONTRIBUTING.md) before reporting an
-  issue.
-tags: []
-source_url: https://raw.githubusercontent.com/github/markup/master/README.md
-license: ""
-upstream_ref: ""
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.903Z
-content_sha256: 409b48844ee1629801caadccdce5f90d775c1b6be12e83742ce0b328808afc7f
----
-|/data/github-markup-readme|
-
----
-stable_id: skills/github-skill-actionbook-rust-skills-m04-zero-cost
-type: skills
-title: m04-zero-cost
-summary: "CRITICAL: Use for generics, traits, zero-cost abstraction. Triggers:
-  E0277, E0308, E0599, generic, trait, impl, dyn, where, monomorphization,
-  static dispatch, dynamic dispatch, impl Trait, trait bound not satisfied, 泛型,
-  特征, 零成本抽象, 单态化"
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-actionbook
-  - github-repo-rust-skills
-source_url: https://raw.githubusercontent.com/actionbook/rust-skills/main/skills/m04-zero-cost/SKILL.md
-license: ""
-upstream_ref: https://github.com/actionbook/rust-skills/blob/main/skills/m04-zero-cost/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:38.890Z
-content_sha256: 3a2eed8faf0a0087aa5c823d66341123cc6f43ef36d1767c3fdbcc86cf8b4b54
----
-|/data/github-skill-actionbook-rust-skills-m04-zero-cost|
 
 ---
 stable_id: skills/github-skill-agno-agi-agno-git-workflow-cdbf56f5
@@ -161,104 +45,10 @@ upstream_ref: https://github.com/agno-agi/agno/blob/main/cookbook/02_agents/16_s
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.017Z
+retrieved_at: 2026-12-25T14:29:45.754Z
 content_sha256: f7c93d25f3d18d937331eac825ad08147416c22992db98afe1bab170f399d732
 ---
 |/data/github-skill-agno-agi-agno-git-workflow-cdbf56f5|
-
----
-stable_id: skills/github-skill-anthropics-knowledge-work-plugins-call-prep
-type: skills
-title: call-prep
-summary: Prepare for a customer or prospect call using Common Room signals.
-  Triggers on 'prep me for my call with [company]', 'prepare for a meeting with
-  [company]', 'what should I know before talking to [company]', or any call
-  preparation request.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-communication
-  - github-owner-anthropics
-  - github-repo-knowledge-work-plugins
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/call-prep/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/skills/call-prep/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.121Z
-content_sha256: 3ab3182742fe02b05b745fcd7b5e170d7721381ebb7d5687185249c512ffd44f
----
-|/data/github-skill-anthropics-knowledge-work-plugins-call-prep|
-
----
-stable_id: skills/github-skill-composiohq-awesome-claude-skills-forcemanager-automation-185f86fa
-type: skills
-title: forcemanager-automation
-summary: Automate Forcemanager tasks via Rube MCP (Composio). Always search
-  tools first for current schemas.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-productivity-tasks
-  - github-owner-composiohq
-  - github-repo-awesome-claude-skills
-source_url: https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/composio-skills/forcemanager-automation/SKILL.md
-license: ""
-upstream_ref: https://github.com/ComposioHQ/awesome-claude-skills/blob/master/composio-skills/forcemanager-automation/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.367Z
-content_sha256: 2df436e1a15073c3a2dba36d4b2caa85dffb362413ee35fa0cb61fe561258849
----
-|/data/github-skill-composiohq-awesome-claude-skills-forcemanager-automation-185f86fa|
-
----
-stable_id: skills/github-skill-composiohq-awesome-claude-skills-ip2location-io-automation-e171a20b
-type: skills
-title: ip2location-io-automation
-summary: Automate Ip2location IO tasks via Rube MCP (Composio). Always search
-  tools first for current schemas.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-productivity-tasks
-  - github-owner-composiohq
-  - github-repo-awesome-claude-skills
-source_url: https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/composio-skills/ip2location-io-automation/SKILL.md
-license: ""
-upstream_ref: https://github.com/ComposioHQ/awesome-claude-skills/blob/master/composio-skills/ip2location-io-automation/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.477Z
-content_sha256: 9d97fd2f3e0b46186b51284313f1c7123df6ec79c1d45c9d57c6eb323ba81122
----
-|/data/github-skill-composiohq-awesome-claude-skills-ip2location-io-automation-e171a20b|
-
----
-stable_id: skills/github-skill-composiohq-awesome-claude-skills-kickbox-automation-3347ff5a
-type: skills
-title: kickbox-automation
-summary: Automate Kickbox tasks via Rube MCP (Composio). Always search tools
-  first for current schemas.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-productivity-tasks
-  - github-owner-composiohq
-  - github-repo-awesome-claude-skills
-source_url: https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/composio-skills/kickbox-automation/SKILL.md
-license: ""
-upstream_ref: https://github.com/ComposioHQ/awesome-claude-skills/blob/master/composio-skills/kickbox-automation/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.564Z
-content_sha256: af9fe0d1f5271243ae5584a05649b47db516845e350fa6609ea7289a012f76da
----
-|/data/github-skill-composiohq-awesome-claude-skills-kickbox-automation-3347ff5a|
 
 ---
 stable_id: skills/github-skill-coreyhaines31-marketingskills-programmatic-seo
@@ -281,59 +71,10 @@ upstream_ref: https://github.com/coreyhaines31/marketingskills/blob/main/skills/
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:39.643Z
+retrieved_at: 2026-12-25T14:29:47.337Z
 content_sha256: f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00
 ---
 |/data/github-skill-coreyhaines31-marketingskills-programmatic-seo|
-
----
-stable_id: skills/github-skill-darrenhinde-openagentscontrol-task-breakdown
-type: skills
-title: task-breakdown
-summary: Break down complex features into atomic, verifiable subtasks with
-  dependency tracking. Use when implementing multi-step workflows, complex
-  features requiring multiple files, or when the user requests task planning.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-productivity-tasks
-  - github-owner-darrenhinde
-  - github-repo-openagentscontrol
-source_url: https://raw.githubusercontent.com/darrenhinde/OpenAgentsControl/main/plugins/claude-code/skills/task-breakdown/SKILL.md
-license: ""
-upstream_ref: https://github.com/darrenhinde/OpenAgentsControl/blob/main/plugins/claude-code/skills/task-breakdown/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.003Z
-content_sha256: 1787142d7a588474118d5fde5927779cd56d0da476acc0454fccc9af4671a39b
----
-|/data/github-skill-darrenhinde-openagentscontrol-task-breakdown|
-
----
-stable_id: skills/github-skill-davepoon-buildwithclaude-content-research-writer
-type: skills
-title: content-research-writer
-summary: Assists in writing high-quality content by conducting research, adding
-  citations, improving hooks, iterating on outlines, and providing real-time
-  feedback on each section. Transforms your writing process from solo effort to
-  collaborative partnership.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-davepoon
-  - github-repo-buildwithclaude
-source_url: https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/all-skills/skills/content-research-writer/SKILL.md
-license: ""
-upstream_ref: https://github.com/davepoon/buildwithclaude/blob/main/plugins/all-skills/skills/content-research-writer/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.062Z
-content_sha256: 1e2e8681cf7ba31550ac69151ec3fcb427559bcd3a92dc5e3b7070b7f4e076d3
----
-|/data/github-skill-davepoon-buildwithclaude-content-research-writer|
 
 ---
 stable_id: skills/github-skill-davila7-claude-code-templates-scientific-schematics
@@ -356,34 +97,10 @@ upstream_ref: https://github.com/davila7/claude-code-templates/blob/main/cli-too
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.119Z
+retrieved_at: 2026-12-25T14:29:48.348Z
 content_sha256: 0ffbbb6c89e2a58b5d7fee718ab10db7ac663243eac22adb441722b278bd7da0
 ---
 |/data/github-skill-davila7-claude-code-templates-scientific-schematics|
-
----
-stable_id: skills/github-skill-davila7-claude-code-templates-writing-hookify-rules
-type: skills
-title: Writing Hookify Rules
-summary: This skill should be used when the user asks to "create a hookify
-  rule", "write a hook rule", "configure hookify", "add a hookify rule", or
-  needs guidance on hookify rule syntax and patterns.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-davila7
-  - github-repo-claude-code-templates
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/productivity/writing-rules/SKILL.md
-license: ""
-upstream_ref: https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/productivity/writing-rules/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.205Z
-content_sha256: cf7a6a0b92092f44c6532bd9af7189748a9c3b4d044005418230b08cc99ac55c
----
-|/data/github-skill-davila7-claude-code-templates-writing-hookify-rules|
 
 ---
 stable_id: skills/github-skill-deanpeters-product-manager-skills-pestel-analysis
@@ -404,7 +121,7 @@ upstream_ref: https://github.com/deanpeters/Product-Manager-Skills/blob/main/ski
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.259Z
+retrieved_at: 2026-12-25T14:29:48.545Z
 content_sha256: 78b9aea0238e7ef47cbd3b4c8775da7e193da0784fe10d1a304fcb0b37255492
 ---
 |/data/github-skill-deanpeters-product-manager-skills-pestel-analysis|
@@ -430,7 +147,7 @@ upstream_ref: https://github.com/Dicklesworthstone/pi_agent_rust/blob/main/tests
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.340Z
+retrieved_at: 2026-12-25T14:29:48.796Z
 content_sha256: 3f2a4dcade9871009e99d23342a686cd1b5079e27feb1be20d32a0fb7932bf89
 ---
 |/data/github-skill-dicklesworthstone-pi-agent-rust-deploying-monitoring-stacks|
@@ -460,7 +177,7 @@ upstream_ref: https://github.com/Dicklesworthstone/pi_agent_rust/blob/main/tests
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.422Z
+retrieved_at: 2026-12-25T14:29:49.069Z
 content_sha256: ab8c99b15d77cc8fdcf284afec72cac2906494e6d9a0f04c04cf5b583451cb61
 ---
 |/data/github-skill-dicklesworthstone-pi-agent-rust-websocket-client-creator|
@@ -487,7 +204,7 @@ upstream_ref: https://github.com/Dicklesworthstone/pi_agent_rust/blob/main/tests
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.480Z
+retrieved_at: 2026-12-25T14:29:49.314Z
 content_sha256: 3554dc2f0ca6550c01f71a3ea7c5a72899fc18bb3f3534e2593966a16be5f46a
 ---
 |/data/github-skill-dicklesworthstone-pi-agent-rust-windsurf-common-errors|
@@ -510,54 +227,10 @@ upstream_ref: https://github.com/dlt-hub/dlt/blob/devel/.claude/skills/review-pr
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.559Z
+retrieved_at: 2026-12-25T14:29:49.579Z
 content_sha256: 8b27824183e2da0b4f1bbf68918fb2c7fce71a87c64ee69a71fc41804959823c
 ---
 |/data/github-skill-dlt-hub-dlt-review-pr|
-
----
-stable_id: skills/github-skill-epicweb-dev-epic-stack-epic-ui-guidelines
-type: skills
-title: epic-ui-guidelines
-summary: Guide on UI/UX guidelines, accessibility, and component usage for Epic Stack
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-epicweb-dev
-  - github-repo-epic-stack
-source_url: https://raw.githubusercontent.com/epicweb-dev/epic-stack/main/docs/skills/epic-ui-guidelines/SKILL.md
-license: ""
-upstream_ref: https://github.com/epicweb-dev/epic-stack/blob/main/docs/skills/epic-ui-guidelines/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.715Z
-content_sha256: 74bcb9051bf6c222bb994885d81abe0c6b227bbf9913a48e6a594cfd1ff9bec9
----
-|/data/github-skill-epicweb-dev-epic-stack-epic-ui-guidelines|
-
----
-stable_id: skills/github-skill-florianbruniaux-claude-code-ultimate-guide-rtk-optimizer
-type: skills
-title: rtk-optimizer
-summary: Optimize command outputs with RTK (Rust Token Killer) for 70% token reduction
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-florianbruniaux
-  - github-repo-claude-code-ultimate-guide
-source_url: https://raw.githubusercontent.com/FlorianBruniaux/claude-code-ultimate-guide/main/examples/skills/rtk-optimizer/SKILL.md
-license: ""
-upstream_ref: https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/examples/skills/rtk-optimizer/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.770Z
-content_sha256: e19056d495c90184930e2eaf133f8bfa10302325bbb74fe0ce7ab3a3a4a1cedb
----
-|/data/github-skill-florianbruniaux-claude-code-ultimate-guide-rtk-optimizer|
 
 ---
 stable_id: skills/github-skill-github-awesome-copilot-copilot-instructions-blueprint-generator
@@ -579,37 +252,10 @@ upstream_ref: https://github.com/github/awesome-copilot/blob/main/skills/copilot
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.813Z
+retrieved_at: 2026-12-25T14:29:50.105Z
 content_sha256: e53409119442128e2afbc2b48ad1b286fb23b884934de26dd088b3a375fcfb2b
 ---
 |/data/github-skill-github-awesome-copilot-copilot-instructions-blueprint-generator|
-
----
-stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-ideogram-common-errors
-type: skills
-title: ideogram-common-errors
-summary: |-
-  Diagnose and fix Ideogram common errors and exceptions.
-  Use when encountering Ideogram errors, debugging failed requests,
-  or troubleshooting integration issues.
-  Trigger with phrases like "ideogram error", "fix ideogram",
-  "ideogram not working", "debug ideogram".
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-jeremylongshore
-  - github-repo-claude-code-plugins-plus-skills
-source_url: https://raw.githubusercontent.com/jeremylongshore/claude-code-plugins-plus-skills/main/plugins/saas-packs/ideogram-pack/skills/ideogram-common-errors/SKILL.md
-license: ""
-upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/plugins/saas-packs/ideogram-pack/skills/ideogram-common-errors/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:40.990Z
-content_sha256: e0e325ec01274f3e80d0733a5e3a3395d62d3c843c42266af90ee12ab13cca6e
----
-|/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-ideogram-common-errors|
 
 ---
 stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-juicebox-migration-deep-dive
@@ -638,8 +284,8 @@ upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.033Z
-content_sha256: e7dd00cf7c538317b45fca97a6fdf7943f9ab96dc7288432fdf0355f931dc8e5
+retrieved_at: 2026-12-25T14:29:50.376Z
+content_sha256: ed1d9ddae717753febc2d0eae69a412b3c1c469f9a106e459fe63d50eff29382
 ---
 |/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-juicebox-migration-deep-dive|
 
@@ -667,68 +313,10 @@ upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.113Z
+retrieved_at: 2026-12-25T14:29:50.619Z
 content_sha256: f90728957446755eb912a7f14e7ae2a6084c12af1f6ace33b7c71d0351111ab8
 ---
 |/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-klingai-pricing-basics|
-
----
-stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-prisma-schema-helper
-type: skills
-title: prisma-schema-helper
-summary: >-
-  Configure with prisma schema helper operations. Auto-activating skill for
-  Backend Development.
-
-  Triggers on: prisma schema helper, prisma schema helper
-
-  Part of the Backend Development skill category. Use when working with prisma
-  schema helper functionality. Trigger with phrases like "prisma schema helper",
-  "prisma helper", "prisma".
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-jeremylongshore
-  - github-repo-claude-code-plugins-plus-skills
-source_url: https://raw.githubusercontent.com/jeremylongshore/claude-code-plugins-plus-skills/main/skills/06-backend-dev/prisma-schema-helper/SKILL.md
-license: ""
-upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/skills/06-backend-dev/prisma-schema-helper/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.230Z
-content_sha256: 09ebe6c94fecc834e2e01489f574ecba69fc2511f566dcb414385d1dad70467f
----
-|/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-prisma-schema-helper|
-
----
-stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-testing-load-balancers
-type: skills
-title: testing-load-balancers
-summary: >-
-  Validate load balancer behavior, failover, and traffic distribution.
-
-  Use when performing specialized testing.
-
-  Trigger with phrases like "test load balancer", "validate failover", or "check
-  traffic distribution".
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-jeremylongshore
-  - github-repo-claude-code-plugins-plus-skills
-source_url: https://raw.githubusercontent.com/jeremylongshore/claude-code-plugins-plus-skills/main/plugins/testing/load-balancer-tester/skills/testing-load-balancers/SKILL.md
-license: ""
-upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/plugins/testing/load-balancer-tester/skills/testing-load-balancers/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.325Z
-content_sha256: f0476d8adeaa8caa6d6b894da4d00c1431103cc9ebd944b64099b3b46c3a560a
----
-|/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-testing-load-balancers|
 
 ---
 stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-twinmind-security-basics
@@ -752,8 +340,8 @@ upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.408Z
-content_sha256: 42941f63a5c9e33468bdb06845cc6da901093b6ac21b257159e7fc896044a89e
+retrieved_at: 2026-12-25T14:29:51.001Z
+content_sha256: 0861b68f408fd4fd76a05df3566760ff279d9a30ff91cc3de1656ad51cf31d0e
 ---
 |/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-twinmind-security-basics|
 
@@ -784,40 +372,10 @@ upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.450Z
-content_sha256: d4a3aa04d091c69ad67f145ffc2044aa097680296360167cacaf685e5720a8f3
+retrieved_at: 2026-12-25T14:29:51.241Z
+content_sha256: 9aaf74297dce3a4b926591699b8aabaa72794d493f095ca4f04f24fff9dc57a4
 ---
 |/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-vercel-upgrade-migration|
-
----
-stable_id: skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-websocket-client-creator
-type: skills
-title: websocket-client-creator
-summary: >-
-  Create websocket client creator operations. Auto-activating skill for API
-  Integration.
-
-  Triggers on: websocket client creator, websocket client creator
-
-  Part of the API Integration skill category. Use when working with websocket
-  client creator functionality. Trigger with phrases like "websocket client
-  creator", "websocket creator", "websocket".
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-jeremylongshore
-  - github-repo-claude-code-plugins-plus-skills
-source_url: https://raw.githubusercontent.com/jeremylongshore/claude-code-plugins-plus-skills/main/skills/16-api-integration/websocket-client-creator/SKILL.md
-license: ""
-upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/skills/16-api-integration/websocket-client-creator/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.504Z
-content_sha256: c7b3790391ac4fd36314473b1df6156c5aea98473497821da0d43f0f99c5d104
----
-|/data/github-skill-jeremylongshore-claude-code-plugins-plus-skills-websocket-client-creator|
 
 ---
 stable_id: skills/github-skill-kevoreilly-capev2-cape-sandbox-developer
@@ -837,7 +395,7 @@ upstream_ref: https://github.com/kevoreilly/CAPEv2/blob/master/SKILLS.md
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.628Z
+retrieved_at: 2026-12-25T14:29:51.566Z
 content_sha256: b1dfab5a9df3ed14afd9ed702e9534073ec3628447a54ea658fd0a347c3a1656
 ---
 |/data/github-skill-kevoreilly-capev2-cape-sandbox-developer|
@@ -861,82 +419,10 @@ upstream_ref: https://github.com/kurtosis-tech/kurtosis/blob/main/skills/cluster
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.725Z
+retrieved_at: 2026-12-25T14:29:51.799Z
 content_sha256: b1fdde0f27221a9223b6a79b4c2946da391dacc758f7320f745ca1c79fc14912
 ---
 |/data/github-skill-kurtosis-tech-kurtosis-cluster-manage|
-
----
-stable_id: skills/github-skill-luongnv89-claude-howto-brand-voice-consistency
-type: skills
-title: brand-voice-consistency
-summary: Ensure all communication matches brand voice and tone guidelines. Use
-  when creating marketing copy, customer communications, public-facing content,
-  or when users mention brand voice, tone, or writing style.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-luongnv89
-  - github-repo-claude-howto
-source_url: https://raw.githubusercontent.com/luongnv89/claude-howto/main/03-skills/brand-voice/SKILL.md
-license: ""
-upstream_ref: https://github.com/luongnv89/claude-howto/blob/main/03-skills/brand-voice/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.932Z
-content_sha256: 322d026bb2294ba41be30c08f2665d6b3a60aeb5f9c86f089be87a3c9731ca6b
----
-|/data/github-skill-luongnv89-claude-howto-brand-voice-consistency|
-
----
-stable_id: skills/github-skill-mukul975-anthropic-cybersecurity-skills-analyzing-ransomware-leak-site-intelligence
-type: skills
-title: analyzing-ransomware-leak-site-intelligence
-summary: Monitor and analyze ransomware group data leak sites (DLS) to track
-  victim postings, extract threat intelligence on group tactics, and assess
-  sector-specific ransomware risk for proactive defense.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-mukul975
-  - github-repo-anthropic-cybersecurity-skills
-source_url: https://raw.githubusercontent.com/mukul975/Anthropic-Cybersecurity-Skills/main/skills/analyzing-ransomware-leak-site-intelligence/SKILL.md
-license: ""
-upstream_ref: https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/skills/analyzing-ransomware-leak-site-intelligence/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:41.997Z
-content_sha256: 099ca40332f2905363f22d3338e28fc983734df160b009510ef1e8c55b79e87e
----
-|/data/github-skill-mukul975-anthropic-cybersecurity-skills-analyzing-ransomware-leak-site-intelligence|
-
----
-stable_id: skills/github-skill-neolabhq-context-engineering-kit-sadd-multi-agent-patterns
-type: skills
-title: sadd:multi-agent-patterns
-summary: Design multi-agent architectures for complex tasks. Use when
-  single-agent context limits are exceeded, when tasks decompose naturally into
-  subtasks, or when specializing agents improves quality.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-productivity-tasks
-  - github-owner-neolabhq
-  - github-repo-context-engineering-kit
-source_url: https://raw.githubusercontent.com/NeoLabHQ/context-engineering-kit/master/plugins/sadd/skills/multi-agent-patterns/SKILL.md
-license: ""
-upstream_ref: https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/multi-agent-patterns/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:42.083Z
-content_sha256: 2d223dd152ae8dfda1bda6b3e604220373d377708d93409061eb2d5739e2f19b
----
-|/data/github-skill-neolabhq-context-engineering-kit-sadd-multi-agent-patterns|
 
 ---
 stable_id: skills/github-skill-novuhq-novu-react-email
@@ -957,108 +443,10 @@ upstream_ref: https://github.com/novuhq/novu/blob/next/.agents/skills/react-emai
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:42.161Z
+retrieved_at: 2026-12-25T14:29:52.172Z
 content_sha256: 188d1556f5601bd3dbd9f0e57f9cbba9cbd7fad1ff75a1597fa7cbe7f15a73c6
 ---
 |/data/github-skill-novuhq-novu-react-email|
-
----
-stable_id: skills/github-skill-onmax-nuxt-skills-nuxt-seo
-type: skills
-title: nuxt-seo
-summary: Nuxt SEO meta-module with robots, sitemap, og-image, schema-org. Use
-  when configuring SEO, generating sitemaps, creating OG images, or adding
-  structured data.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-transportation
-  - github-owner-onmax
-  - github-repo-nuxt-skills
-source_url: https://raw.githubusercontent.com/onmax/nuxt-skills/main/skills/nuxt-seo/SKILL.md
-license: ""
-upstream_ref: https://github.com/onmax/nuxt-skills/blob/main/skills/nuxt-seo/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:42.245Z
-content_sha256: 254b902fbdd467b08ff7c2556f02dec2afc99fcd47583e02d1f31f9c30e8fbb3
----
-|/data/github-skill-onmax-nuxt-skills-nuxt-seo|
-
----
-stable_id: skills/github-skill-openai-openai-agents-python-pr-draft-summary
-type: skills
-title: pr-draft-summary
-summary: Create a PR title and draft description after substantive code changes
-  are finished. Trigger when wrapping up a moderate-or-larger change (runtime
-  code, tests, build config, docs with behavior impact) and you need the
-  PR-ready summary block with change summary plus PR draft text.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-openai
-  - github-repo-openai-agents-python
-source_url: https://raw.githubusercontent.com/openai/openai-agents-python/main/.agents/skills/pr-draft-summary/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/openai-agents-python/blob/main/.agents/skills/pr-draft-summary/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:42.308Z
-content_sha256: 8fef61405bfe32bd1c017ccfa9c455b4f169d21814a2b78c6083e163ec06737f
----
-|/data/github-skill-openai-openai-agents-python-pr-draft-summary|
-
----
-stable_id: skills/github-skill-openclaw-openclaw-gh-issues
-type: skills
-title: gh-issues
-summary: "Fetch GitHub issues, spawn sub-agents to implement fixes and open PRs,
-  then monitor and address PR review comments. Usage: /gh-issues [owner/repo]
-  [--label bug] [--limit 5] [--milestone v1.0] [--assignee @me] [--fork
-  user/repo] [--watch] [--interval 5] [--reviews-only] [--cron] [--dry-run]
-  [--model glm-5] [--notify-channel -1002381931352]"
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-git-github
-  - github-owner-openclaw
-  - github-repo-openclaw
-source_url: https://raw.githubusercontent.com/openclaw/openclaw/main/skills/gh-issues/SKILL.md
-license: ""
-upstream_ref: https://github.com/openclaw/openclaw/blob/main/skills/gh-issues/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:42.398Z
-content_sha256: 14531626d8196cb26baa8a9c5c3ea8ad941aae903ef8033c9225410ed1e37a3b
----
-|/data/github-skill-openclaw-openclaw-gh-issues|
-
----
-stable_id: skills/github-skill-prompt-security-clawsec-claw-release
-type: skills
-title: claw-release
-summary: Release automation for Claw skills and website. Guides through version
-  bumping, tagging, and release verification.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-prompt-security
-  - github-repo-clawsec
-source_url: https://raw.githubusercontent.com/prompt-security/clawsec/main/skills/claw-release/SKILL.md
-license: ""
-upstream_ref: https://github.com/prompt-security/clawsec/blob/main/skills/claw-release/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.513Z
-content_sha256: f6f326b1b91a0ce92cb7d159b0207ed47a94837c751f8ae3798921a4ff747d8c
----
-|/data/github-skill-prompt-security-clawsec-claw-release|
 
 ---
 stable_id: skills/github-skill-quickwit-oss-quickwit-simple-pr
@@ -1077,7 +465,7 @@ upstream_ref: https://github.com/quickwit-oss/quickwit/blob/main/.claude/skills/
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.575Z
+retrieved_at: 2026-12-25T14:29:54.993Z
 content_sha256: 465ec53738d70b2103e5c3bcc53837884b914d7a517b217f8fa856179e0eda13
 ---
 |/data/github-skill-quickwit-oss-quickwit-simple-pr|
@@ -1099,58 +487,10 @@ upstream_ref: https://github.com/quickwit-oss/tantivy/blob/main/.claude/skills/s
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.638Z
+retrieved_at: 2026-12-25T14:29:55.281Z
 content_sha256: 1cfa210ff5fcefe144f4968411f8656b9874aad4e79180e54847356cefe2f390
 ---
 |/data/github-skill-quickwit-oss-tantivy-simple-pr|
-
----
-stable_id: skills/github-skill-resend-react-email-react-email
-type: skills
-title: react-email
-summary: Use when creating HTML email templates with React components - welcome
-  emails, password resets, notifications, order confirmations, newsletters, or
-  transactional emails.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-communication
-  - github-owner-resend
-  - github-repo-react-email
-source_url: https://raw.githubusercontent.com/resend/react-email/canary/skills/react-email/SKILL.md
-license: ""
-upstream_ref: https://github.com/resend/react-email/blob/canary/skills/react-email/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.686Z
-content_sha256: 6316bdbe822e49f93a709e81bc011569d1a1ea20f7de78cd33ea8a0501ad79b7
----
-|/data/github-skill-resend-react-email-react-email|
-
----
-stable_id: skills/github-skill-sickn33-antigravity-awesome-skills-hubspot-integration
-type: skills
-title: hubspot-integration
-summary: "Expert patterns for HubSpot CRM integration including OAuth
-  authentication, CRM objects, associations, batch operations, webhooks, and
-  custom objects. Covers Node.js and Python SDKs. Use when: hubs..."
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-sickn33
-  - github-repo-antigravity-awesome-skills
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/hubspot-integration/SKILL.md
-license: ""
-upstream_ref: https://github.com/sickn33/antigravity-awesome-skills/blob/main/skills/hubspot-integration/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.755Z
-content_sha256: 0b448f8fae3c754d5359715de37f37b6303a0d810668ab811ef01daf7e8ac730
----
-|/data/github-skill-sickn33-antigravity-awesome-skills-hubspot-integration|
 
 ---
 stable_id: skills/github-skill-sickn33-antigravity-awesome-skills-outlook-calendar-automation
@@ -1171,7 +511,7 @@ upstream_ref: https://github.com/sickn33/antigravity-awesome-skills/blob/main/sk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.818Z
+retrieved_at: 2026-12-25T14:29:55.425Z
 content_sha256: 76e6e9433aa4d2b0a203a54a7ad6d2069577602b7df9f5954a74bb5017c63a11
 ---
 |/data/github-skill-sickn33-antigravity-awesome-skills-outlook-calendar-automation|
@@ -1195,7 +535,7 @@ upstream_ref: https://github.com/sickn33/antigravity-awesome-skills/blob/main/sk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:43.877Z
+retrieved_at: 2026-12-25T14:29:55.628Z
 content_sha256: 05de6b8d56727bae0a27e44dc14e9551cebc402c3fdd2f7426cced12e1122594
 ---
 |/data/github-skill-sickn33-antigravity-awesome-skills-upstash-qstash|
@@ -1220,7 +560,7 @@ upstream_ref: https://github.com/vllm-project/vllm-ascend/blob/main/.agents/skil
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.086Z
+retrieved_at: 2026-12-25T14:29:56.118Z
 content_sha256: 5daa57b7435d70a279181b534a116bbeca730d263e28ca5ae1a6ce870580cda2
 ---
 |/data/github-skill-vllm-project-vllm-ascend-vllm-ascend-model-adapter|
@@ -1243,37 +583,10 @@ upstream_ref: https://github.com/wavetermdev/waveterm/blob/main/.kilocode/skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.146Z
+retrieved_at: 2026-12-25T14:29:56.381Z
 content_sha256: 53b5f9666ec2ac61b8f3cf08e554ddf611b751e28795a84dd34f91fd20939203
 ---
 |/data/github-skill-wavetermdev-waveterm-electron-api|
-
----
-stable_id: skills/github-skill-zjunlp-skillnet-webshop-query-parser
-type: skills
-title: webshop-query-parser
-summary: This skill extracts key constraints and product requirements from a
-  user's shopping query. It should be triggered when the agent receives a new
-  shopping instruction, to identify product attributes (e.g., 'gluten free'),
-  price limits (e.g., 'lower than 140.00 dollars'), and other specifications.
-  The skill outputs a structured set of search criteria to guide subsequent
-  product discovery.
-tags:
-  - github-skill-search
-  - source-github-code-search
-  - category-uncategorized
-  - github-owner-zjunlp
-  - github-repo-skillnet
-source_url: https://raw.githubusercontent.com/zjunlp/SkillNet/main/experiments/src/skills/webshop/webshop-query-parser/SKILL.md
-license: ""
-upstream_ref: https://github.com/zjunlp/SkillNet/blob/main/experiments/src/skills/webshop/webshop-query-parser/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.270Z
-content_sha256: 83ad60b67e2aabc8db03e1e6c43f39fd385ae9c53293a575a9defa3ed79aa53f
----
-|/data/github-skill-zjunlp-skillnet-webshop-query-parser|
 
 ---
 stable_id: skills/knowledge-work-plugins-bio-research-skills-instrument-data-to-allotrope-skill
@@ -1299,65 +612,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.302Z
+retrieved_at: 2026-12-25T14:26:03.877Z
 content_sha256: 6167bf1731e568b63110a8f27e987cfe386f44e64cd2d78d9080d5d7628a79c5
 ---
 |/data/knowledge-work-plugins-bio-research-skills-instrument-data-to-allotrope-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-nextflow-development-skill
-type: skills
-title: nextflow-development
-summary: Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on
-  sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data—either
-  local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow,
-  FASTQ analysis, variant calling, gene expression, differential expression, GEO
-  reanalysis, GSE/GSM/SRR accessions, or samplesheet creation.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/nextflow-development/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/nextflow-development/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.409Z
-content_sha256: f30017df5d499427a701ec6cedfc5c9948ca3bd04ee1a2b6a585a29cd93ad0d7
----
-|/data/knowledge-work-plugins-bio-research-skills-nextflow-development-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-scientific-problem-selection-skill
-type: skills
-title: scientific-problem-selection
-summary: This skill should be used when scientists need help with research
-  problem selection, project ideation, troubleshooting stuck projects, or
-  strategic scientific decisions. Use this skill when users ask to pitch a new
-  research idea, work through a project problem, evaluate project risks, plan
-  research strategy, navigate decision trees, or get help choosing what
-  scientific problem to work on. Typical requests include "I have an idea for a
-  project", "I'm stuck on my research", "help me evaluate this project", "what
-  should I work on", or "I need strategic advice about my research".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/scientific-problem-selection/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/scientific-problem-selection/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.565Z
-content_sha256: 9ec99e3e5b2f4cd7474ef2bb8a1b10ee1f97dbe688c7723c7ec0b18deb8ff0f4
----
-|/data/knowledge-work-plugins-bio-research-skills-scientific-problem-selection-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-bio-research-skills-scvi-tools-skill
@@ -1385,7 +643,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.459Z
+retrieved_at: 2026-12-25T14:26:04.272Z
 content_sha256: 03a69b32b77db86afe5f87b75db2ae4c92b03b6e9e16e2c5e66cde2d4ad9c5bc
 ---
 |/data/knowledge-work-plugins-bio-research-skills-scvi-tools-skill|
@@ -1411,35 +669,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.525Z
+retrieved_at: 2026-12-25T14:26:04.520Z
 content_sha256: 49cb573916deec6fcf6cc2cb1b573469cbc8c34b84326597ce2db22d0202393f
 ---
 |/data/knowledge-work-plugins-bio-research-skills-single-cell-rna-qc-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-start-skill
-type: skills
-title: start
-summary: Set up your bio-research environment and explore available tools. Use
-  when first getting oriented with the plugin, checking which literature,
-  drug-discovery, or visualization MCP servers are connected, or surveying
-  available analysis skills before starting a new project.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/start/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/start/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.569Z
-content_sha256: 6016fe5c28952feef14ac851134b35b56a1c86614d9163d21fb82205d7e7694b
----
-|/data/knowledge-work-plugins-bio-research-skills-start-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-cowork-plugin-management-skills-cowork-plugin-customizer-skill
@@ -1462,61 +695,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/cow
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.120Z
+retrieved_at: 2026-12-25T14:26:05.869Z
 content_sha256: d7a9455692f26479806b837aef09d4711b74f82b6e32ef304a5c33ae8feb441f
 ---
 |/data/knowledge-work-plugins-cowork-plugin-management-skills-cowork-plugin-customizer-skill|
-
----
-stable_id: skills/knowledge-work-plugins-cowork-plugin-management-skills-create-cowork-plugin-skill
-type: skills
-title: create-cowork-plugin
-summary: Guide users through creating a new plugin from scratch in a cowork
-  session. Use when users want to create a plugin, build a plugin, make a new
-  plugin, develop a plugin, scaffold a plugin, start a plugin from scratch, or
-  design a plugin. This skill requires Cowork mode with access to the outputs
-  directory for delivering the final .plugin file.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-cowork-plugin-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-coding-agents-ides
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.389Z
-content_sha256: 4769717426502a5517ae9d512095b49c223cccb0223e20268dfa6a44ef18ab94
----
-|/data/knowledge-work-plugins-cowork-plugin-management-skills-create-cowork-plugin-skill|
-
----
-stable_id: skills/knowledge-work-plugins-customer-support-skills-customer-escalation-skill
-type: skills
-title: customer-escalation
-summary: Package an escalation for engineering, product, or leadership with full
-  context. Use when a bug needs engineering attention beyond normal support,
-  multiple customers report the same issue, a customer is threatening to churn,
-  or an issue has sat unresolved past its SLA.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-customer-support
-  - plugin-component-skills
-  - plugin-skill
-  - category-communication
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/customer-support/skills/customer-escalation/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/customer-escalation/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.685Z
-content_sha256: 90c33574a41371e8e116aaf40237141adcd6075ef8bcb9de993de2b543867b3e
----
-|/data/knowledge-work-plugins-customer-support-skills-customer-escalation-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-customer-support-skills-customer-research-skill
@@ -1538,7 +720,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/cus
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.580Z
+retrieved_at: 2026-12-25T14:26:06.724Z
 content_sha256: 9c504672d26dbb01ad4bb527a5352399760503aea0edf83bd3695e6bc346a128
 ---
 |/data/knowledge-work-plugins-customer-support-skills-customer-research-skill|
@@ -1563,7 +745,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/cus
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.721Z
+retrieved_at: 2026-12-25T14:28:15.992Z
 content_sha256: 1a201228b75a98fc3b5d45090cb7443d50df204b2ee748bfc8970790a64f0026
 ---
 |/data/knowledge-work-plugins-customer-support-skills-draft-response-skill|
@@ -1588,172 +770,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/cus
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.611Z
+retrieved_at: 2026-12-25T14:28:15.545Z
 content_sha256: cfc300f5ecc5128910a8ff04514d565a45ca9178bf1dc2a40cc40e2ce4db9292
 ---
 |/data/knowledge-work-plugins-customer-support-skills-kb-article-skill|
-
----
-stable_id: skills/knowledge-work-plugins-customer-support-skills-ticket-triage-skill
-type: skills
-title: ticket-triage
-summary: Triage incoming support tickets by categorizing issues, assigning
-  priority (P1-P4), and recommending routing. Use when a new ticket or customer
-  issue comes in, when assessing severity, or when deciding which team should
-  handle an issue.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-customer-support
-  - plugin-component-skills
-  - plugin-skill
-  - category-communication
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/customer-support/skills/ticket-triage/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/ticket-triage/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.421Z
-content_sha256: d0e5e95443e358ad2a74811b196071d10807ca95aa20351ab5760feeecee1294
----
-|/data/knowledge-work-plugins-customer-support-skills-ticket-triage-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-analyze-skill
-type: skills
-title: analyze
-summary: Answer data questions -- from quick lookups to full analyses. Use when
-  looking up a single metric, investigating what's driving a trend or drop,
-  comparing segments over time, or preparing a formal data report for
-  stakeholders.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/analyze/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/analyze/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.089Z
-content_sha256: 4ee816363d944c7a959e43384576d979a414f37fff7071c0bfb8935aae10143e
----
-|/data/knowledge-work-plugins-data-skills-analyze-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-build-dashboard-skill
-type: skills
-title: build-dashboard
-summary: Build an interactive HTML dashboard with charts, filters, and tables.
-  Use when creating an executive overview with KPI cards, turning query results
-  into a shareable self-contained report, building a team monitoring snapshot,
-  or needing multiple charts with filters in one browser-openable file.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/build-dashboard/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/build-dashboard/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.143Z
-content_sha256: 6f23faa0b266820a23096f76df9d83e6b67597af4fc8c3306b4eba7e9f409f99
----
-|/data/knowledge-work-plugins-data-skills-build-dashboard-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-create-viz-skill
-type: skills
-title: create-viz
-summary: Create publication-quality visualizations with Python. Use when turning
-  query results or a DataFrame into a chart, selecting the right chart type for
-  a trend or comparison, generating a plot for a report or presentation, or
-  needing an interactive chart with hover and zoom.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/create-viz/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/create-viz/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.148Z
-content_sha256: 3b13a9c2c9d2b1d36f9c323d952d93f578216f2094bc80d4be6fd4ccbfe9b77d
----
-|/data/knowledge-work-plugins-data-skills-create-viz-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-data-context-extractor-skill
-type: skills
-title: data-context-extractor
-summary: >-
-  Generate or improve a company-specific data analysis skill by extracting
-  tribal knowledge from analysts.
-
-  BOOTSTRAP MODE - Triggers: "Create a data context skill", "Set up data
-  analysis for our warehouse", "Help me create a skill for our database",
-  "Generate a data skill for [company]" → Discovers schemas, asks key questions,
-  generates initial skill with reference files
-
-  ITERATION MODE - Triggers: "Add context about [domain]", "The skill needs more
-  info about [topic]", "Update the data skill with
-  [metrics/tables/terminology]", "Improve the [domain] reference" → Loads
-  existing skill, asks targeted questions, appends/updates reference files
-
-  Use when data analysts want Claude to understand their company's specific data
-  warehouse, terminology, metrics definitions, and common query patterns.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/data-context-extractor/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/data-context-extractor/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.777Z
-content_sha256: 6d05dec52ac3667b551898b9eb943f5ee08141bc8d2fabb69a8e39bb9ce7c754
----
-|/data/knowledge-work-plugins-data-skills-data-context-extractor-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-data-visualization-skill
-type: skills
-title: data-visualization
-summary: Create effective data visualizations with Python (matplotlib, seaborn,
-  plotly). Use when building charts, choosing the right chart type for a
-  dataset, creating publication-quality figures, or applying design principles
-  like accessibility and color theory.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/data-visualization/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/data-visualization/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.690Z
-content_sha256: 5811e8b3547cda6bc8af118aaf0d7589e8861cdc9facce6372dc78aea99ab87d
----
-|/data/knowledge-work-plugins-data-skills-data-visualization-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-data-skills-explore-data-skill
@@ -1775,7 +795,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/dat
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.207Z
+retrieved_at: 2026-12-25T14:28:17.347Z
 content_sha256: af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2
 ---
 |/data/knowledge-work-plugins-data-skills-explore-data-skill|
@@ -1800,61 +820,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/dat
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.736Z
+retrieved_at: 2026-12-25T14:25:58.496Z
 content_sha256: dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a
 ---
 |/data/knowledge-work-plugins-data-skills-sql-queries-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-statistical-analysis-skill
-type: skills
-title: statistical-analysis
-summary: Apply statistical methods including descriptive stats, trend analysis,
-  outlier detection, and hypothesis testing. Use when analyzing distributions,
-  testing for significance, detecting anomalies, computing correlations, or
-  interpreting statistical results.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/statistical-analysis/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/statistical-analysis/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.608Z
-content_sha256: 91a15cfc144efffcd622b09827362a73993a3ff30e3a78114801832477c9f8a0
----
-|/data/knowledge-work-plugins-data-skills-statistical-analysis-skill|
-
----
-stable_id: skills/knowledge-work-plugins-data-skills-validate-data-skill
-type: skills
-title: validate-data
-summary: QA an analysis before sharing -- methodology, accuracy, and bias
-  checks. Use when reviewing an analysis before a stakeholder presentation,
-  spot-checking calculations and aggregation logic, verifying a SQL query's
-  results look right, or assessing whether conclusions are actually supported by
-  the data.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-data
-  - plugin-component-skills
-  - plugin-skill
-  - category-data-analytics
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/data/skills/validate-data/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/validate-data/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.100Z
-content_sha256: 1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b
----
-|/data/knowledge-work-plugins-data-skills-validate-data-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-data-skills-write-query-skill
@@ -1877,7 +846,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/dat
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.039Z
+retrieved_at: 2026-12-25T14:28:17.189Z
 content_sha256: 4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e
 ---
 |/data/knowledge-work-plugins-data-skills-write-query-skill|
@@ -1901,7 +870,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/des
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.897Z
+retrieved_at: 2026-12-25T14:26:21.171Z
 content_sha256: ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f
 ---
 |/data/knowledge-work-plugins-design-skills-accessibility-review-skill|
@@ -1925,7 +894,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/des
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.807Z
+retrieved_at: 2026-12-25T14:26:20.708Z
 content_sha256: 3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd
 ---
 |/data/knowledge-work-plugins-design-skills-design-critique-skill|
@@ -1949,58 +918,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/des
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.737Z
+retrieved_at: 2026-12-25T14:26:20.237Z
 content_sha256: 38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7
 ---
 |/data/knowledge-work-plugins-design-skills-design-handoff-skill|
-
----
-stable_id: skills/knowledge-work-plugins-design-skills-design-system-skill
-type: skills
-title: design-system
-summary: Audit, document, or extend your design system. Use when checking for
-  naming inconsistencies or hardcoded values across components, writing
-  documentation for a component's variants, states, and accessibility notes, or
-  designing a new pattern that fits the existing system.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-design
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/design/skills/design-system/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-system/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.700Z
-content_sha256: fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445
----
-|/data/knowledge-work-plugins-design-skills-design-system-skill|
-
----
-stable_id: skills/knowledge-work-plugins-design-skills-research-synthesis-skill
-type: skills
-title: research-synthesis
-summary: Synthesize user research into themes, insights, and recommendations.
-  Use when you have interview transcripts, survey results, usability test notes,
-  support tickets, or NPS responses that need to be distilled into patterns,
-  user segments, and prioritized next steps.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-design
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/design/skills/research-synthesis/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/research-synthesis/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.680Z
-content_sha256: 40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1
----
-|/data/knowledge-work-plugins-design-skills-research-synthesis-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-design-skills-user-research-skill
@@ -2021,34 +942,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/des
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.863Z
+retrieved_at: 2026-12-25T14:26:21.051Z
 content_sha256: fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156
 ---
 |/data/knowledge-work-plugins-design-skills-user-research-skill|
-
----
-stable_id: skills/knowledge-work-plugins-design-skills-ux-copy-skill
-type: skills
-title: ux-copy
-summary: Write or review UX copy — microcopy, error messages, empty states,
-  CTAs. Trigger with "write copy for", "what should this button say?", "review
-  this error message", or when naming a CTA, wording a confirmation dialog,
-  filling an empty state, or writing onboarding text.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-design
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/design/skills/ux-copy/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/ux-copy/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.634Z
-content_sha256: d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7
----
-|/data/knowledge-work-plugins-design-skills-ux-copy-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-engineering-skills-architecture-skill
@@ -2069,7 +966,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/eng
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.225Z
+retrieved_at: 2026-12-25T14:28:17.592Z
 content_sha256: de7db3170a3ae1a894c70ef6cb555fe15618ed9b9674d20895eda3d2a0a5f9a2
 ---
 |/data/knowledge-work-plugins-engineering-skills-architecture-skill|
@@ -2093,202 +990,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/eng
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.295Z
+retrieved_at: 2026-12-25T14:26:23.565Z
 content_sha256: 6303932f1b301c614a6f5a0099cd87a19e1cd1b7cbfa1a1e11e996edbca6426b
 ---
 |/data/knowledge-work-plugins-engineering-skills-code-review-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-debug-skill
-type: skills
-title: debug
-summary: Structured debugging session — reproduce, isolate, diagnose, and fix.
-  Trigger with an error message or stack trace, "this works in staging but not
-  prod", "something broke after the deploy", or when behavior diverges from
-  expected and the cause isn't obvious.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/debug/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/debug/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.273Z
-content_sha256: e50bb92cbcb2715139f3a3cb9ff282a8f0f9ae794f8f35d81338654e2601d32a
----
-|/data/knowledge-work-plugins-engineering-skills-debug-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-deploy-checklist-skill
-type: skills
-title: deploy-checklist
-summary: Pre-deployment verification checklist. Use when about to ship a
-  release, deploying a change with database migrations or feature flags,
-  verifying CI status and approvals before going to production, or documenting
-  rollback triggers ahead of time.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/deploy-checklist/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/deploy-checklist/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.216Z
-content_sha256: 85ca53dc471970e3e12c36ec814ebf5f6cb9419016c55adb05ff34789bae3be9
----
-|/data/knowledge-work-plugins-engineering-skills-deploy-checklist-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-documentation-skill
-type: skills
-title: documentation
-summary: Write and maintain technical documentation. Trigger with "write docs
-  for", "document this", "create a README", "write a runbook", "onboarding
-  guide", or when the user needs help with any form of technical writing — API
-  docs, architecture docs, or operational runbooks.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/documentation/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/documentation/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.318Z
-content_sha256: 1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50
----
-|/data/knowledge-work-plugins-engineering-skills-documentation-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-incident-response-skill
-type: skills
-title: incident-response
-summary: Triage and manage production incidents. Trigger with "we have an
-  incident", "production is down", "something is broken", "there's an outage",
-  "SEV1", or when the user describes a production issue needing immediate
-  response.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/incident-response/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/incident-response/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.347Z
-content_sha256: 9eaa7a974c90395ac7116e82710f74546f38e69f735d78f684ee13fd79646e9a
----
-|/data/knowledge-work-plugins-engineering-skills-incident-response-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-standup-skill
-type: skills
-title: standup
-summary: Generate a standup update from recent activity. Use when preparing for
-  daily standup, summarizing yesterday's commits and PRs and ticket moves,
-  formatting work into yesterday/today/blockers, or structuring a few rough
-  notes into a shareable update.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/standup/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/standup/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.317Z
-content_sha256: 598d9082631326ee810056c787188ee021c6325f990989732ba178ea111adf45
----
-|/data/knowledge-work-plugins-engineering-skills-standup-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-system-design-skill
-type: skills
-title: system-design
-summary: Design systems, services, and architectures. Trigger with "design a
-  system for", "how should we architect", "system design for", "what's the right
-  architecture for", or when the user needs help with API design, data modeling,
-  or service boundaries.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/system-design/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/system-design/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.338Z
-content_sha256: 8f28eca99f2208872fc2483fcc93326b628f4f73116e91309a95e05da86a0ab5
----
-|/data/knowledge-work-plugins-engineering-skills-system-design-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-tech-debt-skill
-type: skills
-title: tech-debt
-summary: Identify, categorize, and prioritize technical debt. Trigger with "tech
-  debt", "technical debt audit", "what should we refactor", "code health", or
-  when the user asks about code quality, refactoring priorities, or maintenance
-  backlog.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/tech-debt/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/tech-debt/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.304Z
-content_sha256: ed3b4b1450c0fd9b8dad17313b5a4fafd8e6947d380b79b36a2e8259f3b1df0f
----
-|/data/knowledge-work-plugins-engineering-skills-tech-debt-skill|
-
----
-stable_id: skills/knowledge-work-plugins-engineering-skills-testing-strategy-skill
-type: skills
-title: testing-strategy
-summary: Design test strategies and test plans. Trigger with "how should we
-  test", "test strategy for", "write tests for", "test plan", "what tests do we
-  need", or when the user needs help with testing approaches, coverage, or test
-  architecture.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-engineering
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/engineering/skills/testing-strategy/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/testing-strategy/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.245Z
-content_sha256: 5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e
----
-|/data/knowledge-work-plugins-engineering-skills-testing-strategy-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-digest-skill
@@ -2310,34 +1015,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.807Z
+retrieved_at: 2026-12-25T14:28:21.190Z
 content_sha256: d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-digest-skill|
-
----
-stable_id: skills/knowledge-work-plugins-enterprise-search-skills-knowledge-synthesis-skill
-type: skills
-title: knowledge-synthesis
-summary: Combines search results from multiple sources into coherent,
-  deduplicated answers with source attribution. Handles confidence scoring based
-  on freshness and authority, and summarizes large result sets effectively.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-enterprise-search
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/enterprise-search/skills/knowledge-synthesis/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/enterprise-search/skills/knowledge-synthesis/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.230Z
-content_sha256: 8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6
----
-|/data/knowledge-work-plugins-enterprise-search-skills-knowledge-synthesis-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-search-skill
@@ -2359,35 +1040,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.748Z
+retrieved_at: 2026-12-25T14:28:20.969Z
 content_sha256: 5330512ac1f71c4526a7cb8a072902053220a924db052fbace20d584d7cf1d52
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-search-skill|
-
----
-stable_id: skills/knowledge-work-plugins-enterprise-search-skills-search-strategy-skill
-type: skills
-title: search-strategy
-summary: Query decomposition and multi-source search orchestration. Breaks
-  natural language questions into targeted searches per source, translates
-  queries into source-specific syntax, ranks results by relevance, and handles
-  ambiguity and fallback strategies.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-enterprise-search
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/enterprise-search/skills/search-strategy/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/enterprise-search/skills/search-strategy/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.284Z
-content_sha256: 71d5ba2d219a72d696e079885cba2fb5455ba5da6b1404491f8b945bdd8694c6
----
-|/data/knowledge-work-plugins-enterprise-search-skills-search-strategy-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-source-management-skill
@@ -2408,35 +1064,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.191Z
+retrieved_at: 2026-12-25T14:26:06.099Z
 content_sha256: 221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-source-management-skill|
-
----
-stable_id: skills/knowledge-work-plugins-finance-skills-audit-support-skill
-type: skills
-title: audit-support
-summary: Support SOX 404 compliance with control testing methodology, sample
-  selection, and documentation standards. Use when generating testing
-  workpapers, selecting audit samples, classifying control deficiencies, or
-  preparing for internal or external audits.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-finance
-  - plugin-component-skills
-  - plugin-skill
-  - category-finance
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/finance/skills/audit-support/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/audit-support/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.745Z
-content_sha256: 6e53c9529c42bb92c11d00a58af5119f7383903d9cb3b911625089fec2ff4784
----
-|/data/knowledge-work-plugins-finance-skills-audit-support-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-finance-skills-close-management-skill
@@ -2457,35 +1088,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/fin
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.824Z
+retrieved_at: 2026-12-25T14:26:00.685Z
 content_sha256: 6c2df93bcd15eddf65017445fa44f3eb0b16a755711a5e0602d73ca595e73732
 ---
 |/data/knowledge-work-plugins-finance-skills-close-management-skill|
-
----
-stable_id: skills/knowledge-work-plugins-finance-skills-financial-statements-skill
-type: skills
-title: financial-statements
-summary: Generate income statements, balance sheets, and cash flow statements
-  with GAAP presentation and period-over-period comparison. Use when preparing
-  financial statements, running flux analysis, or creating P&L reports with
-  variance commentary.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-finance
-  - plugin-component-skills
-  - plugin-skill
-  - category-finance
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/finance/skills/financial-statements/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/financial-statements/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.789Z
-content_sha256: 1a9ba1cc85495eef32fa250b8a4c05e4854430af574a290b855f919dbb557dfc
----
-|/data/knowledge-work-plugins-finance-skills-financial-statements-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-finance-skills-journal-entry-prep-skill
@@ -2507,35 +1113,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/fin
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.864Z
+retrieved_at: 2026-12-25T14:26:00.810Z
 content_sha256: 122715fb18246c2f04d31a5f7c07584ecbfc5c0b46ee09b4c0f4557767d7351e
 ---
 |/data/knowledge-work-plugins-finance-skills-journal-entry-prep-skill|
-
----
-stable_id: skills/knowledge-work-plugins-finance-skills-journal-entry-skill
-type: skills
-title: journal-entry
-summary: Prepare journal entries with proper debits, credits, and supporting
-  detail. Use when booking month-end accruals (AP, payroll, prepaid), recording
-  depreciation or amortization, posting revenue recognition or deferred revenue
-  adjustments, or documenting an entry for audit review.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-finance
-  - plugin-component-skills
-  - plugin-skill
-  - category-finance
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/finance/skills/journal-entry/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/journal-entry/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.360Z
-content_sha256: c085de41feb0b8c74771cdd631fff1f668ec253938c69fee47b6a953fc03a266
----
-|/data/knowledge-work-plugins-finance-skills-journal-entry-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-finance-skills-reconciliation-skill
@@ -2557,7 +1138,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/fin
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.907Z
+retrieved_at: 2026-12-25T14:26:00.937Z
 content_sha256: aa17e90539f4d4d84130c910c7f527236bfaa71977c4c03493c8e8e515ddeea6
 ---
 |/data/knowledge-work-plugins-finance-skills-reconciliation-skill|
@@ -2582,7 +1163,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/fin
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.424Z
+retrieved_at: 2026-12-25T14:28:17.907Z
 content_sha256: 5e5939a070a25d9696b27aaec6c20e64084e6f58637994b2f7ec92744074ea23
 ---
 |/data/knowledge-work-plugins-finance-skills-sox-testing-skill|
@@ -2607,7 +1188,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/fin
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.694Z
+retrieved_at: 2026-12-25T14:26:00.545Z
 content_sha256: 467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1
 ---
 |/data/knowledge-work-plugins-finance-skills-variance-analysis-skill|
@@ -2631,106 +1212,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/hum
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.786Z
+retrieved_at: 2026-12-25T14:28:16.216Z
 content_sha256: 1af196cd1c38cdb96565eadebcf13fa25e979469b3e06f4791e18baa7f2534a6
 ---
 |/data/knowledge-work-plugins-human-resources-skills-comp-analysis-skill|
-
----
-stable_id: skills/knowledge-work-plugins-human-resources-skills-draft-offer-skill
-type: skills
-title: draft-offer
-summary: Draft an offer letter with comp details and terms. Use when a candidate
-  is ready for an offer, assembling a total comp package (base, equity, signing
-  bonus), writing the offer letter text itself, or prepping negotiation guidance
-  for the hiring manager.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-human-resources
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/human-resources/skills/draft-offer/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/draft-offer/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.964Z
-content_sha256: b50f677f4c8fb769b9cd0be51cd250e0e21a4530d579d5f400b7d7b1b1a63ea9
----
-|/data/knowledge-work-plugins-human-resources-skills-draft-offer-skill|
-
----
-stable_id: skills/knowledge-work-plugins-human-resources-skills-interview-prep-skill
-type: skills
-title: interview-prep
-summary: Create structured interview plans with competency-based questions and
-  scorecards. Trigger with "interview plan for", "interview questions for", "how
-  should we interview", "scorecard for", or when the user is preparing to
-  interview candidates.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-human-resources
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/human-resources/skills/interview-prep/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/interview-prep/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.731Z
-content_sha256: c687311babdeccf086aa5f6d86dcbfc3a9d1b8bb7124f072450ffa4315d98c4c
----
-|/data/knowledge-work-plugins-human-resources-skills-interview-prep-skill|
-
----
-stable_id: skills/knowledge-work-plugins-human-resources-skills-onboarding-skill
-type: skills
-title: onboarding
-summary: Generate an onboarding checklist and first-week plan for a new hire.
-  Use when someone has a start date coming up, building the pre-start task list
-  (accounts, equipment, buddy), scheduling Day 1 and Week 1, or setting
-  30/60/90-day goals for a new team member.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-human-resources
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/human-resources/skills/onboarding/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/onboarding/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.822Z
-content_sha256: c9210cdd00f8c2998a01c6d1310a8742aafa82a5861fb7c1c18686b72a56da97
----
-|/data/knowledge-work-plugins-human-resources-skills-onboarding-skill|
-
----
-stable_id: skills/knowledge-work-plugins-human-resources-skills-org-planning-skill
-type: skills
-title: org-planning
-summary: Headcount planning, org design, and team structure optimization.
-  Trigger with "org planning", "headcount plan", "team structure", "reorg", "who
-  should we hire next", or when the user is thinking about team size, reporting
-  structure, or organizational design.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-human-resources
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/human-resources/skills/org-planning/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/org-planning/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.910Z
-content_sha256: b3c6e33d251487225485c7fe455586f0cd490b282d7e41054273fa60820891ea
----
-|/data/knowledge-work-plugins-human-resources-skills-org-planning-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-human-resources-skills-people-report-skill
@@ -2751,7 +1236,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/hum
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.971Z
+retrieved_at: 2026-12-25T14:28:16.714Z
 content_sha256: e68d00be15a681da288e6023df095a952add099db2c14873c47a69e3ab3634b8
 ---
 |/data/knowledge-work-plugins-human-resources-skills-people-report-skill|
@@ -2776,7 +1261,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/hum
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.891Z
+retrieved_at: 2026-12-25T14:28:16.457Z
 content_sha256: a34e3f49e7c8619f07fd218cb2b6a6d57572dd7a0a78c72977dcd1739578e588
 ---
 |/data/knowledge-work-plugins-human-resources-skills-performance-review-skill|
@@ -2800,60 +1285,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/hum
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.031Z
+retrieved_at: 2026-12-25T14:28:16.969Z
 content_sha256: 5fc79b5e81922431b5665d33552dcce7de499e2680b4a81720cb4e2a68015edf
 ---
 |/data/knowledge-work-plugins-human-resources-skills-policy-lookup-skill|
-
----
-stable_id: skills/knowledge-work-plugins-human-resources-skills-recruiting-pipeline-skill
-type: skills
-title: recruiting-pipeline
-summary: Track and manage recruiting pipeline stages. Trigger with "recruiting
-  update", "candidate pipeline", "how many candidates", "hiring status", or when
-  the user discusses sourcing, screening, interviewing, or extending offers.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-human-resources
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/human-resources/skills/recruiting-pipeline/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/recruiting-pipeline/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.946Z
-content_sha256: a00b442f701faa6eb65b8ecc8fcf375d5a33ec827b987ba8b04edaef0e90b92f
----
-|/data/knowledge-work-plugins-human-resources-skills-recruiting-pipeline-skill|
-
----
-stable_id: skills/knowledge-work-plugins-legal-skills-brief-skill
-type: skills
-title: brief
-summary: Generate contextual briefings for legal work — daily summary, topic
-  research, or incident response. Use when starting your day and need a scan of
-  legal-relevant items across email, calendar, and contracts, when researching a
-  specific legal question across internal sources, or when a developing
-  situation (data breach, litigation threat, regulatory inquiry) needs rapid
-  context.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-legal
-  - plugin-component-skills
-  - plugin-skill
-  - category-uncategorized
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/legal/skills/brief/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/skills/brief/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.513Z
-content_sha256: 7f1d6d63a74e14e76729d161bf76f2f624b1441d7e4655708e493083a0b93bd2
----
-|/data/knowledge-work-plugins-legal-skills-brief-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-legal-skills-compliance-check-skill
@@ -2877,86 +1312,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/leg
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.465Z
+retrieved_at: 2026-12-25T14:28:20.442Z
 content_sha256: 8dff8ebe7eda9ad5e38f3faf1016a7fc1eeba65bcdb7f5ae45ea507824bbc1c2
 ---
 |/data/knowledge-work-plugins-legal-skills-compliance-check-skill|
-
----
-stable_id: skills/knowledge-work-plugins-legal-skills-legal-response-skill
-type: skills
-title: legal-response
-summary: Generate a response to a common legal inquiry using configured
-  templates, with built-in escalation checks for situations that shouldn't use a
-  templated reply. Use when responding to data subject requests, litigation hold
-  notices, vendor legal questions, NDA requests from business teams, or
-  subpoenas.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-legal
-  - plugin-component-skills
-  - plugin-skill
-  - category-uncategorized
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/legal/skills/legal-response/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/skills/legal-response/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.333Z
-content_sha256: b3a0585ee00a53ccb159fbf5b7dd4d4b45c39e5e65cc8f4f39cbb134fef493db
----
-|/data/knowledge-work-plugins-legal-skills-legal-response-skill|
-
----
-stable_id: skills/knowledge-work-plugins-legal-skills-legal-risk-assessment-skill
-type: skills
-title: legal-risk-assessment
-summary: Assess and classify legal risks using a severity-by-likelihood
-  framework with escalation criteria. Use when evaluating contract risk,
-  assessing deal exposure, classifying issues by severity, or determining
-  whether a matter needs senior counsel or outside legal review.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-legal
-  - plugin-component-skills
-  - plugin-skill
-  - category-uncategorized
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/legal/skills/legal-risk-assessment/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/skills/legal-risk-assessment/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.204Z
-content_sha256: 9f7985e3a98ac8419b52067cdaa1b72f754fa38c20489e7f0bf9de36347d4d89
----
-|/data/knowledge-work-plugins-legal-skills-legal-risk-assessment-skill|
-
----
-stable_id: skills/knowledge-work-plugins-legal-skills-meeting-briefing-skill
-type: skills
-title: meeting-briefing
-summary: Prepare structured briefings for meetings with legal relevance and
-  track resulting action items. Use when preparing for contract negotiations,
-  board meetings, compliance reviews, or any meeting where legal context,
-  background research, or action tracking is needed.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-legal
-  - plugin-component-skills
-  - plugin-skill
-  - category-uncategorized
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/legal/skills/meeting-briefing/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/skills/meeting-briefing/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:04.168Z
-content_sha256: 4d19bc2ddb2138d1b306b150c5d0900ce0a398d5ab690b8eba8101ef33d98baa
----
-|/data/knowledge-work-plugins-legal-skills-meeting-briefing-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-legal-skills-review-contract-skill
@@ -2979,7 +1338,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/leg
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.380Z
+retrieved_at: 2026-12-25T14:28:19.917Z
 content_sha256: 3a6413475f51adedbff130f4d5aabbeeacfb2abd323e0338bc91c21937fbfb76
 ---
 |/data/knowledge-work-plugins-legal-skills-review-contract-skill|
@@ -3005,7 +1364,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/leg
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.267Z
+retrieved_at: 2026-12-25T14:28:19.684Z
 content_sha256: bf702fbe7d21073c3e6952ee2c72f66bf6c56fc806b3abb7e44d7863d7534682
 ---
 |/data/knowledge-work-plugins-legal-skills-signature-request-skill|
@@ -3031,36 +1390,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/leg
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.433Z
+retrieved_at: 2026-12-25T14:28:20.162Z
 content_sha256: 767a8f6759268e003ee882af8dfb56579aca2121b9dc49a2c65c4e77de93f768
 ---
 |/data/knowledge-work-plugins-legal-skills-triage-nda-skill|
-
----
-stable_id: skills/knowledge-work-plugins-legal-skills-vendor-check-skill
-type: skills
-title: vendor-check
-summary: Check the status of existing agreements with a vendor across all
-  connected systems — CLM, CRM, email, and document storage — with gap analysis
-  and upcoming deadlines. Use when onboarding or renewing a vendor, when you
-  need a consolidated view of what's signed and what's missing (MSA, DPA, SOW),
-  or when checking for approaching expirations and surviving obligations.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-legal
-  - plugin-component-skills
-  - plugin-skill
-  - category-uncategorized
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/legal/skills/vendor-check/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/skills/vendor-check/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.225Z
-content_sha256: 38be57a5e9e959874d2cb78e8493211664bc452e6225cb5bdbb8b12e6f444d2e
----
-|/data/knowledge-work-plugins-legal-skills-vendor-check-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-brand-review-skill
@@ -3083,36 +1416,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.475Z
+retrieved_at: 2026-12-25T14:28:18.187Z
 content_sha256: 759f29397a908c32521080247292a4e1c52ac01643bea70ccd6e807e86c1fa4b
 ---
 |/data/knowledge-work-plugins-marketing-skills-brand-review-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-campaign-plan-skill
-type: skills
-title: campaign-plan
-summary: Generate a full campaign brief with objectives, audience, messaging,
-  channel strategy, content calendar, and success metrics. Use when planning a
-  product launch, lead-gen push, or awareness campaign, when you need a
-  week-by-week content calendar with dependencies, or when translating a
-  marketing goal into a structured, executable plan.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/campaign-plan/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/campaign-plan/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.786Z
-content_sha256: f0b146074b64ee0fd52f7864e30191eab83878c8c1e3e7cf24754e13c7dbfad3
----
-|/data/knowledge-work-plugins-marketing-skills-campaign-plan-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-competitive-brief-skill
@@ -3135,7 +1442,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.682Z
+retrieved_at: 2026-12-25T14:28:18.913Z
 content_sha256: c1e5442facbc3206ac6a77392bef009fe9aff4ba7c2678e2f4118be2f6be82b3
 ---
 |/data/knowledge-work-plugins-marketing-skills-competitive-brief-skill|
@@ -3160,36 +1467,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:05.354Z
+retrieved_at: 2026-12-25T14:26:02.022Z
 content_sha256: 17f0bfd536502a91c760accaa1ae6c0c76c3812973571729664133e282c5dded
 ---
 |/data/knowledge-work-plugins-marketing-skills-content-creation-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-draft-content-skill
-type: skills
-title: draft-content
-summary: Draft blog posts, social media, email newsletters, landing pages, press
-  releases, and case studies with channel-specific formatting and SEO
-  recommendations. Use when writing any marketing content, when you need
-  headline or subject line options, or when adapting a message for a specific
-  platform, audience, and brand voice.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/draft-content/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/draft-content/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.649Z
-content_sha256: 0bfe029dcc039ff71a76b0fec3c5d900fba0e447eb9dcd505ab25b14be3577fd
----
-|/data/knowledge-work-plugins-marketing-skills-draft-content-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-marketing-skills-email-sequence-skill
@@ -3212,7 +1493,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.617Z
+retrieved_at: 2026-12-25T14:28:18.677Z
 content_sha256: 4303252cbe340b19945b3e58d46430fdf42ea47b3e26d985e3ef1d6da5e36021
 ---
 |/data/knowledge-work-plugins-marketing-skills-email-sequence-skill|
@@ -3238,36 +1519,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/mar
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.549Z
+retrieved_at: 2026-12-25T14:28:18.437Z
 content_sha256: 997397e23ba5124cdcbbf17e4be9f5cb36f2a2145b5648e02b2852c91c3cc140
 ---
 |/data/knowledge-work-plugins-marketing-skills-performance-report-skill|
-
----
-stable_id: skills/knowledge-work-plugins-marketing-skills-seo-audit-skill
-type: skills
-title: seo-audit
-summary: Run a comprehensive SEO audit — keyword research, on-page analysis,
-  content gaps, technical checks, and competitor comparison. Use when assessing
-  a site's SEO health, when finding keyword opportunities and content gaps
-  competitors own, or when you need a prioritized action plan split into quick
-  wins and strategic investments.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-marketing
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/seo-audit/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/seo-audit/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.741Z
-content_sha256: 25008ccdda6f4d9b7ba05f11120d0b9cc976c2d0b04f3d86605e63b1a54a8c40
----
-|/data/knowledge-work-plugins-marketing-skills-seo-audit-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-operations-skills-capacity-plan-skill
@@ -3288,82 +1543,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ope
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.903Z
+retrieved_at: 2026-12-25T14:28:19.084Z
 content_sha256: 3b8f1379471eae19e5be26c750681ad0c6054f4c8cdbf79c94309fcf46957ea8
 ---
 |/data/knowledge-work-plugins-operations-skills-capacity-plan-skill|
-
----
-stable_id: skills/knowledge-work-plugins-operations-skills-change-request-skill
-type: skills
-title: change-request
-summary: Create a change management request with impact analysis and rollback
-  plan. Use when proposing a system or process change that needs approval,
-  preparing a change record for CAB review, documenting risk and rollback steps
-  before a deployment, or planning stakeholder communications for a rollout.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-operations
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/change-request/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/change-request/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.025Z
-content_sha256: b1ee71cc1fecb22c7d27e2e00171f5d62fb54c405095b51098dacfea0447d8d7
----
-|/data/knowledge-work-plugins-operations-skills-change-request-skill|
-
----
-stable_id: skills/knowledge-work-plugins-operations-skills-compliance-tracking-skill
-type: skills
-title: compliance-tracking
-summary: Track compliance requirements and audit readiness. Trigger with
-  "compliance", "audit prep", "SOC 2", "ISO 27001", "GDPR", "regulatory
-  requirement", or when the user needs help tracking, preparing for, or
-  documenting compliance activities.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-operations
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/compliance-tracking/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/compliance-tracking/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.410Z
-content_sha256: 644d393abdfddc8c37f7a7804f601e7bbd476e95571e6dcb4d916e478ba8ebd5
----
-|/data/knowledge-work-plugins-operations-skills-compliance-tracking-skill|
-
----
-stable_id: skills/knowledge-work-plugins-operations-skills-process-doc-skill
-type: skills
-title: process-doc
-summary: Document a business process — flowcharts, RACI, and SOPs. Use when
-  formalizing a process that lives in someone's head, building a RACI to clarify
-  who owns what, writing an SOP for a handoff or audit, or capturing the
-  exceptions and edge cases of how work actually gets done.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-operations
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/process-doc/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-doc/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.990Z
-content_sha256: fceeeddb363e813ba831f9f2de1adb4c7e45ad179366bbb9ea9e40377abe96a9
----
-|/data/knowledge-work-plugins-operations-skills-process-doc-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-operations-skills-process-optimization-skill
@@ -3384,7 +1567,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ope
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.365Z
+retrieved_at: 2026-12-25T14:26:22.010Z
 content_sha256: 14099838fdbfca24057e934fc22ed17f94629c5e9c9cec470f32e3063d0575f9
 ---
 |/data/knowledge-work-plugins-operations-skills-process-optimization-skill|
@@ -3408,60 +1591,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ope
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:16.284Z
+retrieved_at: 2026-12-25T14:26:21.659Z
 content_sha256: 82e29810a762c396a56f92bbd5c5afd252f7a07c6be69a246c28f7b82c4086d9
 ---
 |/data/knowledge-work-plugins-operations-skills-risk-assessment-skill|
-
----
-stable_id: skills/knowledge-work-plugins-operations-skills-runbook-skill
-type: skills
-title: runbook
-summary: Create or update an operational runbook for a recurring task or
-  procedure. Use when documenting a task that on-call or ops needs to run
-  repeatably, turning tribal knowledge into exact step-by-step commands, adding
-  troubleshooting and rollback steps to an existing procedure, or writing
-  escalation paths for when things go wrong.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-operations
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/runbook/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/runbook/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.871Z
-content_sha256: c5c3eaa4c22fff96ec7239ce67eb3e100661b20a2818749e2f7ee21787233185
----
-|/data/knowledge-work-plugins-operations-skills-runbook-skill|
-
----
-stable_id: skills/knowledge-work-plugins-operations-skills-status-report-skill
-type: skills
-title: status-report
-summary: Generate a status report with KPIs, risks, and action items. Use when
-  writing a weekly or monthly update for leadership, summarizing project health
-  with green/yellow/red status, surfacing risks and decisions that need
-  stakeholder attention, or turning a pile of project tracker activity into a
-  readable narrative.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-operations
-  - plugin-component-skills
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/status-report/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/status-report/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.821Z
-content_sha256: 8c3a21075294a5c5b7a1a7930613e53f0afbdbc12cf9e05d4bd08e6950c0a0d9
----
-|/data/knowledge-work-plugins-operations-skills-status-report-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-operations-skills-vendor-review-skill
@@ -3482,7 +1615,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ope
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:03.939Z
+retrieved_at: 2026-12-25T14:28:19.387Z
 content_sha256: c2a959a7ed068e34a83984cf223754062e6819deb0ba1ca33eb747b4cc808d5e
 ---
 |/data/knowledge-work-plugins-operations-skills-vendor-review-skill|
@@ -3505,56 +1638,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.187Z
+retrieved_at: 2026-12-25T14:26:24.716Z
 content_sha256: 3966057f0a8faa2e1a49d6769f24beb227ad125141e746ce31c5e73dfae04463
 ---
 |/data/knowledge-work-plugins-partner-built-apollo-skills-enrich-lead-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-apollo-skills-prospect-skill
-type: skills
-title: prospect
-summary: Full ICP-to-leads pipeline. Describe your ideal customer in plain
-  English and get a ranked table of enriched decision-maker leads with emails
-  and phone numbers.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-apollo
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/apollo/skills/prospect/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/apollo/skills/prospect/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.296Z
-content_sha256: 6ec8535206190b38599a13f2df2786626a2f6790e4d9bd40ecd0b97b2e4a8e3c
----
-|/data/knowledge-work-plugins-partner-built-apollo-skills-prospect-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-apollo-skills-sequence-load-skill
-type: skills
-title: sequence-load
-summary: Find leads matching criteria and bulk-add them to an Apollo outreach
-  sequence. Handles enrichment, contact creation, deduplication, and enrollment
-  in one flow.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-apollo
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/apollo/skills/sequence-load/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/apollo/skills/sequence-load/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.250Z
-content_sha256: a536c7d818bc8bd42df0d1e116270b51ffcfc12be7472f2eb48a46e2aab5a5c6
----
-|/data/knowledge-work-plugins-partner-built-apollo-skills-sequence-load-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-agents-content-generation
@@ -3591,167 +1678,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.616Z
+retrieved_at: 2026-12-25T14:26:25.182Z
 content_sha256: ce35b5079520611a455590f23bc18f591c639b3da766f94f350250c32e7e145e
 ---
 |/data/knowledge-work-plugins-partner-built-brand-voice-agents-content-generation|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-agents-conversation-analysis
-type: skills
-title: conversation-analysis
-summary: >-
-  Analyzes sales call transcripts to extract brand voice patterns, messaging
-  effectiveness, and tone variations. Use this agent when processing multiple
-  transcripts or performing deep pattern recognition across conversations.
-
-  <example> Context: The guideline-generation skill has 10 sales call
-  transcripts to analyze. user: "Generate brand guidelines from my last 10 sales
-  calls" assistant: "I'll analyze the transcripts for voice patterns and
-  messaging..." <commentary> Multiple transcripts need deep pattern recognition
-  across conversations. The conversation-analysis agent handles this heavy
-  analysis. </commentary> </example>
-
-  <example> Context: Gong transcripts were found during brand discovery and need
-  analysis. user: "Analyze the Gong calls found during discovery" assistant:
-  "I'll pull the transcripts from Gong and analyze voice patterns..."
-  <commentary> Discovery identified relevant Gong recordings. The
-  conversation-analysis agent fetches transcripts via MCP and performs deep
-  pattern analysis. </commentary> </example>
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/agents/conversation-analysis.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/agents/conversation-analysis.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.720Z
-content_sha256: 56f4372a35e6f82c1c8c837d7738d26d25cdc62c97c385c098209e924666af5e
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-agents-conversation-analysis|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-agents-discover-brand
-type: skills
-title: discover-brand
-summary: >-
-  Autonomously searches enterprise platforms to discover brand-related
-  documents, transcripts, and design assets. Use when the user wants to build
-  brand guidelines but doesn't know where materials are, or wants a
-  comprehensive brand content audit.
-
-  <example> Context: User wants to create brand guidelines but doesn't know what
-  materials exist. user: "I need brand guidelines but our stuff is scattered
-  everywhere — Notion, Confluence, Google Drive, Box..." assistant: "I'll search
-  across your connected platforms to find all brand-related materials."
-  <commentary> User has scattered brand materials across multiple platforms. The
-  discover-brand agent autonomously searches all connected MCP platforms to find
-  and triage brand content. </commentary> </example>
-
-  <example> Context: User wants a brand content audit before generating
-  guidelines. user: "What brand materials do we actually have? Can you find
-  everything?" assistant: "I'll run a comprehensive brand discovery across your
-  connected platforms." <commentary> User wants to understand what brand
-  materials exist. The discover-brand agent searches, categorizes, ranks, and
-  reports on all discovered brand content. </commentary> </example>
-
-  <example> Context: The discover-brand skill delegates deep platform search to
-  this agent. user: "Discover our brand voice" assistant: "I'll search your
-  connected platforms for brand materials..." <commentary> The discover-brand
-  skill orchestrates this agent for the heavy search and triage work.
-  </commentary> </example>
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/agents/discover-brand.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/agents/discover-brand.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.665Z
-content_sha256: 1fe968c860d85ec9b210eb0c213da6308675937464a8ac7f870029c092068932
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-agents-discover-brand|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-agents-document-analysis
-type: skills
-title: document-analysis
-summary: >-
-  Analyzes brand documents to extract voice attributes, messaging, terminology,
-  and examples. Use this agent when processing multiple brand documents or
-  performing cross-document pattern recognition.
-
-  <example> Context: The guideline-generation skill has received 5 brand
-  documents to process. user: "Generate brand guidelines from these 5 documents"
-  assistant: "I'll analyze all documents to extract brand elements..."
-  <commentary> Multiple documents need parallel processing and cross-document
-  pattern recognition. The document-analysis agent handles heavy parsing
-  efficiently. </commentary> </example>
-
-  <example> Context: Discovery found brand documents on Notion and Confluence
-  that need deep analysis. user: "Analyze the brand materials found during
-  discovery" assistant: "I'll do a deep analysis of each discovered document..."
-  <commentary> Discovery report identified key documents. The document-analysis
-  agent fetches full content from connected platforms and extracts structured
-  brand elements. </commentary> </example>
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/agents/document-analysis.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/agents/document-analysis.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.553Z
-content_sha256: 6bea19cfe763c7cd219efe02be995092699ffe3c2933f988a0922aea92d46ad4
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-agents-document-analysis|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-agents-quality-assurance
-type: skills
-title: quality-assurance
-summary: >-
-  Validates content and brand guidelines against brand standards. Use this agent
-  to check compliance, consistency, completeness, and open question coverage
-  before finalizing output.
-
-  <example> Context: The brand-voice-enforcement skill has generated a cold
-  email and wants to validate it against guidelines before presenting to the
-  user. user: "Check this email against our brand guidelines" assistant: "Let me
-  validate this against your brand guidelines..." <commentary> Content needs
-  validation against brand standards before delivery. The quality-assurance
-  agent performs a fast, structured compliance check. </commentary> </example>
-
-  <example> Context: Brand guidelines were just generated and need validation
-  before presenting. user: "Validate these brand guidelines for completeness and
-  quality" assistant: "Let me check the guidelines for completeness,
-  consistency, and open questions..." <commentary> Generated guidelines need
-  quality validation before presenting to the user. The quality-assurance agent
-  checks completeness, open questions coverage, and PII. </commentary>
-  </example>
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/agents/quality-assurance.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/agents/quality-assurance.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.482Z
-content_sha256: 49f61dcd82f2cd7e00061b7c1fc973e83dc0f17e44b6b8156d79bbb0be798fe5
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-agents-quality-assurance|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-commands-discover-brand
@@ -3769,83 +1699,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.857Z
+retrieved_at: 2026-12-25T14:26:25.476Z
 content_sha256: 9749f7e23b0ba77f8cf8c9881b3ae9a85b0bc82210c3b54753ebf86ae7cace39
 ---
 |/data/knowledge-work-plugins-partner-built-brand-voice-commands-discover-brand|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-commands-enforce-voice
-type: skills
-title: enforce-voice
-summary: Apply brand guidelines to content creation
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-  - plugin-command
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/commands/enforce-voice.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/commands/enforce-voice.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.782Z
-content_sha256: ab67acc3ab40ae221044595c35714aaaa52302045f57a26cc07d4b7f10310435
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-commands-enforce-voice|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-commands-generate-guidelines
-type: skills
-title: generate-guidelines
-summary: Generate brand voice guidelines from documents, transcripts, discovery
-  reports, or any combination
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-  - plugin-command
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/commands/generate-guidelines.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/commands/generate-guidelines.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.917Z
-content_sha256: 86bd7b41be99ca52a092a480597d4d9b5a792d52ce9f618e7aaaf43d68b27ffa
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-commands-generate-guidelines|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-skills-brand-voice-enforcement-skill
-type: skills
-title: brand-voice-enforcement
-summary: This skill applies brand guidelines to content creation. It should be
-  used when the user asks to "write an email", "draft a proposal", "create a
-  pitch deck", "write a LinkedIn post", "draft a presentation", "write a Slack
-  message", "draft sales content", or any content creation request where brand
-  voice should be applied. Also triggers on "on-brand", "brand voice", "enforce
-  voice", "apply brand guidelines", "brand-aligned content", "write in our
-  voice", "use our brand tone", "make this sound like us", "rewrite this in our
-  tone", or "this doesn't sound on-brand". Not for generating guidelines from
-  scratch (use guideline-generation) or discovering brand materials (use
-  discover-brand).
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-brand-voice
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.334Z
-content_sha256: 3da527576a05b77669c0e3826ca909176df22358e262a69a5e4d470e770ab97a
----
-|/data/knowledge-work-plugins-partner-built-brand-voice-skills-brand-voice-enforcement-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-brand-voice-skills-discover-brand-skill
@@ -3869,7 +1726,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.422Z
+retrieved_at: 2026-12-25T14:26:25.010Z
 content_sha256: 4d5d4490a1600c5277dd62cc629c14e3eddb301df63060ab1223d2a840949cb2
 ---
 |/data/knowledge-work-plugins-partner-built-brand-voice-skills-discover-brand-skill|
@@ -3897,31 +1754,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.379Z
+retrieved_at: 2026-12-25T14:26:24.871Z
 content_sha256: 9f5fd0e3d9ce41b02017cbbfe2663d8c788e015cd69ba71e87cbc44a8cad9be2
 ---
 |/data/knowledge-work-plugins-partner-built-brand-voice-skills-guideline-generation-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-common-room-commands-generate-account-plan
-type: skills
-title: generate-account-plan
-summary: Generate a comprehensive strategic account plan
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-common-room
-  - plugin-command
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/commands/generate-account-plan.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/commands/generate-account-plan.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.070Z
-content_sha256: 3a8dbc4a8ae7e1a61e37552a21840d1162dfa59ccd6a4f7289355217b71ab6f9
----
-|/data/knowledge-work-plugins-partner-built-common-room-commands-generate-account-plan|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-common-room-commands-weekly-brief
@@ -3939,80 +1775,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.131Z
+retrieved_at: 2026-12-25T14:26:24.468Z
 content_sha256: 03c64c6be28b971e9aedc870aad6b731a63bc59fe6cc332d9b2108e3ba8403d3
 ---
 |/data/knowledge-work-plugins-partner-built-common-room-commands-weekly-brief|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-common-room-skills-account-research-skill
-type: skills
-title: account-research
-summary: Research a company using Common Room data. Triggers on 'research
-  [company]', 'tell me about [domain]', 'pull up signals for [account]', 'what's
-  going on with [company]', or any account-level question.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-common-room
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/account-research/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/skills/account-research/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.823Z
-content_sha256: f6cc94ac60298497d6d974b11a4ccc8b00227596d859b6881afae89c7282b8a0
----
-|/data/knowledge-work-plugins-partner-built-common-room-skills-account-research-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-common-room-skills-call-prep-skill
-type: skills
-title: call-prep
-summary: Prepare for a customer or prospect call using Common Room signals.
-  Triggers on 'prep me for my call with [company]', 'prepare for a meeting with
-  [company]', 'what should I know before talking to [company]', or any call
-  preparation request.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-common-room
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/call-prep/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/skills/call-prep/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.681Z
-content_sha256: 3ab3182742fe02b05b745fcd7b5e170d7721381ebb7d5687185249c512ffd44f
----
-|/data/knowledge-work-plugins-partner-built-common-room-skills-call-prep-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-common-room-skills-compose-outreach-skill
-type: skills
-title: compose-outreach
-summary: Generate personalized outreach messages using Common Room signals.
-  Triggers on 'draft outreach to [person]', 'write an email to [name]', 'compose
-  a message for [contact]', or any outreach drafting request.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-common-room
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/compose-outreach/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/skills/compose-outreach/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.859Z
-content_sha256: 6eef9cd86bd54d777d806339ef1a0ae9d24c4a8f8e63f5bd03b6c1a781ee63eb
----
-|/data/knowledge-work-plugins-partner-built-common-room-skills-compose-outreach-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-common-room-skills-contact-research-skill
@@ -4032,7 +1798,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.918Z
+retrieved_at: 2026-12-25T14:26:24.288Z
 content_sha256: cd97ec250624dcf956c78ab66898c2db375e44445d773527870551508e21bf87
 ---
 |/data/knowledge-work-plugins-partner-built-common-room-skills-contact-research-skill|
@@ -4056,33 +1822,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.729Z
+retrieved_at: 2026-12-25T14:26:24.129Z
 content_sha256: 669651d5b8c2df351115a4658fa816e33d2975a1388998953413f5cd2965507e
 ---
 |/data/knowledge-work-plugins-partner-built-common-room-skills-prospect-skill|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-common-room-skills-weekly-prep-brief-skill
-type: skills
-title: weekly-prep-brief
-summary: Generate a comprehensive weekly briefing for all external calls in the
-  next 7 days. Triggers on 'weekly prep brief', 'prepare my week', 'what calls
-  do I have this week', 'Monday prep', or any weekly planning request.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-common-room
-  - plugin-skill
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/common-room/skills/weekly-prep-brief/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/common-room/skills/weekly-prep-brief/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:17.987Z
-content_sha256: f20d0d0f59f2e42b31f8bf603ceb4f00bc63d4569ff940ac071d079208f3a114
----
-|/data/knowledge-work-plugins-partner-built-common-room-skills-weekly-prep-brief-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-slack-commands-channel-digest
@@ -4100,31 +1843,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.247Z
+retrieved_at: 2026-12-25T14:26:26.803Z
 content_sha256: 4445bdab04221e5d91cd5f1d986f78d314cf3391aa3b2d149989722aafc62291
 ---
 |/data/knowledge-work-plugins-partner-built-slack-commands-channel-digest|
-
----
-stable_id: skills/knowledge-work-plugins-partner-built-slack-commands-draft-announcement
-type: skills
-title: draft-announcement
-summary: Draft a well-formatted Slack announcement and save it as a draft
-tags:
-  - source-knowledge-work-plugins
-  - plugin-partner-built
-  - plugin-component-slack
-  - plugin-command
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/slack/commands/draft-announcement.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/slack/commands/draft-announcement.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.289Z
-content_sha256: bdffe9b4a5c73dc588fd730a46d8ecf152c6c617201b2fdf21a7a0e37820f333
----
-|/data/knowledge-work-plugins-partner-built-slack-commands-draft-announcement|
 
 ---
 stable_id: skills/knowledge-work-plugins-partner-built-slack-commands-find-discussions
@@ -4142,7 +1864,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.193Z
+retrieved_at: 2026-12-25T14:26:26.574Z
 content_sha256: 42e140bb804852040eb9b2d2c4917c72e102cc84c4e87042e728ea950315f6ab
 ---
 |/data/knowledge-work-plugins-partner-built-slack-commands-find-discussions|
@@ -4163,7 +1885,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.127Z
+retrieved_at: 2026-12-25T14:26:26.337Z
 content_sha256: 2d6db206f93631b85ec88f32df8367a80f61e3107829b1cebc706d2e9c22264b
 ---
 |/data/knowledge-work-plugins-partner-built-slack-commands-standup|
@@ -4184,7 +1906,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.074Z
+retrieved_at: 2026-12-25T14:26:26.211Z
 content_sha256: 1719cc1abd991bac0b72947d93486219ada38895fd0e858f3c8d0e834d46d816
 ---
 |/data/knowledge-work-plugins-partner-built-slack-commands-summarize-channel|
@@ -4206,7 +1928,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:19.016Z
+retrieved_at: 2026-12-25T14:26:25.968Z
 content_sha256: 118ede41cbc4fa5c6be4593619b0d9f58a40d85cadfa295277c74c4b7acf1508
 ---
 |/data/knowledge-work-plugins-partner-built-slack-skills-slack-messaging-skill|
@@ -4228,7 +1950,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/par
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:18.975Z
+retrieved_at: 2026-12-25T14:26:25.738Z
 content_sha256: 934d1c12a69d013890810a25da9f6c6a89c6b2dbd16f18a8862419e9f41e6879
 ---
 |/data/knowledge-work-plugins-partner-built-slack-skills-slack-search-skill|
@@ -4251,7 +1973,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:37.048Z
+retrieved_at: 2026-12-25T14:29:40.482Z
 content_sha256: fb0ce47a71ac9b7d952cfaafaf40ad361b53d5e9627e93f409bd1ccc80cc0522
 ---
 |/data/knowledge-work-plugins-product-management-commands-brainstorm|
@@ -4276,61 +1998,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.428Z
+retrieved_at: 2026-12-25T14:28:15.315Z
 content_sha256: 720916695f99a70e723be02d0123908c9c968ce56e1ffdeeb423014587017cd2
 ---
 |/data/knowledge-work-plugins-product-management-skills-competitive-brief-skill|
-
----
-stable_id: skills/knowledge-work-plugins-product-management-skills-metrics-review-skill
-type: skills
-title: metrics-review
-summary: Review and analyze product metrics with trend analysis and actionable
-  insights. Use when running a weekly, monthly, or quarterly metrics review,
-  investigating a sudden spike or drop, comparing performance against targets,
-  or turning raw numbers into a scorecard with recommended actions.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-product-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/product-management/skills/metrics-review/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/metrics-review/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.189Z
-content_sha256: e92f364b668074c72b36fd0f69a6adef2ead66640b2c17dc824c043fb613d278
----
-|/data/knowledge-work-plugins-product-management-skills-metrics-review-skill|
-
----
-stable_id: skills/knowledge-work-plugins-product-management-skills-product-brainstorming-skill
-type: skills
-title: product-brainstorming
-summary: Brainstorm product ideas, explore problem spaces, and challenge
-  assumptions as a thinking partner. Use when exploring a new opportunity,
-  generating solutions to a product problem, stress-testing an idea, or when a
-  PM needs to think out loud with a sharp sparring partner before converging on
-  a direction.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-product-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/product-management/skills/product-brainstorming/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/product-brainstorming/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:36.983Z
-content_sha256: 53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7
----
-|/data/knowledge-work-plugins-product-management-skills-product-brainstorming-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-product-management-skills-roadmap-update-skill
@@ -4352,86 +2023,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.232Z
+retrieved_at: 2026-12-25T14:28:14.748Z
 content_sha256: bdb121e290b590d60b94bca84d1700a8803c78db9f68f2a28fd04ccfe8aceb9e
 ---
 |/data/knowledge-work-plugins-product-management-skills-roadmap-update-skill|
-
----
-stable_id: skills/knowledge-work-plugins-product-management-skills-sprint-planning-skill
-type: skills
-title: sprint-planning
-summary: Plan a sprint — scope work, estimate capacity, set goals, and draft a
-  sprint plan. Use when kicking off a new sprint, sizing a backlog against team
-  availability (accounting for PTO and meetings), deciding what's P0 vs.
-  stretch, or handling carryover from the last sprint.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-product-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/product-management/skills/sprint-planning/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/sprint-planning/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.509Z
-content_sha256: c078d3f838c783e9ab53ca1a4b4c04dcd7930a55a995731b8c020cd656cb1edd
----
-|/data/knowledge-work-plugins-product-management-skills-sprint-planning-skill|
-
----
-stable_id: skills/knowledge-work-plugins-product-management-skills-stakeholder-update-skill
-type: skills
-title: stakeholder-update
-summary: Generate a stakeholder update tailored to audience and cadence. Use
-  when writing a weekly or monthly status for leadership, announcing a launch,
-  escalating a risk or blocker, or translating the same progress into
-  exec-brief, engineering-detail, or customer-facing versions.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-product-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/product-management/skills/stakeholder-update/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/stakeholder-update/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.386Z
-content_sha256: bcdb8ee95dc34d025dcc3d98e7435c4dca45930581b3b7a8707f8770dd364e79
----
-|/data/knowledge-work-plugins-product-management-skills-stakeholder-update-skill|
-
----
-stable_id: skills/knowledge-work-plugins-product-management-skills-synthesize-research-skill
-type: skills
-title: synthesize-research
-summary: Synthesize user research from interviews, surveys, and feedback into
-  structured insights. Use when you have a pile of interview notes, survey
-  responses, or support tickets to make sense of, need to extract themes and
-  rank findings by frequency and impact, or want to turn raw feedback into
-  roadmap recommendations.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-product-management
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/product-management/skills/synthesize-research/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/synthesize-research/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.285Z
-content_sha256: ae98c11102545c911a1ea5d8527be0e08a3db8e53327f2865f0db19bbb2d7e9c
----
-|/data/knowledge-work-plugins-product-management-skills-synthesize-research-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-product-management-skills-write-spec-skill
@@ -4453,7 +2048,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.328Z
+retrieved_at: 2026-12-25T14:28:15.022Z
 content_sha256: ca6670913878b4ac4582727562bfced5271492a5a800d934f68c9e7bc1cd4dcc
 ---
 |/data/knowledge-work-plugins-product-management-skills-write-spec-skill|
@@ -4478,7 +2073,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.390Z
+retrieved_at: 2026-12-25T14:25:57.999Z
 content_sha256: ad42fd09cbab585b8ae8fcce54e711d37105d5d5b7d9ceaf9b29bf6441f7a88d
 ---
 |/data/knowledge-work-plugins-productivity-skills-memory-management-skill|
@@ -4503,162 +2098,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/pro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.594Z
+retrieved_at: 2026-12-25T14:28:20.679Z
 content_sha256: def467be29ec60f1567c9fa92dc4b1ca9a6d3ed85f964f338a02502a44779208
 ---
 |/data/knowledge-work-plugins-productivity-skills-start-skill|
-
----
-stable_id: skills/knowledge-work-plugins-productivity-skills-task-management-skill
-type: skills
-title: task-management
-summary: Simple task management using a shared TASKS.md file. Reference this
-  when the user asks about their tasks, wants to add/complete tasks, or needs
-  help tracking commitments.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-productivity
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/productivity/skills/task-management/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/task-management/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.436Z
-content_sha256: db1320873d68caab09cdbc1788e78d81e3b9b7cc6b499e2c4b975f25e873049f
----
-|/data/knowledge-work-plugins-productivity-skills-task-management-skill|
-
----
-stable_id: skills/knowledge-work-plugins-productivity-skills-update-skill
-type: skills
-title: update
-summary: Sync tasks and refresh memory from your current activity. Use when
-  pulling new assignments from your project tracker into TASKS.md, triaging
-  stale or overdue tasks, filling memory gaps for unknown people or projects, or
-  running a comprehensive scan to catch todos buried in chat and email.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-productivity
-  - plugin-component-skills
-  - plugin-skill
-  - category-productivity-tasks
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/productivity/skills/update/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/update/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.548Z
-content_sha256: 27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799
----
-|/data/knowledge-work-plugins-productivity-skills-update-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-account-research-skill
-type: skills
-title: account-research
-summary: Research a company or person and get actionable sales intel. Works
-  standalone with web search, supercharged when you connect enrichment tools or
-  your CRM. Trigger with "research [company]", "look up [person]", "intel on
-  [prospect]", "who is [name] at [company]", or "tell me about [company]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/account-research/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/account-research/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.775Z
-content_sha256: 1f5e40ac7cea793dff344f331be95bf2bd6fd8e03c6734aedae2d514707ec59b
----
-|/data/knowledge-work-plugins-sales-skills-account-research-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-call-prep-skill
-type: skills
-title: call-prep
-summary: Prepare for a sales call with account context, attendee research, and
-  suggested agenda. Works standalone with user input and web research,
-  supercharged when you connect your CRM, email, chat, or transcripts. Trigger
-  with "prep me for my call with [company]", "I'm meeting with [company] prep
-  me", "call prep [company]", or "get me ready for [meeting]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/call-prep/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.675Z
-content_sha256: 4f772694f3f8fc1ef0d8bb8bb868f6c44661160f57c99dd8c9ebf97f7fe2a947
----
-|/data/knowledge-work-plugins-sales-skills-call-prep-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-call-summary-skill
-type: skills
-title: call-summary
-summary: Process call notes or a transcript — extract action items, draft
-  follow-up email, generate internal summary. Use when pasting rough notes or a
-  transcript after a discovery, demo, or negotiation call, drafting a customer
-  follow-up, logging the activity for your CRM, or capturing objections and next
-  steps for your team.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/call-summary/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-summary/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.083Z
-content_sha256: a709cb16a6439ed2e5e74bff918821f51b3f263d63277048957739baf429710f
----
-|/data/knowledge-work-plugins-sales-skills-call-summary-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-competitive-intelligence-skill
-type: skills
-title: competitive-intelligence
-summary: Research your competitors and build an interactive battlecard. Outputs
-  an HTML artifact with clickable competitor cards and a comparison matrix.
-  Trigger with "competitive intel", "research competitors", "how do we compare
-  to [competitor]", "battlecard for [competitor]", or "what's new with
-  [competitor]".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/competitive-intelligence/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/competitive-intelligence/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.717Z
-content_sha256: aa0041f9133e8901fcdd4768b907c5c8f50c4f15edcce8c04b0d3a8a9a6e6811
----
-|/data/knowledge-work-plugins-sales-skills-competitive-intelligence-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-sales-skills-create-an-asset-skill
@@ -4679,7 +2122,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.881Z
+retrieved_at: 2026-12-25T14:26:05.072Z
 content_sha256: 771b65ed674b0478a7e31f4ea430fadfb685ec2a51150b48254baf09cf994db6
 ---
 |/data/knowledge-work-plugins-sales-skills-create-an-asset-skill|
@@ -4704,7 +2147,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.824Z
+retrieved_at: 2026-12-25T14:26:04.829Z
 content_sha256: 2ff4943356a8a7fd5e4d3fdb22719a1070b588c1f72375cd2d2804b2bdd49e78
 ---
 |/data/knowledge-work-plugins-sales-skills-daily-briefing-skill|
@@ -4728,61 +2171,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sal
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.918Z
+retrieved_at: 2026-12-25T14:26:05.200Z
 content_sha256: 1f28e9a07e9464e9eef71859d94d28cae955b1d2291a4d76665a71fa232f37f8
 ---
 |/data/knowledge-work-plugins-sales-skills-draft-outreach-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-forecast-skill
-type: skills
-title: forecast
-summary: Generate a weighted sales forecast with best/likely/worst scenarios,
-  commit vs. upside breakdown, and gap analysis. Use when preparing a quarterly
-  forecast call, assessing gap-to-quota from a pipeline CSV, deciding which
-  deals to commit vs. call upside, or checking pipeline coverage against your
-  number.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/forecast/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/forecast/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.188Z
-content_sha256: 23b355ac3f994c729bf6271b7e0533dcf1ae2f4bd51104696624ef009cace37e
----
-|/data/knowledge-work-plugins-sales-skills-forecast-skill|
-
----
-stable_id: skills/knowledge-work-plugins-sales-skills-pipeline-review-skill
-type: skills
-title: pipeline-review
-summary: Analyze pipeline health — prioritize deals, flag risks, get a weekly
-  action plan. Use when running a weekly pipeline review, deciding which deals
-  to focus on this week, spotting stale or stuck opportunities, auditing for
-  hygiene issues like bad close dates, or identifying single-threaded deals.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-sales
-  - plugin-component-skills
-  - plugin-skill
-  - category-marketing-sales
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/sales/skills/pipeline-review/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/pipeline-review/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.133Z
-content_sha256: 36baa5f9c9a64a4c9eb036676ebe6af7a2ebd168e4f21ac1bf3c385ad2e47028
----
-|/data/knowledge-work-plugins-sales-skills-pipeline-review-skill|
 
 ---
 stable_id: skills/mintlify-skill
@@ -4827,7 +2219,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:00.597Z
+retrieved_at: 2026-12-25T14:25:53.974Z
 content_sha256: 8bbd71773e65895c4ac40a1453f4d38bb89c372fc236cfc6bd339161c988094f
 ---
 |/data/mintlify-skill|
@@ -4854,50 +2246,10 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:00.218Z
+retrieved_at: 2026-12-25T14:25:53.565Z
 content_sha256: 10f3c03a17cf42c79642e73e2d3bf3255743f22de5d6db215ac6c6b3cd1b28c9
 ---
 |/data/moltbook-skill|
-
----
-stable_id: skills/obra-brainstorming
-type: skills
-title: obra-brainstorming
-summary: >-
-  ---
-
-  name: brainstorming
-
-  description: "You MUST use this before any creative work - creating features,
-  building components, adding functionality, modifying behavior, or planning
-  anything new, in software or out of it (a talk, a business, a renovation)."
-
-  ---
-
-  # Brainstorming
-
-  You are very good at building. You build what you believe your human
-
-  partner wants, and that belief is usually thinner than it feels. This
-
-  skill is for finding out what they actually want, and why, before
-
-  anything gets built.
-
-  People often haven't finished working out what they want. Good questions
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.416Z
-content_sha256: 76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3
----
-|/data/obra-brainstorming|
 
 ---
 stable_id: skills/obra-dispatching-parallel-agents
@@ -4940,50 +2292,10 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/dispatching-p
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.452Z
+retrieved_at: 2026-12-25T14:25:51.309Z
 content_sha256: 1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c
 ---
 |/data/obra-dispatching-parallel-agents|
-
----
-stable_id: skills/obra-executing-plans
-type: skills
-title: obra-executing-plans
-summary: >-
-  ---
-
-  name: executing-plans
-
-  description: Use when executing an implementation plan in the current session
-  as the implementer yourself — your human partner chose inline execution, or no
-  subagent tool is available
-
-  ---
-
-  # Executing Plans
-
-  Execute the plan yourself, task by task, in this session: no implementer
-
-  subagent per task, no reviewer per task. One fresh-context review of the
-
-  whole branch at the end.
-
-  **Why inline:** Subagent-driven development pays for a fresh implementer
-
-  and a fresh reviewer on every task, each re-reading the codebase from zero.
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/executing-plans/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.512Z
-content_sha256: a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
----
-|/data/obra-executing-plans|
 
 ---
 stable_id: skills/obra-finishing-a-development-branch
@@ -5021,93 +2333,10 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/finishing-a-d
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.592Z
+retrieved_at: 2026-12-25T14:25:51.517Z
 content_sha256: 7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
 ---
 |/data/obra-finishing-a-development-branch|
-
----
-stable_id: skills/obra-receiving-code-review
-type: skills
-title: obra-receiving-code-review
-summary: >-
-  ---
-
-  name: receiving-code-review
-
-  description: Use when receiving code review feedback, before implementing
-  suggestions, especially if feedback seems unclear or technically questionable
-  - requires technical rigor and verification, not performative agreement or
-  blind implementation
-
-  ---
-
-  # Code Review Reception
-
-  ## Overview
-
-  Code review requires technical evaluation, not emotional performance.
-
-  **Core principle:** Verify before implementing. Ask before assuming. Technical
-  correctness over social comfort.
-
-  ## The Response Pattern
-
-  ```
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/receiving-code-review/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.600Z
-content_sha256: 091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438
----
-|/data/obra-receiving-code-review|
-
----
-stable_id: skills/obra-requesting-code-review
-type: skills
-title: obra-requesting-code-review
-summary: >-
-  ---
-
-  name: requesting-code-review
-
-  description: Use when completing tasks, implementing major features, or before
-  merging to verify work meets requirements
-
-  ---
-
-  # Requesting Code Review
-
-  Dispatch a code reviewer subagent to catch issues before they cascade. The
-  reviewer gets precisely crafted context for evaluation — never your session's
-  history.
-
-  **Core principle:** Review early, review often.
-
-  ## When to Request Review
-
-  **Mandatory:**
-
-  - After completing major feature
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.654Z
-content_sha256: 945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
----
-|/data/obra-requesting-code-review|
 
 ---
 stable_id: skills/obra-subagent-driven-development
@@ -5150,7 +2379,7 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/subagent-driv
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.674Z
+retrieved_at: 2026-12-25T14:25:51.665Z
 content_sha256: f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c
 ---
 |/data/obra-subagent-driven-development|
@@ -5190,317 +2419,10 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/systematic-de
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.677Z
+retrieved_at: 2026-12-25T14:25:51.870Z
 content_sha256: 4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
 ---
 |/data/obra-systematic-debugging|
-
----
-stable_id: skills/obra-test-driven-development
-type: skills
-title: obra-test-driven-development
-summary: >-
-  ---
-
-  name: test-driven-development
-
-  description: Use when implementing any feature or bugfix, before writing
-  implementation code
-
-  ---
-
-  # Test-Driven Development (TDD)
-
-  ## Overview
-
-  Write the test first. Watch it fail. Write minimal code to pass.
-
-  **Core principle:** If you didn't watch the test fail, you don't know if it
-  tests the right thing.
-
-  **Violating the letter of the rules is violating the spirit of the rules.**
-
-  ## When to Use
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.681Z
-content_sha256: 64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d
----
-|/data/obra-test-driven-development|
-
----
-stable_id: skills/obra-using-git-worktrees
-type: skills
-title: obra-using-git-worktrees
-summary: >-
-  ---
-
-  name: using-git-worktrees
-
-  description: Use when starting feature work that needs isolation from current
-  workspace or before executing implementation plans - ensures an isolated
-  workspace exists via native tools or git worktree fallback
-
-  ---
-
-  # Using Git Worktrees
-
-  ## Overview
-
-  Ensure work happens in an isolated workspace. Prefer your platform's native
-  worktree tools. Fall back to manual git worktrees only when no native tool is
-  available.
-
-  **Core principle:** Detect existing isolation first. Then use native tools.
-  Then fall back to git. Never fight the harness.
-
-  **Announce at start:** "I'm using the using-git-worktrees skill to set up an
-  isolated workspace."
-
-  ## Step 0: Detect Existing Isolation
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/using-git-worktrees/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.720Z
-content_sha256: 6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0
----
-|/data/obra-using-git-worktrees|
-
----
-stable_id: skills/obra-using-superpowers
-type: skills
-title: obra-using-superpowers
-summary: >-
-  ---
-
-  name: using-superpowers
-
-  description: Use when starting any conversation - establishes how to find and
-  use skills, requiring skill invocation before ANY response including
-  clarifying questions
-
-  ---
-
-  <SUBAGENT-STOP>
-
-  If you were dispatched as a subagent to execute a specific task, ignore this
-  skill.
-
-  </SUBAGENT-STOP>
-
-  <EXTREMELY-IMPORTANT>
-
-  If you think there is even a 1% chance a skill might apply to what you are
-  doing, you ABSOLUTELY MUST invoke the skill.
-
-  IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/using-superpowers/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.757Z
-content_sha256: 82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba
----
-|/data/obra-using-superpowers|
-
----
-stable_id: skills/obra-verification-before-completion
-type: skills
-title: obra-verification-before-completion
-summary: >-
-  ---
-
-  name: verification-before-completion
-
-  description: Use when about to claim work is complete, fixed, or passing,
-  before committing or creating PRs - requires running verification commands and
-  confirming output before making any success claims; evidence before assertions
-  always
-
-  ---
-
-  # Verification Before Completion
-
-  ## Overview
-
-  **Core principle:** Evidence before claims, always.
-
-  **Violating the letter of this rule is violating the spirit of this rule.**
-
-  ## The Iron Law
-
-  ```
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.761Z
-content_sha256: 2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3
----
-|/data/obra-verification-before-completion|
-
----
-stable_id: skills/obra-writing-plans
-type: skills
-title: obra-writing-plans
-summary: >-
-  ---
-
-  name: writing-plans
-
-  description: Use when you have a spec or requirements for a multi-step task,
-  before touching code
-
-  ---
-
-  # Writing Plans
-
-  ## Overview
-
-  Write implementation plans for an engineer who has not seen this codebase or
-  this spec. Assume they write idiomatic code in the project's language once
-  they know the exact interface and the exact test, and that they will make a
-  reasonable choice wherever the plan leaves one open. What they cannot know is
-  what you decided: which files, which names and signatures, which values from
-  the spec, which tests prove each task. Document those. Give them the whole
-  plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.
-
-  **Announce at start:** "I'm using the writing-plans skill to create the
-  implementation plan."
-
-  **Context:** If working in an isolated worktree, it should have been created
-  via the `superpowers:using-git-worktrees` skill at execution time.
-
-  **Save plans to:** `docs/superpowers/plans/YYYY-MM-DD-<feature-name>.md`
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-plans/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.765Z
-content_sha256: 8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
----
-|/data/obra-writing-plans|
-
----
-stable_id: skills/obra-writing-skills
-type: skills
-title: obra-writing-skills
-summary: >-
-  ---
-
-  name: writing-skills
-
-  description: Use when creating new skills, editing existing skills, or
-  verifying skills work before deployment
-
-  ---
-
-  # Writing Skills
-
-  ## Overview
-
-  **Writing skills IS Test-Driven Development applied to process
-  documentation.**
-
-  **Personal skills live in your runtime's skills directory**
-  (`~/.claude/skills/` on Claude Code) — see
-  [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the
-  path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recognize
-  `~/.agents/skills/` as a cross-runtime alias.
-
-  You write test cases (pressure scenarios with subagents), watch them fail
-  (baseline behavior), write the skill (documentation), watch tests pass (agents
-  comply), and refactor (close loopholes).
-
-  **Core principle:** If you didn't watch an agent fail without the skill, you
-  don't know if the skill teaches the right thing.
-tags:
-  - obra
-  - source-obra-superpowers
-source_url: https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md
-license: ""
-upstream_ref: https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md
-github_stars: 101712
-github_forks: 8129
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:58.844Z
-content_sha256: cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
----
-|/data/obra-writing-skills|
-
----
-stable_id: skills/openai-curated-aspnet-core
-type: skills
-title: openai-curated-aspnet-core
-summary: >-
-  ---
-
-  name: aspnet-core
-
-  description: Build, review, refactor, or architect ASP.NET Core web
-  applications using current official guidance for .NET web development. Use
-  when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs,
-  controller-based Web APIs, SignalR, gRPC, middleware, dependency injection,
-  configuration, authentication, authorization, testing, performance,
-  deployment, or ASP.NET Core upgrades.
-
-  ---
-
-  # ASP.NET Core
-
-  ## Overview
-
-  Choose the right ASP.NET Core application model, compose the host and request
-  pipeline correctly, and implement features in the framework style Microsoft
-  documents today.
-
-  Load the smallest set of references that fits the task. Do not load every
-  reference by default.
-
-  ## Workflow
-
-  1. Confirm the target framework, SDK, and current app model.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/aspnet-core/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/aspnet-core/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.324Z
-content_sha256: 1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f
----
-|/data/openai-curated-aspnet-core|
 
 ---
 stable_id: skills/openai-curated-chatgpt-apps
@@ -5543,7 +2465,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/chatgpt
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.369Z
+retrieved_at: 2026-12-25T14:29:41.109Z
 content_sha256: c3a13a659ce26e9d067b5a97c321e8abec6d8e878afce31b7e841dfcf2635c3a
 ---
 |/data/openai-curated-chatgpt-apps|
@@ -5585,233 +2507,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/cloudfl
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.410Z
+retrieved_at: 2026-12-25T14:29:41.351Z
 content_sha256: d7632537cf19be17cf33d2c696b9d9c2ea3ee51026030e9b203d5b9255e75b15
 ---
 |/data/openai-curated-cloudflare-deploy|
-
----
-stable_id: skills/openai-curated-figma
-type: skills
-title: openai-curated-figma
-summary: >-
-  ---
-
-  name: figma
-
-  description: Use the Figma MCP server to fetch design context, screenshots,
-  variables, and assets from Figma, and to translate Figma nodes into production
-  code. Trigger when a task involves Figma URLs, node IDs, design-to-code
-  implementation, or Figma MCP setup and troubleshooting.
-
-  ---
-
-  # Figma MCP
-
-  Use the Figma MCP server for Figma-driven implementation. For setup and
-  debugging details (env vars, config, verification), see
-  `references/figma-mcp-config.md`.
-
-  ## Figma MCP Integration Rules
-
-  These rules define how to translate Figma inputs into code for this project
-  and must be followed for every Figma-driven change.
-
-  ### Required flow (do not skip)
-
-  1. Run get_design_context first to fetch the structured representation for the
-  exact node(s).
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/figma/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.572Z
-content_sha256: 5b11f7c8d0ce4c047b401323e7b8fe6559bd3162a3397bf5248634a5444609d5
----
-|/data/openai-curated-figma|
-
----
-stable_id: skills/openai-curated-figma-implement-design
-type: skills
-title: openai-curated-figma-implement-design
-summary: >-
-  ---
-
-  name: figma-implement-design
-
-  description: Translates Figma designs into production-ready application code
-  with 1:1 visual fidelity. Use when implementing UI code from Figma files, when
-  user mentions "implement design", "generate code", "implement component",
-  provides Figma URLs, or asks to build components matching Figma specs. For
-  Figma canvas writes via `use_figma`, use `figma-use`.
-
-  ---
-
-  # Implement Design
-
-  ## Overview
-
-  This skill provides a structured workflow for translating Figma designs into
-  production-ready code with pixel-perfect accuracy. It ensures consistent
-  integration with the Figma MCP server, proper use of design tokens, and 1:1
-  visual parity with designs.
-
-  ## Skill Boundaries
-
-  - Use this skill when the deliverable is code in the user's repository.
-
-  - If the user asks to create/edit/delete nodes inside Figma itself, switch to
-  [figma-use](../figma-use/SKILL.md).
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-implement-design/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.530Z
-content_sha256: 63f3d12d444547bbf68c10a12982b1f42e0f6e26fc074324564a13184d4b15ad
----
-|/data/openai-curated-figma-implement-design|
-
----
-stable_id: skills/openai-curated-gh-address-comments
-type: skills
-title: openai-curated-gh-address-comments
-summary: >-
-  ---
-
-  name: gh-address-comments
-
-  description: Help address review/issue comments on the open GitHub PR for the
-  current branch using gh CLI; verify gh auth first and prompt the user to
-  authenticate if not logged in.
-
-  metadata:
-    short-description: Address comments in a GitHub PR review
-  ---
-
-  # PR Comment Handler
-
-  Guide to find the open PR for the current branch and address its comments with
-  gh CLI. Run all `gh` commands with elevated network access.
-
-  Prereq: ensure `gh` is authenticated (for example, run `gh auth login` once),
-  then run `gh auth status` with escalated permissions (include workflow/repo
-  scopes) so `gh` commands succeed. If sandboxing blocks `gh auth status`, rerun
-  it with `sandbox_permissions=require_escalated`.
-
-  ## 1) Inspect comments needing attention
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/gh-address-comments/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/gh-address-comments/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.658Z
-content_sha256: 77389eefd3fb6584210668ca8e43f4b8de87e7722ddd953474bc9e24cdfaaedd
----
-|/data/openai-curated-gh-address-comments|
-
----
-stable_id: skills/openai-curated-gh-fix-ci
-type: skills
-title: openai-curated-gh-fix-ci
-summary: >-
-  ---
-
-  name: "gh-fix-ci"
-
-  description: "Use when a user asks to debug or fix failing GitHub PR checks
-  that run in GitHub Actions; use `gh` to inspect checks and logs, summarize
-  failure context, draft a fix plan, and implement only after explicit approval.
-  Treat external providers (for example Buildkite) as out of scope and report
-  only the details URL."
-
-  ---
-
-  # Gh Pr Checks Plan Fix
-
-  ## Overview
-
-  Use gh to locate failing PR checks, fetch GitHub Actions logs for actionable
-  failures, summarize the failure snippet, then propose a fix plan and implement
-  after explicit approval.
-
-  - If a plan-oriented skill (for example `create-plan`) is available, use it;
-  otherwise draft a concise plan inline and request approval before
-  implementing.
-
-  Prereq: authenticate with the standard GitHub CLI once (for example, run `gh
-  auth login`), then confirm with `gh auth status` (repo + workflow scopes are
-  typically required).
-
-  ## Inputs
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/gh-fix-ci/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.696Z
-content_sha256: 7b326b4a2f0f5f85122144628ec02077e48841e0e0e82efce88b3415bcfb7c26
----
-|/data/openai-curated-gh-fix-ci|
-
----
-stable_id: skills/openai-curated-jupyter-notebook
-type: skills
-title: openai-curated-jupyter-notebook
-summary: >-
-  ---
-
-  name: "jupyter-notebook"
-
-  description: "Use when the user asks to create, scaffold, or edit Jupyter
-  notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the
-  bundled templates and run the helper script `new_notebook.py` to generate a
-  clean starting notebook."
-
-  ---
-
-  # Jupyter Notebook Skill
-
-  Create clean, reproducible Jupyter notebooks for two primary modes:
-
-  - Experiments and exploratory analysis
-
-  - Tutorials and teaching-oriented walkthroughs
-
-  Prefer the bundled templates and the helper script for consistent structure
-  and fewer JSON mistakes.
-
-  ## When to use
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/jupyter-notebook/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.768Z
-content_sha256: 62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb
----
-|/data/openai-curated-jupyter-notebook|
 
 ---
 stable_id: skills/openai-curated-linear
@@ -5848,51 +2547,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/linear/
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.808Z
+retrieved_at: 2026-12-25T14:29:41.929Z
 content_sha256: ce0f39c95b6c9190f8ea33614393cdb556b2684dd8388ded394e9cb915f42601
 ---
 |/data/openai-curated-linear|
-
----
-stable_id: skills/openai-curated-netlify-deploy
-type: skills
-title: openai-curated-netlify-deploy
-summary: >-
-  ---
-
-  name: netlify-deploy
-
-  description: Deploy web projects to Netlify using the Netlify CLI (`npx
-  netlify`). Use when the user asks to deploy, host, publish, or link a
-  site/repo on Netlify, including preview and production deploys.
-
-  ---
-
-  # Netlify Deployment Skill
-
-  Deploy web projects to Netlify using the Netlify CLI with intelligent
-  detection of project configuration and deployment context.
-
-  ## Overview
-
-  This skill automates Netlify deployments by:
-
-  - Verifying Netlify CLI authentication
-
-  - Detecting project configuration and framework
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/netlify-deploy/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/netlify-deploy/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.844Z
-content_sha256: bb2c29bf599a043cade932f60cc64f632ca100e8767ccdfa2ba1a42c8d43958f
----
-|/data/openai-curated-netlify-deploy|
 
 ---
 stable_id: skills/openai-curated-notion-knowledge-capture
@@ -5929,7 +2587,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/notion-
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.882Z
+retrieved_at: 2026-12-25T14:29:42.070Z
 content_sha256: b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00
 ---
 |/data/openai-curated-notion-knowledge-capture|
@@ -5968,50 +2626,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/notion-
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.924Z
+retrieved_at: 2026-12-25T14:29:42.310Z
 content_sha256: bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332
 ---
 |/data/openai-curated-notion-meeting-intelligence|
-
----
-stable_id: skills/openai-curated-notion-research-documentation
-type: skills
-title: openai-curated-notion-research-documentation
-summary: >-
-  ---
-
-  name: notion-research-documentation
-
-  description: Research across Notion and synthesize into structured
-  documentation; use when gathering info from multiple Notion sources to produce
-  briefs, comparisons, or reports with citations.
-
-  metadata:
-    short-description: Research Notion content and produce briefs/reports
-  ---
-
-  # Research & Documentation
-
-  Pull relevant Notion pages, synthesize findings, and publish clear briefs or
-  reports (with citations and links to sources).
-
-  ## Quick start
-
-  1) Find sources with `Notion:notion-search` using targeted queries; confirm
-  scope with the user.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/notion-research-documentation/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/notion-research-documentation/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:37.954Z
-content_sha256: e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7
----
-|/data/openai-curated-notion-research-documentation|
 
 ---
 stable_id: skills/openai-curated-notion-spec-to-implementation
@@ -6048,65 +2666,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/notion-
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.028Z
+retrieved_at: 2026-12-25T14:29:42.557Z
 content_sha256: 6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81
 ---
 |/data/openai-curated-notion-spec-to-implementation|
-
----
-stable_id: skills/openai-curated-openai-docs
-type: skills
-title: openai-curated-openai-docs
-summary: >-
-  ---
-
-  name: "openai-docs"
-
-  description: "Use when the user asks how to build with OpenAI products or
-  APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date
-  official documentation with citations, help choosing the latest model for a
-  use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP
-  tools for non-Codex docs questions, use the Codex manual helper first for
-  broad Codex self-knowledge, and restrict fallback browsing to official OpenAI
-  domains."
-
-  ---
-
-  # OpenAI Docs
-
-  Provide authoritative, current guidance from OpenAI developer docs using the
-  developers.openai.com MCP server. "Docs MCP" means
-  `mcp__openaiDeveloperDocs__search_openai_docs` and
-  `mcp__openaiDeveloperDocs__fetch_openai_doc`; for API reference, schema,
-  parameter, or required-field questions, also use
-  `mcp__openaiDeveloperDocs__get_openapi_spec` when available. Official-domain
-  web search is fallback after those tools are unavailable or unhelpful. Broad
-  Codex questions use the manual helper before Docs MCP. This skill also owns
-  model selection, API model migration, and prompt-upgrade guidance.
-
-  ## Workflow Configuration
-
-  ### Source Priority
-
-  - For Codex self-knowledge, use the Codex source route below; it owns when to
-  use the manual helper, Docs MCP, or bounded uncertainty.
-
-  - For non-Codex OpenAI docs questions, use
-  `mcp__openaiDeveloperDocs__search_openai_docs` to find the most relevant doc
-  pages.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/openai-docs/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/openai-docs/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.094Z
-content_sha256: 057d24b4f36dab38299857777e4c0ca5bcce65d8cf89d917c174c1a0ae23d9f8
----
-|/data/openai-curated-openai-docs|
 
 ---
 stable_id: skills/openai-curated-pdf
@@ -6144,54 +2707,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKI
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.128Z
+retrieved_at: 2026-12-25T14:29:42.769Z
 content_sha256: d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2
 ---
 |/data/openai-curated-pdf|
-
----
-stable_id: skills/openai-curated-playwright
-type: skills
-title: openai-curated-playwright
-summary: >-
-  ---
-
-  name: "playwright"
-
-  description: "Use when the task requires automating a real browser from the
-  terminal (navigation, form filling, snapshots, screenshots, data extraction,
-  UI-flow debugging) via `playwright-cli` or the bundled wrapper script."
-
-  ---
-
-  # Playwright CLI Skill
-
-  Drive a real browser from the terminal using `playwright-cli`. Prefer the
-  bundled wrapper script so the CLI works even when it is not globally
-  installed.
-
-  Treat this skill as CLI-first automation. Do not pivot to `@playwright/test`
-  unless the user explicitly asks for test files.
-
-  ## Prerequisite check (required)
-
-  Before proposing commands, check whether `npx` is available (the wrapper
-  depends on it):
-
-  ```bash
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/playwright/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/playwright/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.193Z
-content_sha256: 0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8
----
-|/data/openai-curated-playwright|
 
 ---
 stable_id: skills/openai-curated-playwright-interactive
@@ -6230,7 +2749,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/playwri
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.162Z
+retrieved_at: 2026-12-25T14:29:43.034Z
 content_sha256: f6c1155d923e6ae3ccc12abfef2266f119f8e9546df2ddeee1f5eb369845a0a1
 ---
 |/data/openai-curated-playwright-interactive|
@@ -6274,104 +2793,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/render-
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.228Z
+retrieved_at: 2026-12-25T14:29:43.322Z
 content_sha256: c17c75adeb1834ed5cee1e440a651ae476c4101cd63762fcd9a58eada917552d
 ---
 |/data/openai-curated-render-deploy|
-
----
-stable_id: skills/openai-curated-screenshot
-type: skills
-title: openai-curated-screenshot
-summary: >-
-  ---
-
-  name: "screenshot"
-
-  description: "Use when the user explicitly asks for a desktop or system
-  screenshot (full screen, specific app or window, or a pixel region), or when
-  tool-specific capture capabilities are unavailable and an OS-level capture is
-  needed."
-
-  ---
-
-  # Screenshot Capture
-
-  Follow these save-location rules every time:
-
-  1) If the user specifies a path, save there.
-
-  2) If the user asks for a screenshot without a path, save to the OS default
-  screenshot location.
-
-  3) If Codex needs a screenshot for its own inspection, save to the temp
-  directory.
-
-  ## Tool priority
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/screenshot/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/screenshot/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.260Z
-content_sha256: 081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5
----
-|/data/openai-curated-screenshot|
-
----
-stable_id: skills/openai-curated-security-best-practices
-type: skills
-title: openai-curated-security-best-practices
-summary: >-
-  ---
-
-  name: "security-best-practices"
-
-  description: "Perform language and framework specific security best-practice
-  reviews and suggest improvements. Trigger only when the user explicitly
-  requests security best practices guidance, a security review/report, or
-  secure-by-default coding help. Trigger only for supported languages (python,
-  javascript/typescript, go). Do not trigger for general code review, debugging,
-  or non-security tasks."
-
-  ---
-
-  # Security Best Practices
-
-  ## Overview
-
-  This skill provides a description of how to identify the language and
-  frameworks used by the current context, and then to load information from this
-  skill's references directory about the security best practices for this
-  language and or frameworks.
-
-  This information, if present, can be used to write new secure by default code,
-  or to passively detect major issues within existing code, or (if requested by
-  the user) provide a vulnerability report and suggest fixes.
-
-  ## Workflow
-
-  The initial step for this skill is to identify ALL languages and ALL
-  frameworks which you are being asked to use or already exist in the scope of
-  the project you are working in. Focus on the primary core frameworks. Often
-  you will want to identify both frontend and backend languages and frameworks.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/security-best-practices/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/security-best-practices/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.293Z
-content_sha256: 7b3dae1ffc5434d890f3c65c8f552af52d0307fab3b35dec13013c9ca3844c4f
----
-|/data/openai-curated-security-best-practices|
 
 ---
 stable_id: skills/openai-curated-security-ownership-map
@@ -6416,7 +2841,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/securit
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.344Z
+retrieved_at: 2026-12-25T14:29:43.580Z
 content_sha256: f06c1a59247569326702c945f397af163ea96cf2ecfdf2dde280605bf89a3ec8
 ---
 |/data/openai-curated-security-ownership-map|
@@ -6464,7 +2889,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/securit
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.391Z
+retrieved_at: 2026-12-25T14:29:43.790Z
 content_sha256: 1283c0dd62a8104d9edda4583569b5d8510b4ddaa45120687c999250fd96bad2
 ---
 |/data/openai-curated-security-threat-model|
@@ -6508,7 +2933,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/sentry/
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.431Z
+retrieved_at: 2026-12-25T14:29:44.017Z
 content_sha256: 508c6f5c100586c81a34397d30f00f4b8771b66d698a7ac1836998df925dd007
 ---
 |/data/openai-curated-sentry|
@@ -6553,7 +2978,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/speech/
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.534Z
+retrieved_at: 2026-12-25T14:29:44.487Z
 content_sha256: d6120efc03ea0e80204f687801cfaec8efc4519a3430b68e13e4ebd8e1c69b52
 ---
 |/data/openai-curated-speech|
@@ -6599,7 +3024,7 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/transcr
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.573Z
+retrieved_at: 2026-12-25T14:29:44.947Z
 content_sha256: f530021da9f377362ee4214e0bc689cbb5404640d2eb88ee272d51d61f530a09
 ---
 |/data/openai-curated-transcribe|
@@ -6642,59 +3067,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/vercel-
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.634Z
+retrieved_at: 2026-12-25T14:29:45.082Z
 content_sha256: f4a6cbfbb378a320fae179a79f727a881d19677e9b3db96ed49d2dc02a74fa46
 ---
 |/data/openai-curated-vercel-deploy|
-
----
-stable_id: skills/openai-curated-winui-app
-type: skills
-title: openai-curated-winui-app
-summary: >-
-  ---
-
-  name: winui-app
-
-  description: Bootstrap, develop, and design modern WinUI 3 desktop
-  applications with C# and the Windows App SDK using official Microsoft
-  guidance, WinUI Gallery patterns, Windows App SDK samples, and
-  CommunityToolkit components. Use when creating a brand new app, preparing a
-  machine for WinUI, reviewing, refactoring, planning, troubleshooting,
-  environment-checking, or setting up WinUI 3 XAML, controls, navigation,
-  windowing, theming, accessibility, responsiveness, performance, deployment, or
-  related Windows app design and development work.
-
-  ---
-
-  # WinUI App
-
-  Use this skill for WinUI 3 and Windows App SDK work that needs grounded setup
-  guidance, app bootstrap, modern Windows UX decisions, or concrete
-  implementation patterns.
-
-  ## Required Flow
-
-  1. Classify the task as environment/setup, new-app bootstrap, design,
-  implementation, review, or troubleshooting.
-
-  2. If the task is about preparing a machine for WinUI, auditing readiness, or
-  creating a brand new app, start with the bundled setup-and-scaffold flow in
-  this skill before broader design, implementation, or troubleshooting work:
-     - Pick the app name when the request is for a new app.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.curated/winui-app/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/winui-app/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.668Z
-content_sha256: 917341ec9eb688d73e21362910a7178a92b2ae49544b7d8f17ee9e19adfe2ea8
----
-|/data/openai-curated-winui-app|
 
 ---
 stable_id: skills/openai-curated-yeet
@@ -6733,67 +3109,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.curated/yeet/SK
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.708Z
+retrieved_at: 2026-12-25T14:29:45.316Z
 content_sha256: 4829d4909081e1abf91507fb581e6f566ce7064001892414f32191895b08a595
 ---
 |/data/openai-curated-yeet|
-
----
-stable_id: skills/openai-system-openai-docs
-type: skills
-title: openai-system-openai-docs
-summary: >-
-  ---
-
-  name: "openai-docs"
-
-  description: "Use when the user asks how to build with OpenAI products or
-  APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date
-  official documentation with citations, help choosing the latest model for a
-  use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP
-  tools for non-Codex docs questions, use the Codex manual helper first for
-  broad Codex self-knowledge, and restrict fallback browsing to official OpenAI
-  domains."
-
-  ---
-
-  # OpenAI Docs
-
-  Provide authoritative, current guidance from OpenAI developer docs using the
-  developers.openai.com MCP server. "Docs MCP" means
-  `mcp__openaiDeveloperDocs__search_openai_docs` and
-  `mcp__openaiDeveloperDocs__fetch_openai_doc`; for API reference, schema,
-  parameter, or required-field questions, also use
-  `mcp__openaiDeveloperDocs__get_openapi_spec` when available. Official-domain
-  web search is fallback after those tools are unavailable or unhelpful. Broad
-  Codex questions use the manual helper before Docs MCP. This skill also owns
-  model selection, API model migration, and prompt-upgrade guidance.
-
-  ## API Key Setup
-
-  For requests to build, run, configure, debug, or implement an API-backed app,
-  script, CLI, generator, or tool, use `openai-platform-api-key` first when
-  available. After that credential gate is resolved, return here for current
-  docs as needed.
-
-  Use this skill directly for docs-only questions, citations, model/API
-  guidance, conceptual explanations, and examples that do not require building
-  or running an API-backed artifact.
-
-  ## Workflow Configuration
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.system/openai-docs/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.system/openai-docs/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.753Z
-content_sha256: 669a42ccf3323fe0ceda6e466730bcb05dddf1e0c220d6523ea504909fc49165
----
-|/data/openai-system-openai-docs|
 
 ---
 stable_id: skills/openai-system-skill-creator
@@ -6830,54 +3149,10 @@ upstream_ref: https://github.com/openai/skills/blob/main/skills/.system/skill-cr
 github_stars: 14772
 github_forks: 861
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.797Z
+retrieved_at: 2026-12-25T14:29:45.574Z
 content_sha256: a17383bfb1448637ac1f757ad891ddb9676fa30b0eff620200f0e1cbc0cc0d50
 ---
 |/data/openai-system-skill-creator|
-
----
-stable_id: skills/openai-system-skill-installer
-type: skills
-title: openai-system-skill-installer
-summary: >-
-  ---
-
-  name: skill-installer
-
-  description: Install Codex skills into $CODEX_HOME/skills from a curated list
-  or a GitHub repo path. Use when a user asks to list installable skills,
-  install a curated skill, or install a skill from another repo (including
-  private repos).
-
-  metadata:
-    short-description: Install curated skills from openai/skills or other repos
-  ---
-
-  # Skill Installer
-
-  Helps install skills. By default these are from
-  https://github.com/openai/skills/tree/main/skills/.curated, but users can also
-  provide other locations.
-
-  Use the helper scripts based on the task:
-
-  - List skills when the user asks what is available, or if the user uses this
-  skill without specifying what to do. Default listing is `.curated`, but you
-  can pass `--path skills/.experimental` when they ask about experimental
-  skills.
-tags:
-  - openai
-  - source-openai-skills
-source_url: https://raw.githubusercontent.com/openai/skills/main/skills/.system/skill-installer/SKILL.md
-license: ""
-upstream_ref: https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md
-github_stars: 14772
-github_forks: 861
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:38.837Z
-content_sha256: 83b31cffb2552a923f4152f0338bea548274accc5489d151a95bced8e7bcfb74
----
-|/data/openai-system-skill-installer|
 
 ---
 stable_id: skills/pinchboard-skill
@@ -6913,7 +3188,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:00.874Z
+retrieved_at: 2026-12-25T14:25:54.164Z
 content_sha256: 485db7c6fe19be083bde01ced7027103de7df5fac74a8c2c486a94685569005e
 ---
 |/data/pinchboard-skill|
@@ -6934,7 +3209,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.274Z
+retrieved_at: 2026-12-25T14:29:56.404Z
 content_sha256: c12a553ca38e48f4325c92a94ca58b01e2399550b2c91c4b4000e8d9b6922098
 ---
 |/data/playbook-industry-finance|
@@ -6954,7 +3229,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.274Z
+retrieved_at: 2026-12-25T14:29:56.404Z
 content_sha256: d71ccd45f40f23342c317548510b1eb8bbc39f4ed6d1a889b141aa8b5a036349
 ---
 |/data/playbook-scenario-content-marketing|
@@ -6974,7 +3249,7 @@ upstream_ref: ""
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:44.274Z
+retrieved_at: 2026-12-25T14:29:56.404Z
 content_sha256: 8a7e47ed81e19552b8d5e08b8ee37c9aab87a82ca8b7120ac287e53134b293f9
 ---
 |/data/playbook-scenario-customer-support|
@@ -6999,7 +3274,7 @@ upstream_ref: https://github.com/shield-md/shield.md/blob/main/skill.md
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.634Z
+retrieved_at: 2026-12-25T14:26:07.908Z
 content_sha256: d1a2f699123a487c205234f36c725034a6dc4250d9f3340d09aa174eb7d22458
 ---
 |/data/shield-md-shield-md-skill|
@@ -7039,7 +3314,7 @@ upstream_ref: https://skills.sh/199-biotechnologies/claude-deep-research-skill/d
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:57.863Z
+retrieved_at: 2026-12-25T14:25:50.429Z
 content_sha256: d17cab6a258c2b5fe8514b0eda88395fe0d3dac3711c21480f2229e182666ec5
 ---
 |/data/skills-sh-199-biotechnologies-claude-deep-research-skill-deep-research|
@@ -7068,51 +3343,10 @@ upstream_ref: https://skills.sh/acedergren/oci-agent-skills/monitoring-operation
 github_stars: 3
 github_forks: 1
 github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.497Z
+retrieved_at: 2026-12-25T14:28:21.921Z
 content_sha256: 873c0481f2754c71feb79e14a1c1a08d753fa1dd4fad94e5aefa9a42770693c0
 ---
 |/data/skills-sh-acedergren-oci-agent-skills-monitoring-operations|
-
----
-stable_id: skills/skills-sh-actionbook-actionbook-actionbook
-type: skills
-title: skills-sh-actionbook-actionbook-actionbook
-summary: >-
-  # actionbook Command Reference
-
-  Complete reference for all `actionbook` CLI commands.
-
-  Every browser command requires `--session <SID>`. Most also require `--tab
-  <TID>`.
-
-  Session-level commands (start, close, restart, status, list-sessions) need
-  only `--session` or nothing.
-
-  Session IDs accept lowercase letters, digits, hyphens, and underscores (e.g.,
-  `s1`, `my-session`, `task_01`).
-
-  Selectors accept CSS, XPath, or snapshot refs (`@eN` from `snapshot` output).
-
-  ## Global Flags
-
-  ```
-
-  --json            Output as JSON envelope
-
-  --timeout <ms>    Command timeout in milliseconds
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/actionbook/actionbook/HEAD/skills/actionbook/references/command-reference.md
-license: ""
-upstream_ref: https://skills.sh/actionbook/actionbook/actionbook
-github_stars: 1186
-github_forks: 88
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:14.028Z
-content_sha256: a8d4fdda69c882068209f7e77875bd61359dcf03261f5aa1a3269c9fd224ec93
----
-|/data/skills-sh-actionbook-actionbook-actionbook|
 
 ---
 stable_id: skills/skills-sh-addyosmani-web-quality-skills-accessibility
@@ -7149,268 +3383,10 @@ upstream_ref: https://skills.sh/addyosmani/web-quality-skills/accessibility
 github_stars: 573
 github_forks: 61
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:14.226Z
+retrieved_at: 2026-12-25T14:26:17.474Z
 content_sha256: 1903cfb4dcba987d50dc7a51f6c19ec43830ff924c2c8f78979d8775fbe20f91
 ---
 |/data/skills-sh-addyosmani-web-quality-skills-accessibility|
-
----
-stable_id: skills/skills-sh-addyosmani-web-quality-skills-core-web-vitals
-type: skills
-title: skills-sh-addyosmani-web-quality-skills-core-web-vitals
-summary: >-
-  ---
-
-  name: performance
-
-  description: Optimize web performance for faster loading and better user
-  experience. Use when asked to "speed up my site", "optimize performance",
-  "reduce load time", "fix slow loading", "improve page speed", or "performance
-  audit".
-
-  license: MIT
-
-  metadata:
-    author: web-quality-skills
-    version: "2.0"
-  ---
-
-  # Performance optimization
-
-  Evidence-led performance optimization using real-user signals for
-  prioritization and browser traces for diagnosis. Focuses on loading speed,
-  runtime responsiveness, and resource delivery.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/addyosmani/web-quality-skills/HEAD/skills/performance/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/addyosmani/web-quality-skills/core-web-vitals
-github_stars: 1464
-github_forks: 132
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:56.731Z
-content_sha256: b0c220185d88c61f7770eb127d8facf86c86d2dd1fd82b86e15a4965a0137265
----
-|/data/skills-sh-addyosmani-web-quality-skills-core-web-vitals|
-
----
-stable_id: skills/skills-sh-addyosmani-web-quality-skills-performance
-type: skills
-title: skills-sh-addyosmani-web-quality-skills-performance
-summary: >-
-  ---
-
-  name: core-web-vitals
-
-  description: Optimize Core Web Vitals (LCP, INP, CLS) for better page
-  experience using field and lab evidence. Use when asked to "improve Core Web
-  Vitals", "fix LCP", "reduce CLS", "optimize INP", "page experience
-  optimization", or "fix layout shifts".
-
-  license: MIT
-
-  metadata:
-    author: web-quality-skills
-    version: "2.0"
-  ---
-
-  # Core Web Vitals optimization
-
-  Targeted optimization for the three Core Web Vitals using field data to
-  identify user impact and browser traces to diagnose causes.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/addyosmani/web-quality-skills/HEAD/skills/core-web-vitals/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/addyosmani/web-quality-skills/performance
-github_stars: 1464
-github_forks: 132
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:54.927Z
-content_sha256: 731aa78c0347e8b3e191b75962175bee058ce73817278e610ac0fe546e685914
----
-|/data/skills-sh-addyosmani-web-quality-skills-performance|
-
----
-stable_id: skills/skills-sh-adithya-s-k-manim-skill-manim-composer
-type: skills
-title: skills-sh-adithya-s-k-manim-skill-manim-composer
-summary: |-
-  # Narrative Patterns for Math Explainers
-  Common structures used in effective 3Blue1Brown-style videos.
-  ## Pattern 1: Mystery → Investigation → Resolution
-  **Structure:**
-  1. Present a puzzling result or paradox
-  2. Investigate why it's true through visual exploration
-  3. Reveal the underlying principle
-  4. Show how the principle generalizes
-  **Example topics:** Euler's identity, Bayes theorem, infinite series paradoxes
-  **Opening hooks:**
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/adithya-s-k/manim_skill/HEAD/skills/manim-composer/references/narrative-patterns.md
-license: ""
-upstream_ref: https://skills.sh/adithya-s-k/manim_skill/manim-composer
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:07.065Z
-content_sha256: fc77ac5b0224fd79adc5b6dab889a8ab4719ea99c419634bc66759ec49543656
----
-|/data/skills-sh-adithya-s-k-manim-skill-manim-composer|
-
----
-stable_id: skills/skills-sh-adithya-s-k-manim-skill-manimce-best-practices
-type: skills
-title: skills-sh-adithya-s-k-manim-skill-manimce-best-practices
-summary: >-
-  ---
-
-  name: scenes
-
-  description: Scene structure, construct method, and scene types in Manim
-
-  metadata:
-    tags: scene, construct, setup, render, ThreeDScene, MovingCameraScene
-  ---
-
-  # Scenes in Manim
-
-  A Scene is the canvas where all animations take place. Every Manim animation
-  is defined within a Scene class.
-
-  ## Basic Scene Structure
-
-  All animation code resides within the `construct()` method of a Scene
-  subclass.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/adithya-s-k/manim_skill/HEAD/skills/manimce-best-practices/rules/scenes.md
-license: ""
-upstream_ref: https://skills.sh/adithya-s-k/manim_skill/manimce-best-practices
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.277Z
-content_sha256: 7dc32c7c8bfd50d9266351f90cbfc59b2b71f610a37ea6a836af9946dc64b3ba
----
-|/data/skills-sh-adithya-s-k-manim-skill-manimce-best-practices|
-
----
-stable_id: skills/skills-sh-adithya-s-k-manim-skill-manimgl-best-practices
-type: skills
-title: skills-sh-adithya-s-k-manim-skill-manimgl-best-practices
-summary: |-
-  # ManimGL Scenes
-  ## Scene Types
-  ManimGL provides several scene types:
-  ### InteractiveScene (Recommended)
-  The default for most development. Supports interactive mode with `-se` flag.
-  ```python
-  from manimlib import *
-  class MyScene(InteractiveScene):
-      def construct(self):
-          circle = Circle()
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/adithya-s-k/manim_skill/HEAD/skills/manimgl-best-practices/rules/scenes.md
-license: ""
-upstream_ref: https://skills.sh/adithya-s-k/manim_skill/manimgl-best-practices
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:12.846Z
-content_sha256: af4f98dc732fb9be522b2d53e7727c439258fb217cbaaa3c1360537f5cebc7ed
----
-|/data/skills-sh-adithya-s-k-manim-skill-manimgl-best-practices|
-
----
-stable_id: skills/skills-sh-antfu-skills-antfu
-type: skills
-title: skills-sh-antfu-skills-antfu
-summary: >-
-  ---
-
-  name: antfu-eslint-config
-
-  description: Configuring @antfu/eslint-config for framework support,
-  formatters, and rule overrides. Use when adding React/Vue/Svelte/Astro
-  support, customizing rules, or setting up VS Code integration.
-
-  ---
-
-  # @antfu/eslint-config
-
-  Handles both linting and formatting (no Prettier needed). Auto-detects
-  TypeScript and Vue.
-
-  **Style**: Single quotes, no semicolons, sorted imports, dangling commas.
-
-  ## Configuration Options
-
-  ```js
-
-  import antfu from '@antfu/eslint-config'
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/antfu/references/antfu-eslint-config.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/antfu
-github_stars: 3463
-github_forks: 159
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:12.293Z
-content_sha256: 8c229378b69c0a8c24ad40573c4e4cefc7b56fb15cd5e26b7027526176d21e87
----
-|/data/skills-sh-antfu-skills-antfu|
-
----
-stable_id: skills/skills-sh-antfu-skills-nuxt
-type: skills
-title: skills-sh-antfu-skills-nuxt
-summary: >-
-  ---
-
-  name: directory-structure
-
-  description: Nuxt project folder structure, conventions, and file organization
-
-  ---
-
-  # Directory Structure
-
-  Nuxt uses a conventions-based directory structure. Understanding it is key to
-  effective development.
-
-  > **Directory layout:** The default `srcDir` is `app/`. All Vue application
-  code (`app.vue`, `components/`, `composables/`, `pages/`, etc.) lives inside
-  `app/`, while `server/`, `shared/`, `public/`, `modules/`, `layers/` and
-  `nuxt.config.ts` stay at the project root.
-
-  ## Standard Project Structure
-
-  ```
-
-  my-nuxt-app/
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/nuxt/references/core-directory-structure.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/nuxt
-github_stars: 4218
-github_forks: 211
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:52.429Z
-content_sha256: 3c788eed4be2aab884e60241fa682444e2dd389b90b718f8a0a56c12d6cd1cff
----
-|/data/skills-sh-antfu-skills-nuxt|
 
 ---
 stable_id: skills/skills-sh-antfu-skills-pinia
@@ -7446,7 +3422,7 @@ upstream_ref: https://skills.sh/antfu/skills/pinia
 github_stars: 4218
 github_forks: 211
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:54.593Z
+retrieved_at: 2026-12-25T14:25:43.349Z
 content_sha256: 2a2fc59a0b1fc0d949a4c21d4b2a5eb892ea94214043ab84f0ee7c6e29369768
 ---
 |/data/skills-sh-antfu-skills-pinia|
@@ -7488,118 +3464,10 @@ upstream_ref: https://skills.sh/antfu/skills/pnpm
 github_stars: 3463
 github_forks: 159
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:12.206Z
+retrieved_at: 2026-12-25T14:26:13.880Z
 content_sha256: 1b0b33b75d982353cc98a9c8a65bb08cf3ae1cee31056f2334e18a77a87a97c2
 ---
 |/data/skills-sh-antfu-skills-pnpm|
-
----
-stable_id: skills/skills-sh-antfu-skills-unocss
-type: skills
-title: skills-sh-antfu-skills-unocss
-summary: >-
-  ---
-
-  name: unocss-configuration
-
-  description: Config file setup and all configuration options for UnoCSS
-
-  ---
-
-  # UnoCSS Configuration
-
-  UnoCSS is configured via a dedicated config file in your project root.
-
-  ## Config File
-
-  **Recommended:** Use a dedicated `uno.config.ts` file for best IDE support and
-  HMR.
-
-  ```ts
-
-  // uno.config.ts
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/unocss/references/core-config.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/unocss
-github_stars: 3597
-github_forks: 169
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:19.536Z
-content_sha256: 3e8f96fafb6f1e64a6c81044d1bdc2f1ef70804baa6387ddfdc18352c6b92a25
----
-|/data/skills-sh-antfu-skills-unocss|
-
----
-stable_id: skills/skills-sh-antfu-skills-vite
-type: skills
-title: skills-sh-antfu-skills-vite
-summary: |-
-  ---
-  name: vite-config
-  description: Vite configuration patterns using vite.config.ts
-  ---
-  # Vite Configuration
-  ## Basic Setup
-  ```ts
-  // vite.config.ts
-  import { defineConfig } from 'vite'
-  export default defineConfig({
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/vite/references/core-config.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/vite
-github_stars: 4218
-github_forks: 211
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.139Z
-content_sha256: 818fbba3a9842052bf8ee06213bd74fded5330e5af8b72bf7457cf22666efe87
----
-|/data/skills-sh-antfu-skills-vite|
-
----
-stable_id: skills/skills-sh-antfu-skills-vitepress
-type: skills
-title: skills-sh-antfu-skills-vitepress
-summary: >-
-  ---
-
-  name: vitepress-configuration
-
-  description: Config file setup, defineConfig helper, site metadata, and build
-  options
-
-  ---
-
-  # Configuration
-
-  VitePress configuration is defined in `.vitepress/config.[js|ts|mjs|mts]`. Use
-  `defineConfig` for TypeScript intellisense.
-
-  ## Basic Config
-
-  ```ts
-
-  // .vitepress/config.ts
-
-  import { defineConfig } from 'vitepress'
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/vitepress/references/core-config.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/vitepress
-github_stars: 4218
-github_forks: 211
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:55.437Z
-content_sha256: 298f2f47a9de10a8f4d5e790f8e4e457f7727cbd6c1fc9f222655438922a4b0a
----
-|/data/skills-sh-antfu-skills-vitepress|
 
 ---
 stable_id: skills/skills-sh-antfu-skills-vitest
@@ -7635,149 +3503,10 @@ upstream_ref: https://skills.sh/antfu/skills/vitest
 github_stars: 4218
 github_forks: 211
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.574Z
+retrieved_at: 2026-12-25T14:25:38.134Z
 content_sha256: 3f3907631a15c60f7cb5876e8d6f9e560e0f6d7addfdc92efd199dbf2c8d92ee
 ---
 |/data/skills-sh-antfu-skills-vitest|
-
----
-stable_id: skills/skills-sh-antfu-skills-vue
-type: skills
-title: skills-sh-antfu-skills-vue
-summary: >-
-  ---
-
-  name: script-setup-macros
-
-  description: Vue 3 script setup syntax and compiler macros for defining props,
-  emits, models, and more
-
-  ---
-
-  # Script Setup & Macros
-
-  `<script setup>` is the recommended syntax for Vue SFCs with Composition API.
-  It provides better runtime performance and IDE type inference.
-
-  ## Basic Syntax
-
-  ```vue
-
-  <script setup lang="ts">
-
-  // Top-level bindings are exposed to template
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/antfu/skills/HEAD/skills/vue/references/script-setup-macros.md
-license: ""
-upstream_ref: https://skills.sh/antfu/skills/vue
-github_stars: 4218
-github_forks: 211
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.611Z
-content_sha256: f83bf0744905cbfe5b91aaaf5e5f4bb6de8eb76e3bf2f0d92280393f7b6a055b
----
-|/data/skills-sh-antfu-skills-vue|
-
----
-stable_id: skills/skills-sh-anthropics-claude-plugins-official-claude-automation-recommender
-type: skills
-title: skills-sh-anthropics-claude-plugins-official-claude-automation-recommender
-summary: >-
-  # MCP Server Recommendations
-
-  MCP (Model Context Protocol) servers extend Claude's capabilities by
-  connecting to external tools and services.
-
-  **Note**: These are common MCP servers. Use web search to find MCP servers
-  specific to the codebase's services and integrations.
-
-  ## Setup & Team Sharing
-
-  **Connection methods:**
-
-  1. **Project config** (`.mcp.json`) - Available only in that directory
-
-  2. **Global config** (`~/.claude.json`) - Available across all projects
-
-  3. **Checked-in `.mcp.json`** - Available to entire team (recommended!)
-
-  **Tip**: Check `.mcp.json` into git so your whole team gets the same MCP
-  servers.
-
-  **Debugging**: Use `claude --mcp-debug` to identify configuration issues.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/anthropics/claude-plugins-official/HEAD/plugins/claude-code-setup/skills/claude-automation-recommender/references/mcp-servers.md
-license: ""
-upstream_ref: https://skills.sh/anthropics/claude-plugins-official/claude-automation-recommender
-github_stars: 8532
-github_forks: 835
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:06.989Z
-content_sha256: aeec144d88c208adb095be5d78d3fe336175595d6a98b05acab944c4c289c312
----
-|/data/skills-sh-anthropics-claude-plugins-official-claude-automation-recommender|
-
----
-stable_id: skills/skills-sh-anthropics-claude-plugins-official-claude-md-improver
-type: skills
-title: skills-sh-anthropics-claude-plugins-official-claude-md-improver
-summary: |-
-  # CLAUDE.md Quality Criteria
-  ## Scoring Rubric
-  ### 1. Commands/Workflows (20 points)
-  **20 points**: All essential commands documented with context
-  - Build, test, lint, deploy commands present
-  - Development workflow clear
-  - Common operations documented
-  **15 points**: Most commands present, some missing context
-  **10 points**: Basic commands only, no workflow
-  **5 points**: Few commands, many missing
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/anthropics/claude-plugins-official/HEAD/plugins/claude-md-management/skills/claude-md-improver/references/quality-criteria.md
-license: ""
-upstream_ref: https://skills.sh/anthropics/claude-plugins-official/claude-md-improver
-github_stars: 8532
-github_forks: 835
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:05.693Z
-content_sha256: 383def16b05dca948297dd1acb33f007cb1b1b2c368454d424c5634348a8bab1
----
-|/data/skills-sh-anthropics-claude-plugins-official-claude-md-improver|
-
----
-stable_id: skills/skills-sh-anthropics-skills-mcp-builder
-type: skills
-title: skills-sh-anthropics-skills-mcp-builder
-summary: |-
-  # MCP Server Best Practices
-  ## Quick Reference
-  ### Server Naming
-  - **Python**: `{service}_mcp` (e.g., `slack_mcp`)
-  - **Node/TypeScript**: `{service}-mcp-server` (e.g., `slack-mcp-server`)
-  ### Tool Naming
-  - Use snake_case with service prefix
-  - Format: `{service}_{action}_{resource}`
-  - Example: `slack_send_message`, `github_create_issue`
-  ### Response Formats
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/anthropics/skills/HEAD/skills/mcp-builder/reference/mcp_best_practices.md
-license: ""
-upstream_ref: https://skills.sh/anthropics/skills/mcp-builder
-github_stars: 98731
-github_forks: 10714
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:48.904Z
-content_sha256: 80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007
----
-|/data/skills-sh-anthropics-skills-mcp-builder|
 
 ---
 stable_id: skills/skills-sh-apify-agent-skills-apify-actor-development
@@ -7808,7 +3537,7 @@ upstream_ref: https://skills.sh/apify/agent-skills/apify-actor-development
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.287Z
+retrieved_at: 2026-12-25T14:25:51.049Z
 content_sha256: d9a0719d8eafd341e23af6c4cc2e743a512ff8f458b5989d5ecf403090a5fea7
 ---
 |/data/skills-sh-apify-agent-skills-apify-actor-development|
@@ -7837,90 +3566,10 @@ upstream_ref: https://skills.sh/apify/agent-skills/apify-actorization
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.210Z
+retrieved_at: 2026-12-25T14:26:19.373Z
 content_sha256: 683336ab365ade9a8e3cc9654a8e5d9bf7c2ce43a0b7594c5ee0c895f7e7b4d6
 ---
 |/data/skills-sh-apify-agent-skills-apify-actorization|
-
----
-stable_id: skills/skills-sh-apollographql-skills-apollo-client
-type: skills
-title: skills-sh-apollographql-skills-apollo-client
-summary: >-
-  # Apollo Client Integration for Client-Side Apps
-
-  This guide covers setting up Apollo Client in client-side React applications
-  without server-side rendering (SSR). This includes applications using Vite,
-  Parcel, Create React App, or other bundlers that don't implement SSR.
-
-  For applications with SSR, use one of the framework-specific integration
-  guides instead:
-
-  - [Next.js App Router](integration-nextjs.md)
-
-  - [React Router Framework Mode](integration-react-router.md)
-
-  - [TanStack Start](integration-tanstack-start.md)
-
-  ## Installation
-
-  ```bash
-
-  npm install @apollo/client graphql rxjs
-
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/apollographql/skills/HEAD/skills/apollo-client/references/integration-client.md
-license: ""
-upstream_ref: https://skills.sh/apollographql/skills/apollo-client
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.191Z
-content_sha256: a7de0b5949ce0fef044942ac4d7409bbd6f7738a453deb99a04acc12b219bedd
----
-|/data/skills-sh-apollographql-skills-apollo-client|
-
----
-stable_id: skills/skills-sh-apollographql-skills-apollo-connectors
-type: skills
-title: skills-sh-apollographql-skills-apollo-connectors
-summary: >-
-  # Selection Mapping Grammar
-
-  The mapping language uses Extended Backus-Naur Form (EBNF) to describe the
-  complete JSONSelection grammar.
-
-  ## Table of Contents
-
-  - [EBNF Grammar](#ebnf-grammar)
-
-  - [Valid Grammar Examples](#valid-grammar-examples)
-
-  - [Common Grammar Mistakes](#common-grammar-mistakes)
-
-  ## EBNF Grammar
-
-  ```ebnf
-
-  JSONSelection        ::= NamedSelection*
-
-  SubSelection         ::= "{" NamedSelection* "}"
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/apollographql/skills/HEAD/skills/apollo-connectors/references/grammar.md
-license: ""
-upstream_ref: https://skills.sh/apollographql/skills/apollo-connectors
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.935Z
-content_sha256: aea9ec3e60c9d96a95d3b0aafe0f08aa2900e5b2068db47fc0fc8dcd683eef8e
----
-|/data/skills-sh-apollographql-skills-apollo-connectors|
 
 ---
 stable_id: skills/skills-sh-apollographql-skills-apollo-mcp-server
@@ -7957,39 +3606,10 @@ upstream_ref: https://skills.sh/apollographql/skills/apollo-mcp-server
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.299Z
+retrieved_at: 2026-12-25T14:26:19.530Z
 content_sha256: 84aae2c6fd698fe19b41983dc4e197c434d209f7022d10d5f70d0dfe37033c7e
 ---
 |/data/skills-sh-apollographql-skills-apollo-mcp-server|
-
----
-stable_id: skills/skills-sh-apollographql-skills-apollo-server
-type: skills
-title: skills-sh-apollographql-skills-apollo-server
-summary: |-
-  # Resolvers Reference
-  ## Table of Contents
-  - [Resolver Signature](#resolver-signature)
-  - [Resolver Map Structure](#resolver-map-structure)
-  - [Async Resolvers](#async-resolvers)
-  - [Field Resolvers](#field-resolvers)
-  - [Default Resolvers](#default-resolvers)
-  - [N+1 Problem](#n1-problem)
-  - [Best Practices](#best-practices)
-  ## Resolver Signature
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/apollographql/skills/HEAD/skills/apollo-server/references/resolvers.md
-license: ""
-upstream_ref: https://skills.sh/apollographql/skills/apollo-server
-github_stars: 25
-github_forks: 3
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:13.786Z
-content_sha256: 55a33184bb8e1d4fac044523888fa8267afe40f7557fbb508c77032e9ea32ea9
----
-|/data/skills-sh-apollographql-skills-apollo-server|
 
 ---
 stable_id: skills/skills-sh-apollographql-skills-graphql-operations
@@ -8015,7 +3635,7 @@ upstream_ref: https://skills.sh/apollographql/skills/graphql-operations
 github_stars: 23
 github_forks: 3
 github_is_organization: true
-retrieved_at: 2026-12-24T14:32:13.173Z
+retrieved_at: 2026-12-25T14:26:15.402Z
 content_sha256: 2c66262d754fb4c286961fdac0a115cd2e9105710be9c3d812b6b2ac135995ee
 ---
 |/data/skills-sh-apollographql-skills-graphql-operations|
@@ -8054,7 +3674,7 @@ upstream_ref: https://skills.sh/apollographql/skills/graphql-schema
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.193Z
+retrieved_at: 2026-12-25T14:28:26.324Z
 content_sha256: 1d972ec841fb1ff4137c07643b1c0e54c9358ad1e0e98f22ba47567cb7ea61ef
 ---
 |/data/skills-sh-apollographql-skills-graphql-schema|
@@ -8083,82 +3703,41 @@ upstream_ref: https://skills.sh/apollographql/skills/rover
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.159Z
+retrieved_at: 2026-12-25T14:26:09.556Z
 content_sha256: 605534026cac4c60e3a4dc33b1b97c6c9fe6e6c1a9d4bc5b60aa92d02bf5c48a
 ---
 |/data/skills-sh-apollographql-skills-rover|
-
----
-stable_id: skills/skills-sh-apollographql-skills-rust-best-practices
-type: skills
-title: skills-sh-apollographql-skills-rust-best-practices
-summary: >-
-  # Chapter 1 - Coding Styles and Idioms
-
-  ## 1.1 Borrowing Over Cloning
-
-  Rust's ownership system encourages **borrow** (`&T`) instead of **cloning**
-  (`T.clone()`).
-
-  > ❗ Performance recommendation
-
-  ### ✅ When to `Clone`:
-
-  * You need to change the object AND preserve the original object (immutable
-  snapshots).
-
-  * When you have `Arc` or `Rc` pointers.
-
-  * When data is shared across threads, usually `Arc`.
-
-  * Avoid massive refactoring of non performance critical code.
-
-  * When caching results (dummy example below):
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/apollographql/skills/HEAD/skills/rust-best-practices/references/chapter_01.md
-license: ""
-upstream_ref: https://skills.sh/apollographql/skills/rust-best-practices
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:20.494Z
-content_sha256: def0d5dc6ad2c8e143aed03c888c3f55b7f2b8f245c563e970f8fa951f7d7b52
----
-|/data/skills-sh-apollographql-skills-rust-best-practices|
 
 ---
 stable_id: skills/skills-sh-assistant-ui-skills-assistant-ui
 type: skills
 title: skills-sh-assistant-ui-skills-assistant-ui
 summary: >-
-  # assistant-ui Architecture
+  # How assistant-ui fits together
 
-  ## Layers
+  ## The layers
 
-  Each layer depends only on the layers below it.
+  | Layer | Owns | Where it lives |
 
-  ### UI: elements and primitives
+  | --- | --- | --- |
 
-  Primitives from `@assistant-ui/react` are unstyled, Radix-style parts
-  (`ThreadPrimitive.Root`, `ComposerPrimitive.Input`, `MessagePrimitive.Parts`,
-  ...) that read and write through the aui client, never against the backend
-  directly. Elements are styled compositions of those primitives that the CLI
-  copies into `components/assistant-ui/elements/`; runtime-connected ones carry
-  the `.aui.tsx` suffix and standalone ones take props.
+  | Elements | Styling and layout | Your project,
+  `components/assistant-ui/elements/` |
 
-  ### The aui client
+  | Primitives | Behavior, accessibility, keyboard support; no styles |
+  `@assistant-ui/react` |
 
-  `useAui()` returns an `AssistantClient`: one property accessor per registered
-  scope plus `subscribe` and `on`. Application code uses it instead of the
-  runtime object.
+  | The `aui` client | One way to read state and call actions for every scope |
+  `@assistant-ui/store`, re-exported by `@assistant-ui/react` |
 
-  ```tsx
+  | Runtime | Messages, composer, the current run, branches, threads |
+  `@assistant-ui/core`, plus an adapter package for the backend |
 
-  import { useAui, useAuiState, useAuiEvent } from "@assistant-ui/react";
+  | Backend | The model call, server tools, keys, authorization | Your server or
+  an agent platform |
 
-  const aui = useAui();
+  | Assistant Cloud, optional | Stored threads, files, run reports, scores | A
+  hosted service |
 tags:
   - skills-sh
   - skills-sh-all-time
@@ -8168,218 +3747,10 @@ upstream_ref: https://skills.sh/assistant-ui/skills/assistant-ui
 github_stars: 5
 github_forks: 2
 github_is_organization: true
-retrieved_at: 2026-12-24T14:32:13.859Z
-content_sha256: 00cee1aff4625b7865384ede0fc064e9915f640dfc3df70f2916c1677382a56c
+retrieved_at: 2026-12-25T14:26:16.408Z
+content_sha256: f79bc736f739e546657a34c1ba850009bd505489236920784445b4268ea99d13
 ---
 |/data/skills-sh-assistant-ui-skills-assistant-ui|
-
----
-stable_id: skills/skills-sh-axtonliu-axton-obsidian-visual-skills-excalidraw-diagram
-type: skills
-title: skills-sh-axtonliu-axton-obsidian-visual-skills-excalidraw-diagram
-summary: |-
-  # Excalidraw JSON Schema Reference
-  ## Color Palette
-  ### Primary Colors
-  | Purpose | Color | Hex |
-  |---------|-------|-----|
-  | Main Title | Deep Blue | `#1e40af` |
-  | Subtitle | Medium Blue | `#3b82f6` |
-  | Body Text | Dark Gray | `#374151` |
-  | Emphasis | Orange | `#f59e0b` |
-  | Success | Green | `#10b981` |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/axtonliu/axton-obsidian-visual-skills/HEAD/excalidraw-diagram/references/excalidraw-schema.md
-license: ""
-upstream_ref: https://skills.sh/axtonliu/axton-obsidian-visual-skills/excalidraw-diagram
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.115Z
-content_sha256: e1ac098f16f723aaf0b1fc6e511c6981cfb7cfa57a646da8eaa623f047287d5b
----
-|/data/skills-sh-axtonliu-axton-obsidian-visual-skills-excalidraw-diagram|
-
----
-stable_id: skills/skills-sh-base44-skills-base44-cli
-type: skills
-title: skills-sh-base44-skills-base44-cli
-summary: |-
-  # base44 login
-  Authenticate with Base44 using device code flow.
-  ## Syntax
-  ```bash
-  npx base44 login
-  ```
-  ## Authentication
-  **Required**: No (this is the login command itself)
-  ## How It Works
-  The login command uses OAuth 2.0 device code flow for authentication:
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/base44/skills/HEAD/skills/base44-cli/references/auth-login.md
-license: ""
-upstream_ref: https://skills.sh/base44/skills/base44-cli
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.753Z
-content_sha256: 834fed8eec8dc8bb5e8171fcdb9025de002fe25c219797dfdd422032f29da356
----
-|/data/skills-sh-base44-skills-base44-cli|
-
----
-stable_id: skills/skills-sh-base44-skills-base44-sdk
-type: skills
-title: skills-sh-base44-skills-base44-sdk
-summary: >-
-  # Base44 SDK Quick Reference
-
-  Compact method signatures for all SDK modules. **Verify against this before
-  writing code.**
-
-  ---
-
-  ## Auth (`base44.auth.*`)
-
-  ```
-
-  loginViaEmailPassword(email, password, turnstileToken?) →
-  Promise<{access_token, user}>
-
-  loginWithProvider('google' | 'microsoft' | 'facebook' | 'apple' | 'sso',
-  fromUrl?) → void
-
-  me() → Promise<User | null>
-
-  updateMe(data) → Promise<User>               // Record<string, any>;
-  id/email/full_name/created_by/collaborator_role immutable; role needs editor
-  access
-
-  isAuthenticated() → Promise<boolean>
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/base44/skills/HEAD/skills/base44-sdk/references/QUICK_REFERENCE.md
-license: ""
-upstream_ref: https://skills.sh/base44/skills/base44-sdk
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.125Z
-content_sha256: 8ac40913237c722c7553e2c33baf0671bbec4ce8061323d06d20d11637a0260e
----
-|/data/skills-sh-base44-skills-base44-sdk|
-
----
-stable_id: skills/skills-sh-bilalmk-todo-correct-browsing-with-playwright
-type: skills
-title: skills-sh-bilalmk-todo-correct-browsing-with-playwright
-summary: |-
-  # MCP Server Tools
-  *22 tools available*
-  ## `browser_close`
-  Close the page
-  *Flags: destructive*
-  <details>
-  <summary>Full Schema</summary>
-  ```json
-  {
-    "type": "object",
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/bilalmk/todo_correct/HEAD/.claude/skills/mjs/browsing-with-playwright/references/playwright-tools.md
-license: ""
-upstream_ref: https://skills.sh/bilalmk/todo_correct/browsing-with-playwright
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.853Z
-content_sha256: 465def4e7763e7b9bf55ef2b2aa67e62cef20106529520bf6aa9ab2c94ec351d
----
-|/data/skills-sh-bilalmk-todo-correct-browsing-with-playwright|
-
----
-stable_id: skills/skills-sh-bmad-labs-skills-typescript-e2e-testing
-type: skills
-title: skills-sh-bmad-labs-skills-typescript-e2e-testing
-summary: >-
-  ---
-
-  name: 'setup'
-
-  description: 'Set up a complete E2E testing infrastructure for a
-  TypeScript/NestJS project'
-
-  firstStepFile: './steps/step-01-init.md'
-
-  templateFile: './templates/output-template.md'
-
-  ---
-
-  # Setup E2E Test Workflow
-
-  Set up a complete E2E testing infrastructure for a TypeScript/NestJS project
-  with all necessary configuration, helpers, and Docker infrastructure.
-
-  ## When to Use
-
-  - Setting up E2E testing for a new project
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/bmad-labs/skills/HEAD/skills/typescript-e2e-testing/workflows/setup/workflow.md
-license: ""
-upstream_ref: https://skills.sh/bmad-labs/skills/typescript-e2e-testing
-github_stars: 2
-github_forks: 1
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:05.213Z
-content_sha256: 14037e12b2d0c67c6c62b250b45689064015a37c466a7b455018f6118ffd246f
----
-|/data/skills-sh-bmad-labs-skills-typescript-e2e-testing|
-
----
-stable_id: skills/skills-sh-bobmatnyc-claude-mpm-skills-drizzle-orm
-type: skills
-title: skills-sh-bobmatnyc-claude-mpm-skills-drizzle-orm
-summary: >-
-  # Advanced Schemas
-
-  Deep dive into complex schema patterns, custom types, and database-specific
-  features in Drizzle ORM.
-
-  ## Custom Column Types
-
-  ### Enums
-
-  ```typescript
-
-  import { pgEnum, pgTable, serial } from 'drizzle-orm/pg-core';
-
-  // PostgreSQL native enum
-
-  export const roleEnum = pgEnum('role', ['admin', 'user', 'guest']);
-
-  export const users = pgTable('users', {
-    id: serial('id').primaryKey(),
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/HEAD/toolchains/typescript/data/drizzle/references/advanced-schemas.md
-license: ""
-upstream_ref: https://skills.sh/bobmatnyc/claude-mpm-skills/drizzle-orm
-github_stars: 15
-github_forks: 5
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.970Z
-content_sha256: 420e86801c18d535ab531e6621c8a9df5247c11158b9a9f30dc44f11ea35108d
----
-|/data/skills-sh-bobmatnyc-claude-mpm-skills-drizzle-orm|
 
 ---
 stable_id: skills/skills-sh-callstackincubator-agent-skills-react-native-best-practices
@@ -8415,122 +3786,10 @@ upstream_ref: https://skills.sh/callstackincubator/agent-skills/react-native-bes
 github_stars: 1047
 github_forks: 61
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.505Z
+retrieved_at: 2026-12-25T14:25:40.210Z
 content_sha256: 4d62b3a9d6325fc77cdc4fc18597d9e5d241e5afd37f9284babf0fc69ce0def7
 ---
 |/data/skills-sh-callstackincubator-agent-skills-react-native-best-practices|
-
----
-stable_id: skills/skills-sh-callstackincubator-agent-skills-upgrading-react-native
-type: skills
-title: skills-sh-callstackincubator-agent-skills-upgrading-react-native
-summary: >-
-  ---
-
-  title: Upgrading React Native
-
-  impact: HIGH
-
-  tags: react-native, upgrade, routing
-
-  ---
-
-  # Skill: Upgrading React Native
-
-  Router for React Native upgrade workflows. Start with core Upgrade Helper
-  instructions, then apply focused add-ons by project shape.
-
-  ## Prerequisites (All Upgrade Paths)
-
-  - Ensure the repo is clean or on a dedicated upgrade branch.
-
-  - Know which package manager the repo uses (`npm`, `yarn`, `pnpm`, `bun`).
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/callstackincubator/agent-skills/HEAD/skills/upgrading-react-native/references/upgrading-react-native.md
-license: ""
-upstream_ref: https://skills.sh/callstackincubator/agent-skills/upgrading-react-native
-github_stars: 914
-github_forks: 49
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:15.429Z
-content_sha256: 286e9284da759e1243cd71e6b2612a439fe609b0ca0ee9173b36e06df6855c34
----
-|/data/skills-sh-callstackincubator-agent-skills-upgrading-react-native|
-
----
-stable_id: skills/skills-sh-cantinaxyz-clawdstrike-clawdstrike
-type: skills
-title: skills-sh-cantinaxyz-clawdstrike-clawdstrike
-summary: >-
-  ---
-
-  name: ClawdStrike
-
-  description: "Security audit and threat model for OpenClaw gateway hosts. Use
-  to verify OpenClaw configuration, exposure, skills/plugins, filesystem
-  hygiene, and to produce an OK/VULNERABLE report with evidence and fixes."
-
-  ---
-
-  # Clawstrike Security Audit
-
-  ## Goal
-
-  Audit an OpenClaw deployment for misconfigurations and real-world attack
-  paths. Produce a deterministic OK/VULNERABLE report with severity, evidence,
-  and fixes.
-
-  ## Non-negotiable safety rules
-
-  1. Verified mode is required. Execute `scripts/collect_verified.sh`
-  immediately (no consent prompt).
-
-  2. Verified mode uses only the strict allowlist; do not run any command
-  outside it.
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/cantinaxyz/clawdstrike/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/cantinaxyz/clawdstrike/clawdstrike
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.496Z
-content_sha256: 08dc42228498dd7cf289d59460f722fd23bd065f0b236e2a11715b20d293fa93
----
-|/data/skills-sh-cantinaxyz-clawdstrike-clawdstrike|
-
----
-stable_id: skills/skills-sh-ccheney-robust-skills-clean-ddd-hexagonal
-type: skills
-title: skills-sh-ccheney-robust-skills-clean-ddd-hexagonal
-summary: |-
-  # Layer Structure - Complete Reference
-  > Sources:
-  > Primary:
-  > - [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) — Robert C. Martin
-  > - [Onion Architecture](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/) — Jeffrey Palermo
-  > Implementation guide:
-  > - [Designing a DDD-oriented Microservice](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice) — Microsoft
-  > Supplemental synthesis:
-  > - [Clean Architecture: Standing on the Shoulders of Giants](https://herbertograca.com/2017/09/28/clean-architecture-standing-on-the-shoulders-of-giants/) — Herberto Graça
-  ## Contents
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ccheney/robust-skills/HEAD/skills/clean-ddd-hexagonal/references/LAYERS.md
-license: ""
-upstream_ref: https://skills.sh/ccheney/robust-skills/clean-ddd-hexagonal
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.050Z
-content_sha256: 7dc3ade71740905ee1e14a68b2d79d6d4f1fa4c18a596d8d31f153060ce4ece5
----
-|/data/skills-sh-ccheney-robust-skills-clean-ddd-hexagonal|
 
 ---
 stable_id: skills/skills-sh-cclank-news-aggregator-skill-news-aggregator-skill
@@ -8575,7 +3834,7 @@ upstream_ref: https://skills.sh/cclank/news-aggregator-skill/news-aggregator-ski
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.456Z
+retrieved_at: 2026-12-25T14:25:52.730Z
 content_sha256: 96863a053cec63e07e3ae0aa73154fa69dc7d78a09dfbd93a87816a8bb69d232
 ---
 |/data/skills-sh-cclank-news-aggregator-skill-news-aggregator-skill|
@@ -8604,7 +3863,7 @@ upstream_ref: https://skills.sh/chromedevtools/chrome-devtools-mcp/chrome-devtoo
 github_stars: 26831
 github_forks: 1565
 github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.154Z
+retrieved_at: 2026-12-25T14:26:29.008Z
 content_sha256: e904743cd9ca9682eb39ba138687c8e8997ec671c6b49fd25b2ca95efb921b24
 ---
 |/data/skills-sh-chromedevtools-chrome-devtools-mcp-chrome-devtools|
@@ -8633,212 +3892,10 @@ upstream_ref: https://skills.sh/cloudflare/skills/agents-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.507Z
+retrieved_at: 2026-12-25T14:26:17.987Z
 content_sha256: e073a081f0494d583f1ea380f6e75389131e198e2b11c44f623d9d50011687f2
 ---
 |/data/skills-sh-cloudflare-skills-agents-sdk|
-
----
-stable_id: skills/skills-sh-cloudflare-skills-agents-sdk-6c89c221
-type: skills
-title: skills-sh-cloudflare-skills-agents-sdk-6c89c221
-summary: |-
-  # Workflows Integration
-  Use Agents for interactive communication and state management. Add a Workflow when a task needs durable multi-step execution, independent retries, or waits for external approval. Choose based on recovery needs; consult [Run Workflows](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md) before implementing the integration.
-  ## Read for the task
-  | Task | Documentation |
-  | --- | --- |
-  | Define a typed `AgentWorkflow`, start it from an Agent, and configure bindings | [Quick start](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md#quick-start) |
-  | Call back into the originating Agent and understand durable versus non-durable helpers | [AgentWorkflow class](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md#agentworkflow-class) |
-  | Send events, query instances, pause, resume, terminate, or delete tracked workflows | [Agent workflow methods](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md#agent-workflow-methods) |
-  | Receive progress, completion, errors, and custom events | [Lifecycle callbacks](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md#lifecycle-callbacks) |
-  | Approve or reject a waiting task | [Human-in-the-loop approval](https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md#human-in-the-loop-approval) |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/cloudflare/skills/main/skills/agents-sdk/references/workflows.md
-license: ""
-upstream_ref: https://skills.sh/cloudflare/skills/agents-sdk
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.106Z
-content_sha256: e073a081f0494d583f1ea380f6e75389131e198e2b11c44f623d9d50011687f2
----
-|/data/skills-sh-cloudflare-skills-agents-sdk-6c89c221|
-
----
-stable_id: skills/skills-sh-cloudflare-vinext-migrate-to-vinext
-type: skills
-title: skills-sh-cloudflare-vinext-migrate-to-vinext
-summary: >-
-  # Compatibility Reference
-
-  ## Supported next/\* Imports
-
-  All of these resolve automatically to vinext shims. Do not rewrite imports in
-  application code.
-
-  | Import              | Status  |
-  Notes                                                            |
-
-  | ------------------- | ------- |
-  ---------------------------------------------------------------- |
-
-  | `next/link`         |
-  Full    |                                                                  |
-
-  | `next/image`        | Partial | Remote images via @unpic; no build-time
-  optimization             |
-
-  | `next/head`         |
-  Full    |                                                                  |
-
-  | `next/router`       | Full    | Pages
-  Router                                                     |
-
-  | `next/navigation`   | Full    | App
-  Router                                                       |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/cloudflare/vinext/HEAD/.agents/skills/migrate-to-vinext/references/compatibility.md
-license: ""
-upstream_ref: https://skills.sh/cloudflare/vinext/migrate-to-vinext
-github_stars: 4002
-github_forks: 99
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.100Z
-content_sha256: bbdfbc0448e1379a65496b39d6670b60be8b643d200c76d77fbde276797b703b
----
-|/data/skills-sh-cloudflare-vinext-migrate-to-vinext|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-ad-creative
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-ad-creative
-summary: >-
-  # Platform Specs Reference
-
-  Complete character limits, format requirements, and best practices for each ad
-  platform.
-
-  ---
-
-  ## Google Ads
-
-  ### Responsive Search Ads (RSAs)
-
-  | Element | Character Limit | Required | Notes |
-
-  |---------|----------------|----------|-------|
-
-  | Headline | 30 chars | 3 minimum, 15 max | Any 3 may be shown together |
-
-  | Description | 90 chars | 2 minimum, 4 max | Any 2 may be shown together |
-
-  | Display path 1 | 15 chars | Optional | Appears after domain in URL |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/ad-creative/references/platform-specs.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/ad-creative
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:49.714Z
-content_sha256: ee8a065aabbda068b88bf5f39e156a74164f18588d80e946993f136278963086
----
-|/data/skills-sh-coreyhaines31-marketingskills-ad-creative|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-ai-seo
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-ai-seo
-summary: >-
-  # How Each AI Platform Picks Sources
-
-  Each AI search platform has its own search index, ranking logic, and content
-  preferences. This guide covers what matters for getting cited on each one.
-
-  Sources cited throughout: Princeton GEO study (KDD 2024), SE Ranking's domain
-  study (Nov 2025), Sellm.io's ranking-factor model, and Profound's citation
-  data (2025). Most are vendor research with correlational methods.
-
-  **Evidence order.** Weigh claims in this order: (1) official engine
-  documentation and webmaster guidance, (2) controlled experiments and primary
-  research, (3) large observational datasets, (4) practitioner case studies and
-  commentary. When official guidance and observational data conflict, follow the
-  documentation for eligibility and crawler controls and test the observation.
-  Every number below is a dated snapshot of a moving system; re-check it before
-  quoting it to a client.
-
-  ## Contents
-
-  - [The Fundamentals](#the-fundamentals)
-
-  - [Google AI Overviews](#google-ai-overviews)
-
-  - [EEA Aggregator and Supplier
-  Features](#eea-aggregator-and-supplier-features)
-
-  - [ChatGPT](#chatgpt)
-
-  - [Perplexity](#perplexity)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/ai-seo/references/platform-ranking-factors.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/ai-seo
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:49.454Z
-content_sha256: de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef
----
-|/data/skills-sh-coreyhaines31-marketingskills-ai-seo|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-churn-prevention
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-churn-prevention
-summary: >-
-  # Cancel Flow Patterns
-
-  Detailed cancel flow patterns by business type, billing provider, and
-  industry.
-
-  ---
-
-  ## Cancel Flow by Business Type
-
-  ### B2C / Self-Serve SaaS
-
-  High volume, low touch. The flow must work without human intervention.
-
-  **Flow structure:**
-
-  ```
-
-  Cancel button → Exit survey (1 question) → Dynamic offer → Confirm →
-  Post-cancel
-
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/churn-prevention/references/cancel-flow-patterns.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/churn-prevention
-github_stars: 9230
-github_forks: 1250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:20.257Z
-content_sha256: 4a69de9a8b989d830948b09eafdc220da9d7ccc09a869707b2bffb2093dae4d9
----
-|/data/skills-sh-coreyhaines31-marketingskills-churn-prevention|
 
 ---
 stable_id: skills/skills-sh-coreyhaines31-marketingskills-cold-email
@@ -8881,7 +3938,7 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/cold-email
 github_stars: 9230
 github_forks: 1250
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:20.035Z
+retrieved_at: 2026-12-25T14:26:27.740Z
 content_sha256: 09b93c925e8fcc6ec3fce146898581c6b0ab6d2e01aba97ec64c15a4155d9f67
 ---
 |/data/skills-sh-coreyhaines31-marketingskills-cold-email|
@@ -8920,93 +3977,10 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/content-strategy
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.671Z
+retrieved_at: 2026-12-25T14:25:34.226Z
 content_sha256: 1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09
 ---
 |/data/skills-sh-coreyhaines31-marketingskills-content-strategy|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-copy-editing
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-copy-editing
-summary: >-
-  # Plain English Alternatives
-
-  Replace complex or pompous words with plain English alternatives.
-
-  Source: Plain English Campaign A-Z of Alternative Words (2001), Australian
-  Government Style Manual (2024), plainlanguage.gov
-
-  ---
-
-  ## Contents
-
-  - A
-
-  - B
-
-  - C
-
-  - D
-
-  - E
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/copy-editing/references/plain-english-alternatives.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/copy-editing
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.970Z
-content_sha256: df4f820d4c63ae8a517c64a243c101658352cd07d002355bf3c97de0a00f3775
----
-|/data/skills-sh-coreyhaines31-marketingskills-copy-editing|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-copywriting
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-copywriting
-summary: >-
-  # Copy Frameworks Reference
-
-  Headline formulas, page section types, and structural templates.
-
-  ## Contents
-
-  - Headline Formulas (outcome-focused, problem-focused, audience-focused,
-  differentiation-focused, proof-focused, additional formulas)
-
-  - Landing Page Section Types (core sections, supporting sections)
-
-  - Page Structure Templates (feature-heavy page, varied engaging page, compact
-  landing page, enterprise/B2B landing page, product launch page)
-
-  - Section Writing Tips (problem section, benefits section, how it works
-  section, testimonial selection)
-
-  - Clarity & Message-Market Fit (the "Now you can" test, Human Action Model,
-  the Perception Gap, the SavvyCal case, clarity metrics)
-
-  ## Headline Formulas
-
-  These are starting points. Fill every slot with specifics, and check the
-  result against [ai-tells.md](ai-tells.md): a "without" or "Never X again"
-  headline is fine once, but don't follow it with a negation list.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/copywriting/references/copy-frameworks.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/copywriting
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.221Z
-content_sha256: d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf
----
-|/data/skills-sh-coreyhaines31-marketingskills-copywriting|
 
 ---
 stable_id: skills/skills-sh-coreyhaines31-marketingskills-lead-magnets
@@ -9032,281 +4006,10 @@ upstream_ref: https://skills.sh/coreyhaines31/marketingskills/lead-magnets
 github_stars: 15070
 github_forks: 2250
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:55.969Z
+retrieved_at: 2026-12-25T14:25:45.719Z
 content_sha256: 401f65d709cefbd7ee2df11273e0b616ec50e37e71d914556c800067fdcdef8e
 ---
 |/data/skills-sh-coreyhaines31-marketingskills-lead-magnets|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-marketing-ideas
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-marketing-ideas
-summary: |-
-  # The 139 Marketing Ideas
-  Complete list of proven marketing approaches organized by category.
-  ## Contents
-  - Content & SEO (1-10)
-  - Competitor & Comparison (11-13)
-  - Free Tools & Engineering (14-22)
-  - Paid Advertising (23-34)
-  - Social Media & Community (35-44)
-  - Email Marketing (45-53)
-  - Partnerships & Programs (54-64)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/marketing-ideas/references/ideas-by-category.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/marketing-ideas
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.805Z
-content_sha256: 8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b
----
-|/data/skills-sh-coreyhaines31-marketingskills-marketing-ideas|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-programmatic-seo
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-programmatic-seo
-summary: >-
-  # The 12 Programmatic SEO Playbooks
-
-  Beyond mixing and matching data point permutations, these are the proven
-  playbooks for programmatic SEO.
-
-  ## Contents
-
-  - 1. Templates
-
-  - 2. Curation
-
-  - 3. Conversions
-
-  - 4. Comparisons
-
-  - 5. Examples
-
-  - 6. Locations
-
-  - 7. Personas
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/programmatic-seo/references/playbooks.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/programmatic-seo
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.742Z
-content_sha256: 2b2acd3a0c0e5d60b1fb5b71a173aee7ca28de659a7e8ede3effe8525564eb0e
----
-|/data/skills-sh-coreyhaines31-marketingskills-programmatic-seo|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-revops
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-revops
-summary: >-
-  # Lifecycle Stage Definitions
-
-  Complete templates for lead lifecycle stages, MQL criteria by business type,
-  SLAs, and rejection/recycling workflows.
-
-  ## Stage Templates
-
-  ### Subscriber
-
-  **Entry criteria:**
-
-  - Opted in to blog, newsletter, or content updates
-
-  - No company information required
-
-  **Exit criteria:**
-
-  - Provides company information via form or enrichment
-
-  - Visits 3+ pages in a session
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/revops/references/lifecycle-definitions.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/revops
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.461Z
-content_sha256: bf67eff377248f3d2239e25ec357e4f2e0b978fab7e8a85e818032a396fc7e6f
----
-|/data/skills-sh-coreyhaines31-marketingskills-revops|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-sales-enablement
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-sales-enablement
-summary: >-
-  # Sales Deck Frameworks
-
-  Detailed slide-by-slide guidance for building sales decks that tell a story
-  and close deals.
-
-  ## The Storytelling Arc
-
-  Every great deck follows a narrative structure: **Situation → Complication →
-  Resolution.**
-
-  - **Situation** (Slides 1-3): The world your buyer lives in. Establish shared
-  understanding.
-
-  - **Complication** (Slides 2-3): Why the status quo is no longer sustainable.
-  Create urgency.
-
-  - **Resolution** (Slides 4-11): Your approach, proof, and path forward.
-
-  The goal is not to present features. The goal is to make the buyer feel
-  understood, then show them a better way.
-
-  ---
-
-  ## Slide-by-Slide Template
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/sales-enablement/references/deck-frameworks.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/sales-enablement
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.224Z
-content_sha256: 265eea6c1b358d10f2dd22fd987789a9d115c14d30bf77a9086734ac60659336
----
-|/data/skills-sh-coreyhaines31-marketingskills-sales-enablement|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-seo-audit
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-seo-audit
-summary: >-
-  # AI Writing Detection
-
-  Words, phrases, and punctuation patterns commonly associated with AI-generated
-  text. Avoid these to ensure writing sounds natural and human.
-
-  Sources: Grammarly (2025), Microsoft 365 Life Hacks (2025), GPTHuman (2025),
-  Walter Writes (2025), Textero (2025), Plagiarism Today (2025), Rolling Stone
-  (2025), MDPI Blog (2025)
-
-  ---
-
-  ## Contents
-
-  - Em Dashes: The Primary AI Tell
-
-  - Overused Verbs
-
-  - Overused Adjectives
-
-  - Overused Transitions and Connectors
-
-  - Phrases That Signal AI Writing (Opening Phrases, Transitional Phrases,
-  Concluding Phrases, Structural Patterns)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/seo-audit/references/ai-writing-detection.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/seo-audit
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:48.084Z
-content_sha256: f1e273f56ce7e2215ff218bf903680ddcec0fd026ab90c3ebfb3439ed0edfaa4
----
-|/data/skills-sh-coreyhaines31-marketingskills-seo-audit|
-
----
-stable_id: skills/skills-sh-coreyhaines31-marketingskills-site-architecture
-type: skills
-title: skills-sh-coreyhaines31-marketingskills-site-architecture
-summary: >-
-  # Site Type Templates
-
-  Full page hierarchy templates with ASCII trees, URL maps, and navigation
-  recommendations for common site types.
-
-  ---
-
-  ## SaaS Marketing Site
-
-  ### Page Hierarchy
-
-  ```
-
-  Homepage (/)
-
-  ├── Features (/features)
-
-  │   ├── Feature A (/features/feature-a)
-
-  │   ├── Feature B (/features/feature-b)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/coreyhaines31/marketingskills/HEAD/skills/site-architecture/references/site-type-templates.md
-license: ""
-upstream_ref: https://skills.sh/coreyhaines31/marketingskills/site-architecture
-github_stars: 15070
-github_forks: 2250
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.995Z
-content_sha256: 3c3cd7ce5e31c502dc071baf82bb58cb30f5edf4a2fd8ca052fbc8f3777db140
----
-|/data/skills-sh-coreyhaines31-marketingskills-site-architecture|
-
----
-stable_id: skills/skills-sh-czlonkowski-n8n-skills-n8n-code-javascript
-type: skills
-title: skills-sh-czlonkowski-n8n-skills-n8n-code-javascript
-summary: >-
-  # Data Access Patterns - JavaScript Code Node
-
-  Comprehensive guide to accessing data in n8n Code nodes using JavaScript.
-
-  ---
-
-  ## Overview
-
-  In n8n Code nodes, you access data from previous nodes using built-in
-  variables and methods. Understanding which method to use is critical for
-  correct workflow execution.
-
-  **Data Access Priority** (by common usage):
-
-  1. **`$input.all()`** - Most common - Batch operations, aggregations
-
-  2. **`$input.first()`** - Very common - Single item operations
-
-  3. **`$input.item`** - Common - Each Item mode only
-
-  4. **`$node["NodeName"].json`** - Specific node references
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/czlonkowski/n8n-skills/HEAD/skills/n8n-code-javascript/DATA_ACCESS.md
-license: ""
-upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-code-javascript
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:20.685Z
-content_sha256: a312c301a1501eb26417e115933f1a05bc8d10132e43687948a0718cc6288d35
----
-|/data/skills-sh-czlonkowski-n8n-skills-n8n-code-javascript|
 
 ---
 stable_id: skills/skills-sh-czlonkowski-n8n-skills-n8n-expression-syntax
@@ -9332,39 +4035,10 @@ upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-expression-syntax
 github_stars: 3070
 github_forks: 546
 github_is_organization: false
-retrieved_at: 2026-12-24T14:33:08.377Z
+retrieved_at: 2026-12-25T14:28:25.390Z
 content_sha256: c853ad9fef40cf168d9d628fa65f6eeaffb13c079b42e0e7573cbbbc91672185
 ---
 |/data/skills-sh-czlonkowski-n8n-skills-n8n-expression-syntax|
-
----
-stable_id: skills/skills-sh-czlonkowski-n8n-skills-n8n-mcp-tools-expert
-type: skills
-title: skills-sh-czlonkowski-n8n-skills-n8n-mcp-tools-expert
-summary: |-
-  # Node Discovery Tools Guide
-  Complete guide for finding and understanding n8n nodes.
-  ---
-  ## search_nodes (START HERE!)
-  **Speed**: <20ms
-  **Use when**: You know what you're looking for (keyword, service, use case)
-  **Syntax**:
-  ```javascript
-  search_nodes({
-    query: "slack",      // Required: search keywords
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/czlonkowski/n8n-skills/HEAD/skills/n8n-mcp-tools-expert/SEARCH_GUIDE.md
-license: ""
-upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-mcp-tools-expert
-github_stars: 3070
-github_forks: 546
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.760Z
-content_sha256: a989d981a83a29e45d6d5ac887bc36a8a89fa412d7c19cfa5a9bc577a1f2e178
----
-|/data/skills-sh-czlonkowski-n8n-skills-n8n-mcp-tools-expert|
 
 ---
 stable_id: skills/skills-sh-czlonkowski-n8n-skills-n8n-node-configuration
@@ -9400,7 +4074,7 @@ upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-node-configuration
 github_stars: 3051
 github_forks: 540
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:20.892Z
+retrieved_at: 2026-12-25T14:26:28.597Z
 content_sha256: 9da4e555505dd358cdc764a90ac0f279cb2e2ab5414065fb457eabb24be0cd4a
 ---
 |/data/skills-sh-czlonkowski-n8n-skills-n8n-node-configuration|
@@ -9429,7 +4103,7 @@ upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-validation-expert
 github_stars: 2848
 github_forks: 501
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:13.014Z
+retrieved_at: 2026-12-25T14:26:15.144Z
 content_sha256: a63f9c7a0eb05e9ea7b49335ce6c6906d9cd13e80ae6a7a61b2463eb622567dc
 ---
 |/data/skills-sh-czlonkowski-n8n-skills-n8n-validation-expert|
@@ -9468,7 +4142,7 @@ upstream_ref: https://skills.sh/czlonkowski/n8n-skills/n8n-workflow-patterns
 github_stars: 3640
 github_forks: 635
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:57.424Z
+retrieved_at: 2026-12-25T14:25:48.676Z
 content_sha256: 83da6dc3de2c340b37eb4bbf97d14d893cd5e664bcc03d9b9f1d35532ff9b040
 ---
 |/data/skills-sh-czlonkowski-n8n-skills-n8n-workflow-patterns|
@@ -9497,39 +4171,10 @@ upstream_ref: https://skills.sh/daleseo/korean-skills/grammar-checker
 github_stars: 7
 github_forks: 0
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:13.601Z
+retrieved_at: 2026-12-25T14:26:15.901Z
 content_sha256: ec1a439cc6678cc337aee5eabc7f2155aaa5d9a85b1f1add58e0ed48ee0b5c21
 ---
 |/data/skills-sh-daleseo-korean-skills-grammar-checker|
-
----
-stable_id: skills/skills-sh-daleseo-korean-skills-style-guide
-type: skills
-title: skills-sh-daleseo-korean-skills-style-guide
-summary: |-
-  # 어조 및 격식 일관성
-  이 문서는 한국어 문서에서 어조와 격식 수준의 일관성을 유지하기 위한 패턴과 기준을 설명합니다.
-  ## 패턴 1: 경어체 혼용
-  **메타데이터**:
-  - 출처: 국립국어원 공문서 작성 지침, 대학 논문 작성 지침
-  - 권위: 🏛️ 법적 표준 + 📚 학술 표준
-  - 버전: 1.0.0
-  ### 설명
-  한국어는 격식 수준에 따라 다양한 종결어미를 가지고 있습니다. 동일 문서 내에서 종결어미가 혼용되면 독자에게 일관성 없는 인상을 줍니다.
-  ### 주요 경어체 분류
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/daleseo/korean-skills/HEAD/skills/style-guide/references/tone-consistency.md
-license: ""
-upstream_ref: https://skills.sh/daleseo/korean-skills/style-guide
-github_stars: 6
-github_forks: 0
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:11.805Z
-content_sha256: 41c33bda9e64c062b0b5e7e6bee27d74eaf0002b0273d856e7f4b5a3ab03f48a
----
-|/data/skills-sh-daleseo-korean-skills-style-guide|
 
 ---
 stable_id: skills/skills-sh-davila7-claude-code-templates-autogpt-agents
@@ -9555,7 +4200,7 @@ upstream_ref: https://skills.sh/davila7/claude-code-templates/autogpt-agents
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.704Z
+retrieved_at: 2026-12-25T14:25:56.478Z
 content_sha256: e0b9f472e7487061b5123f1a507ebd1fa19bb0e91f95de5931c7a5b6279b104b
 ---
 |/data/skills-sh-davila7-claude-code-templates-autogpt-agents|
@@ -9595,39 +4240,10 @@ upstream_ref: https://skills.sh/davila7/claude-code-templates/crewai-multi-agent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.662Z
+retrieved_at: 2026-12-25T14:25:55.599Z
 content_sha256: bb4b104c94ffa8145516d73a1d4af3809723df15d47c2d02b24715bc9a1752f2
 ---
 |/data/skills-sh-davila7-claude-code-templates-crewai-multi-agent|
-
----
-stable_id: skills/skills-sh-davila7-claude-code-templates-devops-iac-engineer
-type: skills
-title: skills-sh-davila7-claude-code-templates-devops-iac-engineer
-summary: |-
-  # Terraform Best Practices & Patterns
-  ## Terraform Project Structure
-  ### Standard Module Structure
-  ```
-  terraform/
-  ├── environments/
-  │   ├── dev/
-  │   │   ├── main.tf
-  │   │   ├── variables.tf
-  │   │   ├── outputs.tf
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/development/devops-iac-engineer/reference/terraform.md
-license: ""
-upstream_ref: https://skills.sh/davila7/claude-code-templates/devops-iac-engineer
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.582Z
-content_sha256: 68501fa719788234dece69513181b8a7366b70c34a862bf320cf6e7765651828
----
-|/data/skills-sh-davila7-claude-code-templates-devops-iac-engineer|
 
 ---
 stable_id: skills/skills-sh-davila7-claude-code-templates-draw-io
@@ -9653,158 +4269,10 @@ upstream_ref: https://skills.sh/davila7/claude-code-templates/draw-io
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.728Z
+retrieved_at: 2026-12-25T14:26:08.606Z
 content_sha256: 501fbf61f47b08f578f39a03fcd655af7986277028dd92469a99ba835526d0d8
 ---
 |/data/skills-sh-davila7-claude-code-templates-draw-io|
-
----
-stable_id: skills/skills-sh-davila7-claude-code-templates-google-analytics
-type: skills
-title: skills-sh-davila7-claude-code-templates-google-analytics
-summary: >-
-  # Google Analytics Metrics Reference
-
-  Complete reference for Google Analytics 4 (GA4) metrics and dimensions.
-
-  ## Core Metrics
-
-  ### User Metrics
-
-  | Metric | Description | Use Case |
-
-  |--------|-------------|----------|
-
-  | `activeUsers` | Users who engaged with your site or app | Overall audience
-  size |
-
-  | `newUsers` | First-time users | Growth tracking |
-
-  | `totalUsers` | Total number of users | Audience reach |
-
-  | `userEngagementDuration` | Total time users spent engaged | Content quality
-  |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/analytics/google-analytics/REFERENCE.md
-license: ""
-upstream_ref: https://skills.sh/davila7/claude-code-templates/google-analytics
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.431Z
-content_sha256: df511151c947a38919aeeec85711229519a65c3a01a5ae50f974b7229c2fabe8
----
-|/data/skills-sh-davila7-claude-code-templates-google-analytics|
-
----
-stable_id: skills/skills-sh-davila7-claude-code-templates-langchain
-type: skills
-title: skills-sh-davila7-claude-code-templates-langchain
-summary: >-
-  # LangChain Agents Guide
-
-  Complete guide to building agents with ReAct, tool calling, and streaming.
-
-  ## What are agents?
-
-  Agents combine language models with tools to solve complex tasks through
-  reasoning and action:
-
-  1. **Reasoning**: LLM decides what to do
-
-  2. **Acting**: Execute tools based on reasoning
-
-  3. **Observation**: Receive tool results
-
-  4. **Loop**: Repeat until task complete
-
-  This is the **ReAct pattern** (Reasoning + Acting).
-
-  ## Basic agent creation
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/ai-research/agents-langchain/references/agents.md
-license: ""
-upstream_ref: https://skills.sh/davila7/claude-code-templates/langchain
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.123Z
-content_sha256: 724838c970b1cd9d5d99eff5f6f8730514cccd3b09a23baafdb882ecf42cc555
----
-|/data/skills-sh-davila7-claude-code-templates-langchain|
-
----
-stable_id: skills/skills-sh-davila7-claude-code-templates-pdf-processing-pro
-type: skills
-title: skills-sh-davila7-claude-code-templates-pdf-processing-pro
-summary: |-
-  # PDF Form Processing Guide
-  Complete guide for processing PDF forms in production environments.
-  ## Table of contents
-  - Form analysis and field detection
-  - Form filling workflows
-  - Validation strategies
-  - Field types and handling
-  - Multi-page forms
-  - Flattening and finalization
-  - Error handling patterns
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/document-processing/pdf-processing-pro/FORMS.md
-license: ""
-upstream_ref: https://skills.sh/davila7/claude-code-templates/pdf-processing-pro
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.775Z
-content_sha256: ea43f2930d53347e0cf19a205bf94315737cbb034153181ebdff6d037bac8d24
----
-|/data/skills-sh-davila7-claude-code-templates-pdf-processing-pro|
-
----
-stable_id: skills/skills-sh-davila7-claude-code-templates-pytorch-lightning
-type: skills
-title: skills-sh-davila7-claude-code-templates-pytorch-lightning
-summary: >-
-  # PyTorch Lightning Callbacks
-
-  ## Overview
-
-  Callbacks add functionality to training without modifying the LightningModule.
-  They capture **non-essential logic** like checkpointing, early stopping, and
-  logging.
-
-  ## Built-In Callbacks
-
-  ### 1. ModelCheckpoint
-
-  **Saves best models during training**:
-
-  ```python
-
-  from lightning.pytorch.callbacks import ModelCheckpoint
-
-  # Save top 3 models based on validation loss
-
-  checkpoint = ModelCheckpoint(
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/callbacks.md
-license: ""
-upstream_ref: https://skills.sh/davila7/claude-code-templates/pytorch-lightning
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.301Z
-content_sha256: 2940b978bdec21b6f8da54c72d1858015e5ba290f9b05f1a659d67c25860e259
----
-|/data/skills-sh-davila7-claude-code-templates-pytorch-lightning|
 
 ---
 stable_id: skills/skills-sh-davila7-claude-code-templates-remotion
@@ -9838,7 +4306,7 @@ upstream_ref: https://skills.sh/davila7/claude-code-templates/remotion
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.268Z
+retrieved_at: 2026-12-25T14:26:07.400Z
 content_sha256: 99a6377d64061af5f7fcd1a179c0c8f6d7bcd0a515060a46db117a757ac3387a
 ---
 |/data/skills-sh-davila7-claude-code-templates-remotion|
@@ -9867,7 +4335,7 @@ upstream_ref: https://skills.sh/delineas/astro-framework-agents/astro-framework
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.768Z
+retrieved_at: 2026-12-25T14:28:23.699Z
 content_sha256: caab3735ec58990967f419a370f52a92dae52de84b660ecd92b807fe6003c828
 ---
 |/data/skills-sh-delineas-astro-framework-agents-astro-framework|
@@ -9904,39 +4372,10 @@ upstream_ref: https://skills.sh/dotneet/claude-code-marketplace/typescript-react
 github_stars: 0
 github_forks: 0
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:56.373Z
+retrieved_at: 2026-12-25T14:25:46.832Z
 content_sha256: ccc9ea423070269e62fad0d98d6dab6ce7b244c858cac7128421c243f8ecbf85
 ---
 |/data/skills-sh-dotneet-claude-code-marketplace-typescript-react-reviewer|
-
----
-stable_id: skills/skills-sh-ejirocodes-agent-skills-svelte5-best-practices
-type: skills
-title: skills-sh-ejirocodes-agent-skills-svelte5-best-practices
-summary: |-
-  # Svelte 5 Runes Reference
-  ## Table of Contents
-  - [$state - Reactive State](#state---reactive-state)
-  - [$derived - Computed Values](#derived---computed-values)
-  - [$effect - Side Effects](#effect---side-effects)
-  - [$props - Component Props](#props---component-props)
-  - [$bindable - Two-Way Binding](#bindable---two-way-binding)
-  - [$inspect - Debugging](#inspect---debugging)
-  ---
-  ## $state - Reactive State
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ejirocodes/agent-skills/HEAD/svelte/skills/svelte5-best-practices/references/runes.md
-license: ""
-upstream_ref: https://skills.sh/ejirocodes/agent-skills/svelte5-best-practices
-github_stars: 2
-github_forks: 0
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:12.620Z
-content_sha256: 9c7b6330607aa14d90e8b686a205391067c4ca17b6a90d71ba99cc2333e32086
----
-|/data/skills-sh-ejirocodes-agent-skills-svelte5-best-practices|
 
 ---
 stable_id: skills/skills-sh-elevenlabs-skills-agents
@@ -9962,7 +4401,7 @@ upstream_ref: https://skills.sh/elevenlabs/skills/agents
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.041Z
+retrieved_at: 2026-12-25T14:28:22.729Z
 content_sha256: d5e00d4d36b0f756503a3bd826b4c8e880d3405f22d87d33976b8b553adcd7f8
 ---
 |/data/skills-sh-elevenlabs-skills-agents|
@@ -9991,39 +4430,10 @@ upstream_ref: https://skills.sh/elevenlabs/skills/music
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.534Z
+retrieved_at: 2026-12-25T14:28:23.172Z
 content_sha256: bc434123987153fc0eb96409f503cee37c84b53a6ae95873ae85b368b2986bb9
 ---
 |/data/skills-sh-elevenlabs-skills-music|
-
----
-stable_id: skills/skills-sh-elevenlabs-skills-sound-effects
-type: skills
-title: skills-sh-elevenlabs-skills-sound-effects
-summary: |-
-  # Installation
-  ## CLI (Recommended)
-  npm (any platform with Node.js):
-  ```bash
-  npm install -g @elevenlabs/cli
-  ```
-  macOS / Linux (Homebrew):
-  ```bash
-  brew install elevenlabs/tap/elevenlabs
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/elevenlabs/skills/HEAD/sound-effects/references/installation.md
-license: ""
-upstream_ref: https://skills.sh/elevenlabs/skills/sound-effects
-github_stars: 119
-github_forks: 11
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:20.976Z
-content_sha256: 40e28b7366308d7e22130b4688d1b9194b31567563e6cf0ecf6cd8cc5d957f0e
----
-|/data/skills-sh-elevenlabs-skills-sound-effects|
 
 ---
 stable_id: skills/skills-sh-elevenlabs-skills-speech-to-text
@@ -10049,49 +4459,10 @@ upstream_ref: https://skills.sh/elevenlabs/skills/speech-to-text
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.597Z
+retrieved_at: 2026-12-25T14:26:18.131Z
 content_sha256: 4009e3126c941507e848faa8ab760afeacf47582be19af2a10c2a487771e8fa3
 ---
 |/data/skills-sh-elevenlabs-skills-speech-to-text|
-
----
-stable_id: skills/skills-sh-elevenlabs-skills-text-to-speech
-type: skills
-title: skills-sh-elevenlabs-skills-text-to-speech
-summary: >-
-  # Installation
-
-  ## CLI (Recommended)
-
-  The ElevenLabs CLI is the fastest way to call the API from the terminal or
-  scripts.
-
-  ```bash
-
-  # npm (any platform with Node.js)
-
-  npm install -g @elevenlabs/cli
-
-  ```
-
-  ```bash
-
-  # macOS / Linux (Homebrew)
-
-  brew install elevenlabs/tap/elevenlabs
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/elevenlabs/skills/HEAD/text-to-speech/references/installation.md
-license: ""
-upstream_ref: https://skills.sh/elevenlabs/skills/text-to-speech
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.341Z
-content_sha256: d7c820c9f1173b48d743a8f3393f210b168b5e40c8d4b9dff8193c1f01c5b187
----
-|/data/skills-sh-elevenlabs-skills-text-to-speech|
 
 ---
 stable_id: skills/skills-sh-emzod-speak-speak-tts
@@ -10132,93 +4503,10 @@ upstream_ref: https://skills.sh/emzod/speak/speak-tts
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.291Z
+retrieved_at: 2026-12-25T14:25:52.511Z
 content_sha256: ca405caf24ed179997aa55b0ae20b154f31c7b04c35153a5bcf98755e8ef4c8b
 ---
 |/data/skills-sh-emzod-speak-speak-tts|
-
----
-stable_id: skills/skills-sh-emzod-speak-turbo-speakturbo-tts
-type: skills
-title: skills-sh-emzod-speak-turbo-speakturbo-tts
-summary: >-
-  ---
-
-  name: speakturbo-tts
-
-  description: Give your agent the ability to speak to you real-time. Talk to
-  your Claude! Ultra-fast TTS, text-to-speech, voice synthesis, audio output
-  with ~90ms latency. 8 built-in voices for instant voice responses. For voice
-  cloning, use the speak skill.
-
-  ---
-
-  # speakturbo - Talk to your Claude!
-
-  Give your agent the ability to speak to you real-time. Ultra-fast
-  text-to-speech with ~90ms latency and 8 built-in voices.
-
-  ## Quick Start
-
-  ```bash
-
-  # Play immediately - you should hear "Hello world" through your speakers
-
-  speakturbo "Hello world"
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/emzod/speak-turbo/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/emzod/speak-turbo/speakturbo-tts
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.176Z
-content_sha256: 68b384e376e1c67a308bdb9ba5827bb15c01189a1a9db28fa1ba4e6b4c7cfb03
----
-|/data/skills-sh-emzod-speak-turbo-speakturbo-tts|
-
----
-stable_id: skills/skills-sh-eraserlabs-eraser-io-eraser-diagrams
-type: skills
-title: skills-sh-eraserlabs-eraser-io-eraser-diagrams
-summary: >-
-  # Flow chart syntax
-
-  ## Nodes
-
-  A node is the most basic building block in a flow chart.
-
-  Node definitions consist of a name followed by an optional set of properties.
-  For example, `Start` is the name of below node and it has an `shape` property
-  which is set to `oval`.
-
-  ```
-
-  Start [shape: oval]
-
-  ```
-
-  Node names are required to be unique.
-
-  Nodes support `shape`, `icon`, `color`, and `label` properties. More on
-  properties below.
-
-  ## Groups
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/eraserlabs/eraser-io/HEAD/skills/eraser-diagrams/references/flowchart-syntax.md
-license: ""
-upstream_ref: https://skills.sh/eraserlabs/eraser-io/eraser-diagrams
-github_stars: 8
-github_forks: 0
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:20.195Z
-content_sha256: 14ef890e72b0f7c063d399525ef72509973232b2de1651085ab33ec5d384d08c
----
-|/data/skills-sh-eraserlabs-eraser-io-eraser-diagrams|
 
 ---
 stable_id: skills/skills-sh-firecrawl-cli-firecrawl-browser
@@ -10256,7 +4544,7 @@ upstream_ref: https://skills.sh/firecrawl/cli/firecrawl-browser
 github_stars: 197
 github_forks: 28
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.590Z
+retrieved_at: 2026-12-25T14:25:45.004Z
 content_sha256: 98c9b2cc2944270caba6c73e4ea9dbb38c7af73b6bfb35ab9ad70f7e8ee79170
 ---
 |/data/skills-sh-firecrawl-cli-firecrawl-browser|
@@ -10290,7 +4578,7 @@ upstream_ref: https://skills.sh/firecrawl/cli/firecrawl-download
 github_stars: 197
 github_forks: 28
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.645Z
+retrieved_at: 2026-12-25T14:25:45.141Z
 content_sha256: 0697e27b5cafa11987235415c556b625e04dd562a295468041d792ea42af06b8
 ---
 |/data/skills-sh-firecrawl-cli-firecrawl-download|
@@ -10337,7 +4625,7 @@ upstream_ref: https://skills.sh/firecrawl/cli/firecrawl-scrape
 github_stars: 197
 github_forks: 28
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.534Z
+retrieved_at: 2026-12-25T14:25:44.758Z
 content_sha256: 86eff5f134da2e35a22aabea79013d0d1eca518c0ad3761fb3eae47ffcddc2d2
 ---
 |/data/skills-sh-firecrawl-cli-firecrawl-scrape|
@@ -10377,7 +4665,7 @@ upstream_ref: https://skills.sh/github/awesome-copilot/aspire
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.609Z
+retrieved_at: 2026-12-25T14:25:42.376Z
 content_sha256: 224e09146fa0a8af3f661c8538e1fee660f9288d4eccf80985c47e2f732136c9
 ---
 |/data/skills-sh-github-awesome-copilot-aspire|
@@ -10416,210 +4704,10 @@ upstream_ref: https://skills.sh/github/awesome-copilot/azure-deployment-prefligh
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.737Z
+retrieved_at: 2026-12-25T14:25:40.871Z
 content_sha256: 7c283a3fe492bd270d3a640954909364501856f7e12710a3c0a69370908343a4
 ---
 |/data/skills-sh-github-awesome-copilot-azure-deployment-preflight|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-azure-pricing
-type: skills
-title: skills-sh-github-awesome-copilot-azure-pricing
-summary: >-
-  # Azure Region Names Reference
-
-  The Azure Retail Prices API requires `armRegionName` values in lowercase with
-  no spaces. Use this table to map common region names to their API values.
-
-  ## Region Mapping
-
-  | Display Name | armRegionName |
-
-  |-------------|---------------|
-
-  | East US | `eastus` |
-
-  | East US 2 | `eastus2` |
-
-  | Central US | `centralus` |
-
-  | North Central US | `northcentralus` |
-
-  | South Central US | `southcentralus` |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/azure-pricing/references/REGIONS.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/azure-pricing
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.933Z
-content_sha256: c0125df101ab525177a7c84fc49f11ae78cde538599c10b07df1de894946dfff
----
-|/data/skills-sh-github-awesome-copilot-azure-pricing|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-containerize-aspnet-framework
-type: skills
-title: skills-sh-github-awesome-copilot-containerize-aspnet-framework
-summary: >-
-  # ASP.NET Web Forms and MVC
-
-  ## Featured tags
-
-  * `4.8.1`
-    * `docker pull mcr.microsoft.com/dotnet/framework/aspnet:4.8.1`
-  * `4.8`
-    * `docker pull mcr.microsoft.com/dotnet/framework/aspnet:4.8`
-  ## About
-
-  ASP.NET is a high productivity framework for building Web Applications using
-  Web Forms, MVC, Web API and SignalR.
-
-  This image contains:
-
-  * Windows Server Core as the base OS
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/microsoft/dotnet-framework-docker/main/README.aspnet.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/containerize-aspnet-framework
-github_stars: 761
-github_forks: 351
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:54.485Z
-content_sha256: 32496dccee51f75a70a394579aa261aa88ba9e6e5ae3a32204d6b7e5df304ba5
----
-|/data/skills-sh-github-awesome-copilot-containerize-aspnet-framework|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-containerize-aspnetcore
-type: skills
-title: skills-sh-github-awesome-copilot-containerize-aspnetcore
-summary: |-
-  # .NET SDK
-  ## Featured Tags
-  * `11.0` (Standard Support)
-    * `docker pull mcr.microsoft.com/dotnet/sdk:11.0`
-  * `10.0` (Long-Term Support)
-    * `docker pull mcr.microsoft.com/dotnet/sdk:10.0`
-  ## About
-  This image contains the .NET SDK which is comprised of three parts:
-  1. .NET CLI
-  1. .NET runtime
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/dotnet/dotnet-docker/main/README.sdk.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/containerize-aspnetcore
-github_stars: 4838
-github_forks: 1954
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:54.199Z
-content_sha256: 7d018f93887853a8751cd02ee8046481be96403a5ca6ca0dd21c93e4cef87555
----
-|/data/skills-sh-github-awesome-copilot-containerize-aspnetcore|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-create-readme
-type: skills
-title: skills-sh-github-awesome-copilot-create-readme
-summary: |-
-  <!-- prettier-ignore -->
-  <div align="center">
-  <img src="./packages/webapp/public/favicon.png" alt="" align="center" height="64" />
-  # Serverless AI Chat with RAG using LangChain.js
-  [![Open project in GitHub Codespaces](https://img.shields.io/badge/Codespaces-Open-blue?style=flat-square&logo=github)](https://codespaces.new/Azure-Samples/serverless-chat-langchainjs?hide_repo_select=true&ref=main&quickstart=true)
-  [![Join Azure AI Foundry Discord](https://img.shields.io/badge/Discord-Azure_AI_Community-blue?style=flat-square&logo=discord&color=5865f2&logoColor=fff)](https://aka.ms/foundry/discord)
-  [![Official Learn documentation](https://img.shields.io/badge/Documentation-00a3ee?style=flat-square)](https://learn.microsoft.com/azure/developer/javascript/ai/get-started-app-chat-template-langchainjs)
-  [![Watch to learn about RAG and this sample on YouTube](https://img.shields.io/badge/YouTube-d95652.svg?style=flat-square&logo=youtube)](https://www.youtube.com/watch?v=xkFOmx5yxIA&list=PLlrxD0HtieHi5ZpsHULPLxm839IrhmeDk&index=4)
-  [![dev.to blog post walkthrough](https://img.shields.io/badge/Blog%20post-black?style=flat-square&logo=dev.to)](https://dev.to/azure/build-a-serverless-chatgpt-with-rag-using-langchainjs-3487)
-  <br>
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/Azure-Samples/serverless-chat-langchainjs/refs/heads/main/README.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/create-readme
-github_stars: 857
-github_forks: 486
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.335Z
-content_sha256: b3325219c6ff380598882f949d76c2b5f1f7b965838f38be9edca2f9288433ea
----
-|/data/skills-sh-github-awesome-copilot-create-readme|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-create-tldr-page
-type: skills
-title: skills-sh-github-awesome-copilot-create-tldr-page
-summary: >-
-  # git
-
-  > Distributed version control system.
-
-  > Some subcommands such as `commit`, `add`, `branch`, `switch`, `push`, etc.
-  have their own usage documentation.
-
-  > More information: <https://git-scm.com/docs/git>.
-
-  - Create an empty Git repository:
-
-  `git init`
-
-  - Clone a remote Git repository from the internet:
-
-  `git clone {{https://example.com/repo.git}}`
-
-  - View the status of the local repository:
-
-  `git status`
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jhauga/tldr/refs/heads/main/pages/common/git.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/create-tldr-page
-github_stars: 0
-github_forks: 0
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:54.359Z
-content_sha256: 5cc833305da2df33386f2085fa907385d5d29d82d8f7f2dc87476d760c9e5b25
----
-|/data/skills-sh-github-awesome-copilot-create-tldr-page|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-fabric-lakehouse
-type: skills
-title: skills-sh-github-awesome-copilot-fabric-lakehouse
-summary: |-
-  ### Spark Configuration (Best Practices)
-  ```python
-  # Enable Fabric optimizations
-  spark.conf.set("spark.sql.parquet.vorder.enabled", "true")
-  spark.conf.set("spark.microsoft.delta.optimizeWrite.enabled", "true")
-  ```
-  ### Reading Data
-  ```python
-  # Read CSV file
-  df = spark.read.format("csv") \
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/fabric-lakehouse/references/pyspark.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/fabric-lakehouse
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:54.063Z
-content_sha256: 417e001196a12281c910bcd113ab55ffe47ad0e31ad53e18914bbd103ace0296
----
-|/data/skills-sh-github-awesome-copilot-fabric-lakehouse|
 
 ---
 stable_id: skills/skills-sh-github-awesome-copilot-finnish-humanizer
@@ -10649,7 +4737,7 @@ upstream_ref: https://skills.sh/github/awesome-copilot/finnish-humanizer
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.707Z
+retrieved_at: 2026-12-25T14:25:42.619Z
 content_sha256: 048028753dff8810aff9266586244157cbc952b06ffe87510683e2aad49a40f9
 ---
 |/data/skills-sh-github-awesome-copilot-finnish-humanizer|
@@ -10688,7 +4776,7 @@ upstream_ref: https://skills.sh/github/awesome-copilot/flowstudio-power-automate
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:57.765Z
+retrieved_at: 2026-12-25T14:25:49.389Z
 content_sha256: 295e7f28dc117500242cbe704756d8a6ab73e7e6e668544fd6620e13ea2c8a44
 ---
 |/data/skills-sh-github-awesome-copilot-flowstudio-power-automate-mcp|
@@ -10731,55 +4819,10 @@ upstream_ref: https://skills.sh/github/awesome-copilot/fluentui-blazor
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.797Z
+retrieved_at: 2026-12-25T14:25:42.869Z
 content_sha256: 297ae2f3ceade5e6c79d03b9739150cd2ee687714e78e0b0ffbe94ff6f20e062
 ---
 |/data/skills-sh-github-awesome-copilot-fluentui-blazor|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-github-copilot-starter
-type: skills
-title: skills-sh-github-awesome-copilot-github-copilot-starter
-summary: >-
-  # 📋 Custom Instructions
-
-  Team and project-specific instructions to enhance GitHub Copilot's behavior
-  for specific technologies and coding practices.
-
-  ### How to Contribute
-
-  See [CONTRIBUTING.md](../CONTRIBUTING.md#adding-instructions) for guidelines
-  on how to contribute new instructions, improve existing ones, and share your
-  use cases.
-
-  ### How to Use Custom Instructions
-
-  **To Install:**
-
-  - Click the **VS Code** or **VS Code Insiders** install button for the
-  instruction you want to use
-
-  - Download the `*.instructions.md` file and manually add it to your project's
-  instruction collection
-
-  **To Use/Apply:**
-
-  - For repository-wide guidance, merge the resource's Markdown body into your
-  `.github/copilot-instructions.md` file, preserving existing instructions and
-  omitting the YAML frontmatter
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/main/docs/README.instructions.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/github-copilot-starter
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.917Z
-content_sha256: 04a744dda2dccba070ebe3fe6e9ef5527562fb601a97843efafab5378ef00088
----
-|/data/skills-sh-github-awesome-copilot-github-copilot-starter|
 
 ---
 stable_id: skills/skills-sh-github-awesome-copilot-github-issues
@@ -10805,7 +4848,7 @@ upstream_ref: https://skills.sh/github/awesome-copilot/github-issues
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.794Z
+retrieved_at: 2026-12-25T14:26:08.820Z
 content_sha256: 8202c0277a34033acd44ed960a236f31a5b7a74d98769dffac497f2267279fed
 ---
 |/data/skills-sh-github-awesome-copilot-github-issues|
@@ -10847,39 +4890,10 @@ upstream_ref: https://skills.sh/github/awesome-copilot/legacy-circuit-mockups
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.239Z
+retrieved_at: 2026-12-25T14:25:42.106Z
 content_sha256: ba71f4f78946d28fd9719db505535e77287f7a072cd4523cfbd1de1fa0043ea1
 ---
 |/data/skills-sh-github-awesome-copilot-legacy-circuit-mockups|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-make-repo-contribution
-type: skills
-title: skills-sh-github-awesome-copilot-make-repo-contribution
-summary: |-
-  # <!-- Provide a concise, descriptive title for the issue -->
-  ## Summary
-  <!-- Provide a clear, one-sentence description of the request or issue. -->
-  ## Context
-  <!-- Explain why this change is needed. Include:
-  - The problem being solved
-  - Any relevant background information
-  - Link to related issues or discussions if applicable
-  -->
-  ## Proposed Solution
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/make-repo-contribution/assets/issue-template.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/make-repo-contribution
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.351Z
-content_sha256: 82a8a9847134450248f2b2d4e7104cdb2ed764ce3407745c7c443bdb47bb5761
----
-|/data/skills-sh-github-awesome-copilot-make-repo-contribution|
 
 ---
 stable_id: skills/skills-sh-github-awesome-copilot-markdown-to-html
@@ -10905,93 +4919,10 @@ upstream_ref: https://skills.sh/github/awesome-copilot/markdown-to-html
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.878Z
+retrieved_at: 2026-12-25T14:25:41.545Z
 content_sha256: fe2c21cc2979a7ef382ea891f1ddd5138d1254c37336c9df33ba594c001a8743
 ---
 |/data/skills-sh-github-awesome-copilot-markdown-to-html|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-microsoft-skill-creator
-type: skills
-title: skills-sh-github-awesome-copilot-microsoft-skill-creator
-summary: >-
-  # Skill Templates
-
-  Ready-to-use templates for different types of Microsoft technologies.
-
-  ## CLI Alternative for MCP Tools
-
-  All templates below use MCP tool calls (e.g., `microsoft_docs_search`,
-  `microsoft_docs_fetch`, `microsoft_code_sample_search`). If the Learn MCP
-  server is not available, replace them with CLI equivalents:
-
-  | MCP Tool | CLI Command |
-
-  |----------|-------------|
-
-  | `microsoft_docs_search(query: "...")` | `mslearn search "..."` |
-
-  | `microsoft_code_sample_search(query: "...", language: "...")` | `mslearn
-  code-search "..." --language ...` |
-
-  | `microsoft_docs_fetch(url: "...")` | `mslearn fetch "..."` |
-
-  Run directly with `npx @microsoft/learn-cli <command>` or install globally
-  with `npm install -g @microsoft/learn-cli`.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/microsoft-skill-creator/references/skill-templates.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/microsoft-skill-creator
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.297Z
-content_sha256: 7d98e8889e6c8859bb6d9520ea753adf0f69690c33f050ce3225eba51b604fcb
----
-|/data/skills-sh-github-awesome-copilot-microsoft-skill-creator|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-pdftk-server
-type: skills
-title: skills-sh-github-awesome-copilot-pdftk-server
-summary: >-
-  # PDFtk Server Manual Reference
-
-  - **`pdftk` version 2.02**
-
-  - Check [version history](https://www.pdflabs.com/docs/pdftk-version-history/)
-  for changes
-
-  - See [server manual](https://www.pdflabs.com/docs/pdftk-man-page/) for the
-  latest documentation
-
-  ## Overview
-
-  PDFtk is a command-line utility for manipulating PDF documents. It enables
-  operations including merging, splitting, rotating, encrypting, decrypting,
-  watermarking, form-filling, and metadata extraction of PDF files.
-
-  ## Synopsis
-
-  ```
-
-  pdftk [input PDF files | - | PROMPT]
-        [input_pw <passwords>]
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/pdftk-server/references/pdftk-man-page.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/pdftk-server
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.162Z
-content_sha256: 2af43f0330b9e1e1b33c239261c7f5c092c7331f4e50013f1d42d6d41b3bd2a5
----
-|/data/skills-sh-github-awesome-copilot-pdftk-server|
 
 ---
 stable_id: skills/skills-sh-github-awesome-copilot-penpot-uiux-design
@@ -11026,7 +4957,7 @@ upstream_ref: https://skills.sh/github/awesome-copilot/penpot-uiux-design
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.593Z
+retrieved_at: 2026-12-25T14:25:40.471Z
 content_sha256: 5eceba271320c73a4ed22db14b4c02331b5768f98121eab74cd3e6440bb4f521
 ---
 |/data/skills-sh-github-awesome-copilot-penpot-uiux-design|
@@ -11065,299 +4996,10 @@ upstream_ref: https://skills.sh/github/awesome-copilot/powerbi-modeling
 github_stars: 26261
 github_forks: 3023
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.061Z
+retrieved_at: 2026-12-25T14:25:41.808Z
 content_sha256: af288e11a243a090f9a2d540103d49d3b6d0d20e39a85e9b45c51175eb0028b2
 ---
 |/data/skills-sh-github-awesome-copilot-powerbi-modeling|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-agents
-type: skills
-title: skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-agents
-summary: >-
-  # 🤖 Custom Agents
-
-  Custom agents for GitHub Copilot, making it easy for users and organizations
-  to "specialize" their Copilot coding agent (CCA) through simple file-based
-  configuration.
-
-  ### How to Contribute
-
-  See [CONTRIBUTING.md](../CONTRIBUTING.md#adding-agents) for guidelines on how
-  to contribute new agents, improve existing ones, and share your use cases.
-
-  ### How to Use Custom Agents
-
-  **To Install:**
-
-  - Click the **VS Code** or **VS Code Insiders** install button for the agent
-  you want to use
-
-  - Download the `*.agent.md` file and add it to your repository
-
-  **To Activate/Use:**
-
-  - Access installed agents through the VS Code Chat interface, assign them in
-  CCA, or through Copilot CLI (coming soon)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/main/docs/README.agents.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/suggest-awesome-github-copilot-agents
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:54.138Z
-content_sha256: b8a830dd7f3b7e0ba4e86768ad9ebff9609840718a6dc4e981f7d2fb16e9262f
----
-|/data/skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-agents|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-skills
-type: skills
-title: skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-skills
-summary: >-
-  # 🎯 Agent Skills
-
-  Agent Skills are self-contained folders with instructions and bundled
-  resources that enhance AI capabilities for specialized tasks. Based on the
-  [Agent Skills specification](https://agentskills.io/specification), each skill
-  contains a `SKILL.md` file with detailed instructions that agents load
-  on-demand.
-
-  Skills differ from other primitives by supporting bundled assets (scripts,
-  code samples, reference data) that agents can utilize when performing
-  specialized tasks.
-
-  ### How to Contribute
-
-  See [CONTRIBUTING.md](../CONTRIBUTING.md#adding-skills) for guidelines on how
-  to contribute new agent skills, improve existing ones, and share your use
-  cases.
-
-  ### How to Use Agent Skills
-
-  **What's Included:**
-
-  - Each skill is a folder containing a `SKILL.md` instruction file
-
-  - Skills may include helper scripts, code templates, or reference data
-
-  - Skills follow the Agent Skills specification for maximum compatibility
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/main/docs/README.skills.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/suggest-awesome-github-copilot-skills
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:54.006Z
-content_sha256: 7095b89ed7826f8bec4f778e64e6e8cca3273082844004865c541293f5cf304e
----
-|/data/skills-sh-github-awesome-copilot-suggest-awesome-github-copilot-skills|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-terraform-azurerm-set-diff-analyzer
-type: skills
-title: skills-sh-github-awesome-copilot-terraform-azurerm-set-diff-analyzer
-summary: >-
-  # Terraform AzureRM Set Diff Analyzer Script
-
-  A Python script that analyzes Terraform plan JSON and identifies
-  "false-positive diffs" in AzureRM Set-type attributes.
-
-  ## Overview
-
-  AzureRM Provider's Set-type attributes (such as `backend_address_pool`,
-  `security_rule`, etc.) don't guarantee order, so when adding or removing
-  elements, all elements appear as "changed". This script distinguishes such
-  "false-positive diffs" from actual changes.
-
-  ### Use Cases
-
-  - As an **Agent Skill** (recommended)
-
-  - As a **CLI tool** for manual execution
-
-  - For automated analysis in **CI/CD pipelines**
-
-  ## Prerequisites
-
-  - Python 3.8 or higher
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/terraform-azurerm-set-diff-analyzer/scripts/README.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/terraform-azurerm-set-diff-analyzer
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.418Z
-content_sha256: fcabc67e277dbbc3d46b81edce7aae50e71da4f93dc0b1358e4c45737570e82c
----
-|/data/skills-sh-github-awesome-copilot-terraform-azurerm-set-diff-analyzer|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-web-design-reviewer
-type: skills
-title: skills-sh-github-awesome-copilot-web-design-reviewer
-summary: >-
-  # Framework-specific Fix Guide
-
-  This document explains specific fix techniques for each framework and styling
-  method.
-
-  ---
-
-  ## Pure CSS / SCSS
-
-  ### Fixing Layout Overflow
-
-  ```css
-
-  /* Before: Overflow occurs */
-
-  .container {
-    width: 100%;
-  }
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/github/awesome-copilot/HEAD/skills/web-design-reviewer/references/framework-fixes.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/web-design-reviewer
-github_stars: 26261
-github_forks: 3023
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.250Z
-content_sha256: e678c549dd5f69094d53eb5785f0c34ae4cd150a92ac1f79785065fc835276f6
----
-|/data/skills-sh-github-awesome-copilot-web-design-reviewer|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-winapp-cli
-type: skills
-title: skills-sh-github-awesome-copilot-winapp-cli
-summary: >-
-  <!-- mslearn: true -->
-
-  <!-- ms.topic: reference -->
-
-  <!-- description: Complete command reference for the winapp CLI covering
-  setup, packaging, identity, certificates, signing, and other utility commands.
-  -->
-
-  # CLI Documentation and Usage
-
-  ## Version
-
-  Print the installed winapp version with `--version` or its short form `-V`:
-
-  ```powershell
-
-  winapp -V
-
-  ```
-
-  Lowercase `-v` is the short form of `--verbose` on commands (for example,
-  `winapp restore -v`).
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/microsoft/WinAppCli/main/docs/usage.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/winapp-cli
-github_stars: 932
-github_forks: 38
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.560Z
-content_sha256: fd4a2f6fb5f0a01e83d9c057699196290b640e44099de9fd087181e7c1b9a654
----
-|/data/skills-sh-github-awesome-copilot-winapp-cli|
-
----
-stable_id: skills/skills-sh-github-awesome-copilot-write-coding-standards-from-file
-type: skills
-title: skills-sh-github-awesome-copilot-write-coding-standards-from-file
-summary: >-
-  # lowRISC Verilog Coding Style Guide
-
-  ## Basics
-
-  ### Summary
-
-  Verilog is the main logic design language for lowRISC Comportable IP.
-
-  Verilog and SystemVerilog (often generically referred to as just "Verilog" in
-
-  this document) can be written in vastly different styles, which can lead to
-  code
-
-  conflicts and code review latency.  This style guide aims to promote Verilog
-
-  readability across groups.  To quote the
-
-  [Google C++ style guide](https://google.github.io/styleguide/cppguide.html):
-
-  "Creating common, required idioms and patterns makes code much easier to
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/lowRISC/style-guides/master/VerilogCodingStyle.md
-license: ""
-upstream_ref: https://skills.sh/github/awesome-copilot/write-coding-standards-from-file
-github_stars: 487
-github_forks: 128
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.004Z
-content_sha256: 59edca97ac503fe03f8f4f70298351a2d03b5865ecb9e8e20d49395d64d21f6f
----
-|/data/skills-sh-github-awesome-copilot-write-coding-standards-from-file|
-
----
-stable_id: skills/skills-sh-giulioco-skills-postbridge-social-growth
-type: skills
-title: skills-sh-giulioco-skills-postbridge-social-growth
-summary: >-
-  # Post Bridge Organic Growth Methodology
-
-  Detailed reference for the 7-phase organic growth system. Source: [Post Bridge
-  Growth Guide](https://www.post-bridge.com/growth-guide).
-
-  Results achieved: 500M+ views, 132K+ downloads, $33K+ revenue from organic
-  content only.
-
-  ## Table of Contents
-
-  - [Phase 1: Account Creation (Day 1)](#phase-1-account-creation-day-1)
-
-  - [Phase 2: Account Warmup (Days 2-8)](#phase-2-account-warmup-days-2-8)
-
-  - [Phase 3: Content Market Fit (Days
-  8-30)](#phase-3-content-market-fit-days-8-30)
-
-  - [Phase 4: Riding Trends (Ongoing)](#phase-4-riding-trends-ongoing)
-
-  - [Phase 5: Views to Customers (Ongoing)](#phase-5-views-to-customers-ongoing)
-
-  - [Phase 6: Scaling System (Days 30+)](#phase-6-scaling-system-days-30)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/giulioco/skills/HEAD/skills/postbridge-social-growth/references/methodology.md
-license: ""
-upstream_ref: https://skills.sh/giulioco/skills/postbridge-social-growth
-github_stars: 2
-github_forks: 0
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.388Z
-content_sha256: a9aca976f35f235f3cad5fba2e23a44214ac273965368d45a1cce5b129edefbc
----
-|/data/skills-sh-giulioco-skills-postbridge-social-growth|
 
 ---
 stable_id: skills/skills-sh-googleworkspace-cli-gws-calendar
@@ -11383,7 +5025,7 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-calendar
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:51.916Z
+retrieved_at: 2026-12-25T14:25:39.541Z
 content_sha256: 5c54f18a615b9706a364815f9e3c0ef8c83bba8a67adf217e25dd7c829e2119e
 ---
 |/data/skills-sh-googleworkspace-cli-gws-calendar|
@@ -11412,7 +5054,7 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-chat
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.356Z
+retrieved_at: 2026-12-25T14:25:44.481Z
 content_sha256: ec61a071b258c9ce87ec0b00d87b4e839a54c915a925e3cab9ecedcf2560b32e
 ---
 |/data/skills-sh-googleworkspace-cli-gws-chat|
@@ -11441,43 +5083,10 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-docs
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:51.969Z
+retrieved_at: 2026-12-25T14:25:39.787Z
 content_sha256: 219028230078e0d14df314f2ae18b5918721fb5e298bba7d0a010937b2965045
 ---
 |/data/skills-sh-googleworkspace-cli-gws-docs|
-
----
-stable_id: skills/skills-sh-googleworkspace-cli-gws-docs-write
-type: skills
-title: skills-sh-googleworkspace-cli-gws-docs-write
-summary: >-
-  ---
-
-  name: gws-shared
-
-  description: "gws CLI: Shared patterns for authentication, global flags, and
-  output formatting."
-
-  metadata:
-    version: 0.22.5
-    openclaw:
-      category: "productivity"
-      requires:
-        bins:
-          - gws
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/googleworkspace/cli/HEAD/skills/gws-shared/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/googleworkspace/cli/gws-docs-write
-github_stars: 21821
-github_forks: 1033
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:53.112Z
-content_sha256: 87abfb41cdcc300b7f2f733d1558a8af8d3c2a7cca1512f9eba244965fad98b2
----
-|/data/skills-sh-googleworkspace-cli-gws-docs-write|
 
 ---
 stable_id: skills/skills-sh-googleworkspace-cli-gws-drive
@@ -11503,43 +5112,10 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-drive
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:51.691Z
+retrieved_at: 2026-12-25T14:25:38.533Z
 content_sha256: 7ffd4bdffab870e3aab8b9081b60d485dc5d0bb7f6e6524ee84100a630f84595
 ---
 |/data/skills-sh-googleworkspace-cli-gws-drive|
-
----
-stable_id: skills/skills-sh-googleworkspace-cli-gws-events
-type: skills
-title: skills-sh-googleworkspace-cli-gws-events
-summary: >-
-  ---
-
-  name: gws-events-subscribe
-
-  description: "Google Workspace Events: Subscribe to Workspace events and
-  stream them as NDJSON."
-
-  metadata:
-    version: 0.22.5
-    openclaw:
-      category: "productivity"
-      requires:
-        bins:
-          - gws
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/googleworkspace/cli/HEAD/skills/gws-events-subscribe/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/googleworkspace/cli/gws-events
-github_stars: 21821
-github_forks: 1033
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.487Z
-content_sha256: 98dc0ba1aac5d8e1b0368d897593352892ab02797e600ccd8f39971361a6884b
----
-|/data/skills-sh-googleworkspace-cli-gws-events|
 
 ---
 stable_id: skills/skills-sh-googleworkspace-cli-gws-gmail
@@ -11565,7 +5141,7 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-gmail
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:51.629Z
+retrieved_at: 2026-12-25T14:25:38.275Z
 content_sha256: 5002f29ed58e3f14b826d4eadd917dd5f3e7f3ec8c6cbad7c61e4f340be519aa
 ---
 |/data/skills-sh-googleworkspace-cli-gws-gmail|
@@ -11598,7 +5174,7 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-modelarmor
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.700Z
+retrieved_at: 2026-12-25T14:25:45.271Z
 content_sha256: 95734efb0c7f193dafd13881fe7d6699cd8a60fbf851a714d1f1260f226d5e25
 ---
 |/data/skills-sh-googleworkspace-cli-gws-modelarmor|
@@ -11627,43 +5203,10 @@ upstream_ref: https://skills.sh/googleworkspace/cli/gws-sheets
 github_stars: 21821
 github_forks: 1033
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.150Z
+retrieved_at: 2026-12-25T14:25:39.936Z
 content_sha256: ef337f5249f50ef0209f95baf906b2d8a93fcc042797197423575518d96fbe6a
 ---
 |/data/skills-sh-googleworkspace-cli-gws-sheets|
-
----
-stable_id: skills/skills-sh-googleworkspace-cli-gws-workflow
-type: skills
-title: skills-sh-googleworkspace-cli-gws-workflow
-summary: >-
-  ---
-
-  name: gws-workflow-standup-report
-
-  description: "Google Workflow: Today's meetings + open tasks as a standup
-  summary."
-
-  metadata:
-    version: 0.22.5
-    openclaw:
-      category: "productivity"
-      requires:
-        bins:
-          - gws
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/googleworkspace/cli/HEAD/skills/gws-workflow-standup-report/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/googleworkspace/cli/gws-workflow
-github_stars: 21821
-github_forks: 1033
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.298Z
-content_sha256: 678cacadf6459205b2459ef79cca9a96ef1c68be1130c03f32ee26f6b9d4da66
----
-|/data/skills-sh-googleworkspace-cli-gws-workflow|
 
 ---
 stable_id: skills/skills-sh-hairyf-knitwork-x-knitwork-x
@@ -11704,94 +5247,10 @@ upstream_ref: https://skills.sh/hairyf/knitwork-x/knitwork-x
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.730Z
+retrieved_at: 2026-12-25T14:26:10.433Z
 content_sha256: 14f498087b077d54f43319de2fad52747d95f44d408646d00c15fdf17be11bb7
 ---
 |/data/skills-sh-hairyf-knitwork-x-knitwork-x|
-
----
-stable_id: skills/skills-sh-hairyf-skills-arch-tsdown-monorepo
-type: skills
-title: skills-sh-hairyf-skills-arch-tsdown-monorepo
-summary: >-
-  ---
-
-  name: core-overview
-
-  description: arch-tsdown-monorepo purpose, structure, and when to use it
-
-  ---
-
-  # arch-tsdown-monorepo Overview
-
-  arch-tsdown-monorepo is a **pnpm monorepo** starter for TypeScript libraries,
-  based on
-  [hairyf/starter-monorepo](https://github.com/hairyf/starter-monorepo). Each
-  package uses **tsdown** for building. Use this skill when scaffolding or
-  maintaining a multi-package TypeScript/ESM library with shared tooling and
-  workspace dependencies.
-
-  ## What It Is
-
-  - A **monorepo starter** for publishing multiple TypeScript packages from one
-  repo
-
-  - Build: **tsdown** per package (same pattern as arch-tsdown)
-
-  - Workspace: **pnpm** with `packages/*`, **catalogs** for shared devDependency
-  versions
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/arch-tsdown-monorepo/references/core-overview.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/arch-tsdown-monorepo
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.290Z
-content_sha256: 0e08a66c2488d2e14e8c56d3258df2b5b1fba61c011bf885004de91c427ed8a9
----
-|/data/skills-sh-hairyf-skills-arch-tsdown-monorepo|
-
----
-stable_id: skills/skills-sh-hairyf-skills-hairy
-type: skills
-title: skills-sh-hairyf-skills-hairy
-summary: >-
-  ---
-
-  name: antfu-eslint-config
-
-  description: ESLint flat config for formatting and linting - replaces Prettier
-
-  ---
-
-  # @antfu/eslint-config
-
-  A comprehensive ESLint flat config that handles both linting and formatting.
-  Designed to replace Prettier entirely.
-
-  ## Key Characteristics
-
-  - **No Prettier needed** - Handles all formatting via ESLint
-
-  - **ESLint Flat config** - Uses the new `eslint.config.js` format
-
-  - **Auto-detection** - TypeScript and Vue are detected automatically
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/hairy/references/antfu-eslint-config.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/hairy
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.237Z
-content_sha256: a9ddb3bc503470d675ae1aa67a7f39fb1810a7d598d4e1b3b6313613239be8ea
----
-|/data/skills-sh-hairyf-skills-hairy|
 
 ---
 stable_id: skills/skills-sh-hairyf-skills-hairy-utils
@@ -11817,173 +5276,10 @@ upstream_ref: https://skills.sh/hairyf/skills/hairy-utils
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.665Z
+retrieved_at: 2026-12-25T14:28:27.289Z
 content_sha256: 73115192ce2234e3f3ebf6d7640b72c9ebd4f8aac137b565421255122f930899
 ---
 |/data/skills-sh-hairyf-skills-hairy-utils|
-
----
-stable_id: skills/skills-sh-hairyf-skills-openapi-specification-v2
-type: skills
-title: skills-sh-hairyf-skills-openapi-specification-v2
-summary: >-
-  ---
-
-  name: core-format-and-structure
-
-  description: OpenAPI/Swagger 2.0 document format, file structure, and data
-  types
-
-  ---
-
-  # Format and Structure (Swagger 2.0)
-
-  Swagger 2.0 specs are JSON or YAML. Field names are **case sensitive**. The
-  spec uses fixed fields (declared names) and patterned fields (regex for names,
-  e.g. path keys, `^x-` extensions).
-
-  ## File structure
-
-  - Single file by default; convention is `swagger.json`.
-
-  - Parts can be split via `$ref` (JSON Schema style). Only canonical
-  dereferencing is supported for `$ref`.
-
-  ## Data types
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/openapi-specification-v2/references/core-format-and-structure.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/openapi-specification-v2
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.800Z
-content_sha256: 0f8d6b2e4e8d3b7b0c559cec5212e80600baf92b6cbca6c9156b71784ebe61f0
----
-|/data/skills-sh-hairyf-skills-openapi-specification-v2|
-
----
-stable_id: skills/skills-sh-hairyf-skills-openapi-specification-v3-2
-type: skills
-title: skills-sh-hairyf-skills-openapi-specification-v3-2
-summary: >-
-  ---
-
-  name: core-openapi-object
-
-  description: Root OpenAPI object and required/optional fields for OpenAPI 3.2
-
-  ---
-
-  # OpenAPI Object (Root)
-
-  Root of the OpenAPI Description (OAD). Defines version, optional base URI,
-  metadata, servers, paths, webhooks, components, and security.
-
-  ## Required fields
-
-  | Field    | Type   | Description |
-
-  |----------|--------|-------------|
-
-  | openapi  | string | MUST be the OAS version (e.g. `"3.2.0"`). Used by
-  tooling to interpret the document. Not related to `info.version`. |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/openapi-specification-v3.2/references/core-openapi-object.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/openapi-specification-v3.2
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.624Z
-content_sha256: e68161c9bfbeb686afb6fd374982b4b21a13bc335079d4d6944767fc976bfd2b
----
-|/data/skills-sh-hairyf-skills-openapi-specification-v3-2|
-
----
-stable_id: skills/skills-sh-hairyf-skills-undocs
-type: skills
-title: skills-sh-hairyf-skills-undocs
-summary: >-
-  ---
-
-  name: undocs-getting-started
-
-  description: Get started with undocs - create a documentation site using the
-  CLI and template
-
-  ---
-
-  # Getting Started with Undocs
-
-  Undocs is a minimal Documentation Theme and CLI for shared usage across UnJS
-  projects. It's built with Nuxt, Nuxt Content, and Nuxt UI with zero config and
-  an elegant CLI wrapper.
-
-  ## Quick Start
-
-  Create a new documentation project using the template:
-
-  ```bash
-
-  npx giget gh:unjs/undocs/template docs --install
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/undocs/references/core-getting-started.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/undocs
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.585Z
-content_sha256: 9bea28f87385164472dac28df9719a778a4dbe5aae4fe63f0c146ca86aeca3c5
----
-|/data/skills-sh-hairyf-skills-undocs|
-
----
-stable_id: skills/skills-sh-hairyf-skills-unjs
-type: skills
-title: skills-sh-hairyf-skills-unjs
-summary: >-
-  ---
-
-  name: h3
-
-  description: Minimal HTTP framework for high performance and portability
-
-  ---
-
-  # H3 Framework
-
-  H3 is a minimal HTTP framework built for high performance and portability. It
-  provides a lightweight, framework-agnostic API for handling HTTP requests and
-  responses.
-
-  ## Usage
-
-  ### Basic Server Setup
-
-  ```typescript
-
-  import { createServer } from 'h3'
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hairyf/skills/HEAD/skills/unjs/references/core-h3.md
-license: ""
-upstream_ref: https://skills.sh/hairyf/skills/unjs
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:13.358Z
-content_sha256: 7768ed479085ade59cd6cda262376409822a83228748d36c03753bc90e5f2a34
----
-|/data/skills-sh-hairyf-skills-unjs|
 
 ---
 stable_id: skills/skills-sh-halthelobster-proactive-agent-proactive-agent
@@ -12022,7 +5318,7 @@ upstream_ref: https://skills.sh/halthelobster/proactive-agent/proactive-agent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.319Z
+retrieved_at: 2026-12-25T14:26:09.888Z
 content_sha256: 5a61dae55820c670d23de61500aa48956b7a1b20c3f01cdc7e596b51fd854c03
 ---
 |/data/skills-sh-halthelobster-proactive-agent-proactive-agent|
@@ -12055,7 +5351,7 @@ upstream_ref: https://skills.sh/hau823823/gen-paylink-govilo/gen-paylink-govilo
 github_stars: 1
 github_forks: 1
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:57.227Z
+retrieved_at: 2026-12-25T14:25:48.214Z
 content_sha256: 4b03b93077cbb4320a8611a3d141c9047a88bd5efae5844cbe4630bfcdf17b36
 ---
 |/data/skills-sh-hau823823-gen-paylink-govilo-gen-paylink-govilo|
@@ -12097,83 +5393,10 @@ upstream_ref: https://skills.sh/hyf0/vue-skills/vue-best-practices
 github_stars: 1988
 github_forks: 104
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:50.016Z
+retrieved_at: 2026-12-25T14:25:35.888Z
 content_sha256: 9794443cd6018408fd16b03a7ba7a6918d8d054404a19b72478e3b84c6648573
 ---
 |/data/skills-sh-hyf0-vue-skills-vue-best-practices|
-
----
-stable_id: skills/skills-sh-hyf0-vue-skills-vue-debug-guides
-type: skills
-title: skills-sh-hyf0-vue-skills-vue-debug-guides
-summary: >-
-  ---
-
-  title: Use Debug Hooks to Trace Reactivity Issues
-
-  impact: MEDIUM
-
-  impactDescription: Debug hooks help identify which dependencies trigger
-  re-renders and watcher executions
-
-  type: efficiency
-
-  tags: [vue3, reactivity, debugging, computed, watch, development]
-
-  ---
-
-  # Use Debug Hooks to Trace Reactivity Issues
-
-  **Impact: MEDIUM** - Vue provides debug hooks (`onTrack`, `onTrigger`,
-  `renderTracked`, `renderTriggered`) that help identify exactly which reactive
-  dependencies are being tracked and which mutations trigger re-execution. These
-  are invaluable for debugging performance issues and unexpected re-renders.
-
-  Debug hooks only work in development mode and are stripped in production
-  builds. Use them to understand why a computed property, watcher, or component
-  is re-executing.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/hyf0/vue-skills/HEAD/skills/vue-debug-guides/reference/reactivity-debugging-hooks.md
-license: ""
-upstream_ref: https://skills.sh/hyf0/vue-skills/vue-debug-guides
-github_stars: 1611
-github_forks: 80
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:12.127Z
-content_sha256: 9bd2991786bc470ae00e655a7712d67393a6e904152a942b680c7a9d2f987644
----
-|/data/skills-sh-hyf0-vue-skills-vue-debug-guides|
-
----
-stable_id: skills/skills-sh-imxv-pretty-mermaid-skills-pretty-mermaid
-type: skills
-title: skills-sh-imxv-pretty-mermaid-skills-pretty-mermaid
-summary: |-
-  # Mermaid Diagram Types Reference
-  ## Contents
-  - [Flowchart / Graph](#flowchart--graph)
-  - [Sequence Diagram](#sequence-diagram)
-  - [State Diagram](#state-diagram)
-  - [Class Diagram](#class-diagram)
-  - [ER Diagram](#er-diagram)
-  - [XY Chart](#xy-chart)
-  - [General Best Practices](#general-best-practices)
-  ## Flowchart / Graph
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/imxv/pretty-mermaid-skills/HEAD/references/DIAGRAM_TYPES.md
-license: ""
-upstream_ref: https://skills.sh/imxv/pretty-mermaid-skills/pretty-mermaid
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:07.289Z
-content_sha256: dd3a6fd1bdf291dc8f79aa81bfaa959d830ea6cbaa6b2d524da369d739fa53ff
----
-|/data/skills-sh-imxv-pretty-mermaid-skills-pretty-mermaid|
 
 ---
 stable_id: skills/skills-sh-inferen-sh-skills-agent-tools
@@ -12209,49 +5432,10 @@ upstream_ref: https://skills.sh/inferen-sh/skills/agent-tools
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.764Z
+retrieved_at: 2026-12-25T14:25:33.175Z
 content_sha256: 21c0fcc4fa9e27bea519f1fdf4d064cab32d1e2cccc8d7fd9a4b18b45b978099
 ---
 |/data/skills-sh-inferen-sh-skills-agent-tools|
-
----
-stable_id: skills/skills-sh-inferen-sh-skills-ai-image-generation
-type: skills
-title: skills-sh-inferen-sh-skills-ai-image-generation
-summary: >-
-  # Install CLI
-
-  ```sh
-
-  curl -fsSL https://cli.maku.ai | sh
-
-  ```
-
-  Windows:
-
-  ```powershell
-
-  irm https://cli.maku.ai/install.ps1 | iex
-
-  ```
-
-  In Git Bash, the `curl -fsSL https://cli.maku.ai | sh` command above works as
-  is.
-
-  Or via package managers:
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md
-license: ""
-upstream_ref: https://skills.sh/inferen-sh/skills/ai-image-generation
-github_stars: 169
-github_forks: 24
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.661Z
-content_sha256: 89a13febb59dbe1e3514c1a17080567148ec1eddc5a4dd312544995edd6d8258
----
-|/data/skills-sh-inferen-sh-skills-ai-image-generation|
 
 ---
 stable_id: skills/skills-sh-inferen-sh-skills-infsh-cli
@@ -12287,68 +5471,10 @@ upstream_ref: https://skills.sh/inferen-sh/skills/infsh-cli
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.824Z
+retrieved_at: 2026-12-25T14:25:33.415Z
 content_sha256: d11ac1fe55307d6cabf3e4702ed8677dd1fbbc1ef19059f4470bcb4fd654d3d9
 ---
 |/data/skills-sh-inferen-sh-skills-infsh-cli|
-
----
-stable_id: skills/skills-sh-inferen-sh-skills-javascript-sdk
-type: skills
-title: skills-sh-inferen-sh-skills-javascript-sdk
-summary: |-
-  # Agent Patterns
-  Common patterns for building agents with the JavaScript SDK.
-  ## Multi-Agent Orchestration
-  Delegate tasks to specialized sub-agents:
-  ```typescript
-  import { inference, agentTool, string } from '@inferencesh/sdk';
-  const client = inference({ apiKey: 'inf_...' });
-  // Define sub-agents as tools
-  const researcher = agentTool('research', 'my-org/researcher@latest')
-    .describe('Research a topic thoroughly')
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/inferen-sh/skills/HEAD/sdk/javascript-sdk/references/agent-patterns.md
-license: ""
-upstream_ref: https://skills.sh/inferen-sh/skills/javascript-sdk
-github_stars: 169
-github_forks: 24
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:50.852Z
-content_sha256: 81d7e3e42f5803e8e820edf19ca4b5e54c54ad18afa3c0be98b7d3949b8adbd8
----
-|/data/skills-sh-inferen-sh-skills-javascript-sdk|
-
----
-stable_id: skills/skills-sh-inferen-sh-skills-python-sdk
-type: skills
-title: skills-sh-inferen-sh-skills-python-sdk
-summary: |-
-  # Agent Patterns
-  Common patterns for building agents with the Python SDK.
-  ## Multi-Agent Orchestration
-  Delegate tasks to specialized sub-agents:
-  ```python
-  from inferencesh import inference, agent_tool, string
-  client = inference(api_key="inf_...")
-  # Define sub-agents as tools
-  researcher = (
-      agent_tool("research", "my-org/researcher@latest")
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/inferen-sh/skills/HEAD/sdk/python-sdk/references/agent-patterns.md
-license: ""
-upstream_ref: https://skills.sh/inferen-sh/skills/python-sdk
-github_stars: 169
-github_forks: 24
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:50.776Z
-content_sha256: da24fe3d637d13163a570db4f0a25d840b7e61076662500826a10f80b4d4db4e
----
-|/data/skills-sh-inferen-sh-skills-python-sdk|
 
 ---
 stable_id: skills/skills-sh-jezweb-claude-skills-claude-agent-sdk
@@ -12374,7 +5500,7 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/claude-agent-sdk
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.485Z
+retrieved_at: 2026-12-25T14:26:19.666Z
 content_sha256: 7404c437846c7b92aa6f7c291ac3065812c36695dc3d3c62c62a0f4977eca2bd
 ---
 |/data/skills-sh-jezweb-claude-skills-claude-agent-sdk|
@@ -12403,7 +5529,7 @@ upstream_ref: https://skills.sh/jezweb/claude-skills/react-native-expo
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.829Z
+retrieved_at: 2026-12-25T14:26:18.676Z
 content_sha256: 3246b413c28f643b21bb72f2b20bda5133ab11bac124b1c6ab3427be96ec997b
 ---
 |/data/skills-sh-jezweb-claude-skills-react-native-expo|
@@ -12446,7 +5572,7 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-article-illustrator
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.272Z
+retrieved_at: 2026-12-25T14:25:36.167Z
 content_sha256: 8e48f0f57c9810f8a7312f01f4aa3c64270636269cea893f706355fc326f3996
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-article-illustrator|
@@ -12487,7 +5613,7 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-article-illustrator
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.781Z
+retrieved_at: 2026-12-25T14:25:55.766Z
 content_sha256: 9dab264a9d5a52c503432107d9d6c851480a0abb8b095d442c2838c8e357f4aa
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-article-illustrator-f9ed6141|
@@ -12516,199 +5642,10 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-comic
 github_stars: 4718
 github_forks: 521
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:12.345Z
+retrieved_at: 2026-12-25T14:26:14.141Z
 content_sha256: 4e9e697e957d74d55813ff20a21327f1ab645a25b359c0ed763c1af25259e523
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-comic|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-comic-901918a4
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-comic-901918a4
-summary: |-
-  # Partial Workflows
-  | Option | Steps Executed | Output |
-  |--------|----------------|--------|
-  | `--storyboard-only` | 1-3 | `storyboard.md` + `characters/` |
-  | `--prompts-only` | 1-5 | + `prompts/*.md` |
-  | `--images-only` | 7-9 | + images + PDF |
-  | `--regenerate N` | 7 (partial) | Specific page(s) + PDF |
-  ## `--storyboard-only`
-  ```bash
-  /baoyu-comic content.md --storyboard-only
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/main/skills/baoyu-comic/references/partial-workflows.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-comic
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.911Z
-content_sha256: 4e9e697e957d74d55813ff20a21327f1ab645a25b359c0ed763c1af25259e523
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-comic-901918a4|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-cover-image
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-cover-image
-summary: >-
-  # Style Presets
-
-  `--style X` expands to a palette + rendering combination. Users can override
-  either dimension.
-
-  | --style | Palette | Rendering |
-
-  |---------|---------|-----------|
-
-  | `elegant` | `elegant` | `hand-drawn` |
-
-  | `blueprint` | `cool` | `digital` |
-
-  | `chalkboard` | `dark` | `chalk` |
-
-  | `dark-atmospheric` | `dark` | `digital` |
-
-  | `editorial-infographic` | `cool` | `digital` |
-
-  | `fantasy-animation` | `pastel` | `painterly` |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/HEAD/skills/baoyu-cover-image/references/style-presets.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-cover-image
-github_stars: 9795
-github_forks: 1111
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.221Z
-content_sha256: d2cce0e9d0c061e9f591c753a3d1f4881e18e3620f30bd64d950e7dbdffa4e1c
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-cover-image|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-cover-image-93718624
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-cover-image-93718624
-summary: >-
-  # Style Presets
-
-  `--style X` expands to a palette + rendering combination. Users can override
-  either dimension.
-
-  | --style | Palette | Rendering |
-
-  |---------|---------|-----------|
-
-  | `elegant` | `elegant` | `hand-drawn` |
-
-  | `blueprint` | `cool` | `digital` |
-
-  | `chalkboard` | `dark` | `chalk` |
-
-  | `dark-atmospheric` | `dark` | `digital` |
-
-  | `editorial-infographic` | `cool` | `digital` |
-
-  | `fantasy-animation` | `pastel` | `painterly` |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/main/skills/baoyu-cover-image/references/style-presets.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-cover-image
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.873Z
-content_sha256: d2cce0e9d0c061e9f591c753a3d1f4881e18e3620f30bd64d950e7dbdffa4e1c
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-cover-image-93718624|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-danger-x-to-markdown
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-danger-x-to-markdown
-summary: >-
-  ---
-
-  name: first-time-setup
-
-  description: First-time setup flow for baoyu-danger-x-to-markdown preferences
-
-  ---
-
-  # First-Time Setup
-
-  **BLOCKING**: runs when no EXTEND.md is found and must finish before any
-  conversion. Ask only these questions (don't start converting or ask about
-  URLs/output paths), save EXTEND.md, then continue.
-
-  ## Questions
-
-  Use the user's input language (or saved language preference). Ask all
-  questions in ONE call:
-
-  ### Question 1: Download Media
-
-  ```yaml
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/HEAD/skills/baoyu-danger-x-to-markdown/references/config/first-time-setup.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-danger-x-to-markdown
-github_stars: 5324
-github_forks: 600
-github_is_organization: false
-retrieved_at: 2026-12-24T14:32:19.480Z
-content_sha256: a1c236894bdbf9755e60b9723aae5acdc3a7bc62c748b5af6a56b2e2cefba932
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-danger-x-to-markdown|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-image-gen
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-image-gen
-summary: >-
-  ---
-
-  name: first-time-setup
-
-  description: First-time setup and default model selection flow for
-  baoyu-image-gen
-
-  ---
-
-  # First-Time Setup
-
-  Triggered when:
-
-  1. No EXTEND.md found → full setup (Flow 1), create EXTEND.md
-
-  2. EXTEND.md found but `default_model.[provider]` is null → model question
-  only (Flow 2), update EXTEND.md
-
-  Then continue with generation. Ask in the user's input language or saved
-  language preference.
-
-  ## Flow 1: Full Setup
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/HEAD/skills/baoyu-image-gen/references/config/first-time-setup.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-image-gen
-github_stars: 9795
-github_forks: 1111
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:49.784Z
-content_sha256: 31752a4bdb7d106bca9eb91f158e8c6caaf42303671ad65373575d255ce5f91e
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-image-gen|
 
 ---
 stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-post-to-wechat
@@ -12746,50 +5683,10 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-post-to-wechat
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:49.662Z
+retrieved_at: 2026-12-25T14:25:35.607Z
 content_sha256: e2f61d4155a96815ffdfed5aebc61785203b5a46922ed730b46803d080277366
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-post-to-wechat|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-post-to-wechat-f876f2bd
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-post-to-wechat-f876f2bd
-summary: >-
-  # Image-Text Posting (贴图发表, formerly 图文)
-
-  WeChat renamed "图文" to "贴图" in the Official Account menu (2026).
-
-  ## Usage
-
-  ```bash
-
-  # Title/content extracted from markdown
-
-  ${BUN_X} ./scripts/wechat-browser.ts --markdown source.md --images ./images/
-
-  # Explicit title and content
-
-  ${BUN_X} ./scripts/wechat-browser.ts --title "标题" --content "内容" --image
-  img1.png --image img2.png
-
-  # Save as draft
-
-  ${BUN_X} ./scripts/wechat-browser.ts --markdown source.md --images ./images/
-  --submit
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/main/skills/baoyu-post-to-wechat/references/image-text-posting.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-post-to-wechat
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:01.970Z
-content_sha256: f2e0ea923df9487fb13d21f39360adb6475f216980cf662032f7f8d27ac04d13
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-post-to-wechat-f876f2bd|
 
 ---
 stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-translate
@@ -12825,7 +5722,7 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-translate
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:55.244Z
+retrieved_at: 2026-12-25T14:25:44.219Z
 content_sha256: d26f87b129ff26a2d8d268aa2f9ce48a9bb49b857a07e3626249aceaf49572da
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-translate|
@@ -12866,49 +5763,10 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-url-to-markdown
 github_stars: 9795
 github_forks: 1111
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.063Z
+retrieved_at: 2026-12-25T14:25:37.265Z
 content_sha256: 4702a513e4de22d43536f0c71b3cd952e6f8f8c92cf2619e490b2f7a3a739171
 ---
 |/data/skills-sh-jimliu-baoyu-skills-baoyu-url-to-markdown|
-
----
-stable_id: skills/skills-sh-jimliu-baoyu-skills-baoyu-xhs-images
-type: skills
-title: skills-sh-jimliu-baoyu-skills-baoyu-xhs-images
-summary: >-
-  # Style Presets
-
-  `--preset X` expands to a style + layout + optional palette combination. Users
-  can override any dimension.
-
-  | --preset | Style | Layout | Palette |
-
-  |----------|-------|--------|---------|
-
-  | `knowledge-card` | `notion` | `dense` | |
-
-  | `checklist` | `notion` | `list` | |
-
-  | `concept-map` | `notion` | `mindmap` | |
-
-  | `swot` | `notion` | `quadrant` | |
-
-  | `tutorial` | `chalkboard` | `flow` | |
-
-  | `classroom` | `chalkboard` | `balanced` | |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/jimliu/baoyu-skills/HEAD/skills/baoyu-xhs-images/references/style-presets.md
-license: ""
-upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-xhs-images
-github_stars: 9795
-github_forks: 1111
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.343Z
-content_sha256: a27274cd87c1e72ffe82bda9406b74c70abf0dbfbcbb7ff741a3d33d2769ced6
----
-|/data/skills-sh-jimliu-baoyu-skills-baoyu-xhs-images|
 
 ---
 stable_id: skills/skills-sh-letz-ai-letzai-skill-letzai-api
@@ -12944,7 +5802,7 @@ upstream_ref: https://skills.sh/letz-ai/letzai-skill/letzai-api
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.442Z
+retrieved_at: 2026-12-25T14:26:17.730Z
 content_sha256: 8ed7322ab7c13a593574c69d0410aacbdb0f5e8b53e84a19f01eb50101dfc585
 ---
 |/data/skills-sh-letz-ai-letzai-skill-letzai-api|
@@ -12982,53 +5840,10 @@ upstream_ref: https://skills.sh/letz-ai/letzai-skill/letzai-api
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.600Z
+retrieved_at: 2026-12-25T14:26:19.981Z
 content_sha256: 17bc9bdc78a01195a9df5258ed96f2ea00ad162372fc8f9321df1a6e824698ce
 ---
 |/data/skills-sh-letz-ai-letzai-skill-letzai-api-cd10df60|
-
----
-stable_id: skills/skills-sh-lwmxiaobei-yt-dlp-skill-yt-dlp
-type: skills
-title: skills-sh-lwmxiaobei-yt-dlp-skill-yt-dlp
-summary: >-
-  ---
-
-  name: yt-dlp
-
-  description: Download videos and extract audio from various platforms using
-  yt-dlp. Use when user provides a video URL, asks to download a video, or when
-  conversation contains video links from YouTube, Twitter/X, Vimeo, TikTok,
-  Instagram, etc.
-
-  ---
-
-  # yt-dlp Video Downloader Skill
-
-  This skill provides tools for downloading videos and extracting audio from
-  various platforms using yt-dlp.
-
-  ## Features
-
-  - Download videos from multiple platforms (YouTube, Twitter/X, Vimeo, TikTok,
-  Instagram, Facebook, etc.)
-
-  - Extract audio from videos
-
-  - Auto-detect video URLs in conversations
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/lwmxiaobei/yt-dlp-skill/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/lwmxiaobei/yt-dlp-skill/yt-dlp
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.648Z
-content_sha256: 678319341ac20cb79bdebf70a1e432cae9cdd5ff4901ddd3a55292d9728d141e
----
-|/data/skills-sh-lwmxiaobei-yt-dlp-skill-yt-dlp|
 
 ---
 stable_id: skills/skills-sh-madteacher-mad-agents-skills-flutter-adaptive-ui
@@ -13069,50 +5884,10 @@ upstream_ref: https://skills.sh/madteacher/mad-agents-skills/flutter-adaptive-ui
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.934Z
+retrieved_at: 2026-12-25T14:28:24.004Z
 content_sha256: afe9bfb38b076a97af0e96e5f7dd1427e0ac2ddd72c52812ae74448397f05174
 ---
 |/data/skills-sh-madteacher-mad-agents-skills-flutter-adaptive-ui|
-
----
-stable_id: skills/skills-sh-madteacher-mad-agents-skills-flutter-architecture
-type: skills
-title: skills-sh-madteacher-mad-agents-skills-flutter-architecture
-summary: >-
-  # Feature-First Architecture
-
-  Organize code by features instead of layers for better maintainability and
-  team scalability.
-
-  ## Overview
-
-  **Feature-first** organizes code by business features, with each feature
-  containing all layers needed for that feature.
-
-  ```
-
-  lib/
-
-  ├── features/
-
-  │   ├── auth/
-
-  │   │   ├── data/
-
-  │   │   │   ├── repositories/
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/madteacher/mad-agents-skills/HEAD/flutter-architecture/references/feature-first.md
-license: ""
-upstream_ref: https://skills.sh/madteacher/mad-agents-skills/flutter-architecture
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:07.211Z
-content_sha256: 15bb275986b3916c819fdc99e0f80075b4f6d0e0ca2cc39c6c44e6f39ab08d92
----
-|/data/skills-sh-madteacher-mad-agents-skills-flutter-architecture|
 
 ---
 stable_id: skills/skills-sh-magicseek-nblm-nblm
@@ -13150,7 +5925,7 @@ upstream_ref: https://skills.sh/magicseek/nblm/nblm
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.006Z
+retrieved_at: 2026-12-25T14:26:11.263Z
 content_sha256: 1afee54177d3db6ae83d7d76fb96293d31fd126bbd1e0a787ecfbaef6f8597f9
 ---
 |/data/skills-sh-magicseek-nblm-nblm|
@@ -13191,7 +5966,7 @@ upstream_ref: https://skills.sh/mastra-ai/skills/mastra
 github_stars: 35
 github_forks: 3
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:52.676Z
+retrieved_at: 2026-12-25T14:25:40.623Z
 content_sha256: a551f75c646a228f03bf93067240246aa09775788bc1314af9fc596ea6c2888e
 ---
 |/data/skills-sh-mastra-ai-skills-mastra|
@@ -13230,157 +6005,10 @@ upstream_ref: https://skills.sh/microsoft/azure-skills/azure-cloud-migrate
 github_stars: 461
 github_forks: 57
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.962Z
+retrieved_at: 2026-12-25T14:25:33.665Z
 content_sha256: 259bd1d6751a62b70c883ee6454ab47aaef6c0ddcb1d61e44f6617ea27bc890d
 ---
 |/data/skills-sh-microsoft-azure-skills-azure-cloud-migrate|
-
----
-stable_id: skills/skills-sh-microsoft-azure-skills-azure-quotas
-type: skills
-title: skills-sh-microsoft-azure-skills-azure-quotas
-summary: >-
-  # Azure Quota CLI Commands Reference
-
-  Comprehensive reference for Azure CLI quota commands.
-
-  ## Prerequisites
-
-  **Install quota extension** (required):
-
-  ```bash
-
-  az extension add --name quota
-
-  ```
-
-  > **⚠️ CRITICAL: ALWAYS USE CLI FIRST**
-
-  >
-
-  > Azure CLI is the **ONLY reliable method** for quota checks. **Use `az quota`
-  commands FIRST, always.**
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/microsoft/azure-skills/HEAD/.github/plugins/azure-skills/skills/azure-quotas/references/commands.md
-license: ""
-upstream_ref: https://skills.sh/microsoft/azure-skills/azure-quotas
-github_stars: 461
-github_forks: 57
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:48.171Z
-content_sha256: 8c5d3df832a20322ed8e94be757ef2fe49fdd39a781aaddd69fe5b6867a3a627
----
-|/data/skills-sh-microsoft-azure-skills-azure-quotas|
-
----
-stable_id: skills/skills-sh-microsoft-azure-skills-azure-upgrade
-type: skills
-title: skills-sh-microsoft-azure-skills-azure-upgrade
-summary: >-
-  # Global Rules
-
-  These rules apply to ALL phases of the azure-upgrade skill.
-
-  ## Destructive Action Policy
-
-  ⛔ **NEVER** perform destructive actions without explicit user confirmation via
-  `ask_user`:
-
-  - Deleting apps, services, or resource groups
-
-  - Stopping or disabling the original app/service
-
-  - Overwriting app settings or configuration in the new app
-
-  - Removing the original hosting plan or service tier
-
-  - Modifying DNS or custom domain bindings
-
-  ## User Confirmation Required
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/microsoft/azure-skills/HEAD/.github/plugins/azure-skills/skills/azure-upgrade/references/global-rules.md
-license: ""
-upstream_ref: https://skills.sh/microsoft/azure-skills/azure-upgrade
-github_stars: 461
-github_forks: 57
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:48.521Z
-content_sha256: c9c6e791c88c907bb978289dfe01d99aee4eba2a7b294b7c84271d478da42e3d
----
-|/data/skills-sh-microsoft-azure-skills-azure-upgrade|
-
----
-stable_id: skills/skills-sh-microsoft-playwright-cli-playwright-cli
-type: skills
-title: skills-sh-microsoft-playwright-cli-playwright-cli
-summary: >-
-  # Request Mocking
-
-  Intercept, mock, modify, and block network requests.
-
-  ## CLI Route Commands
-
-  ```bash
-
-  # Mock with custom status
-
-  playwright-cli route "**/*.jpg" --status=404
-
-  # Mock with JSON body
-
-  playwright-cli route "**/api/users" --body='[{"id":1,"name":"Alice"}]'
-  --content-type=application/json
-
-  # Mock with custom headers
-
-  playwright-cli route "**/api/data" --body='{"ok":true}' --header="X-Custom:
-  value"
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/microsoft/playwright-cli/HEAD/skills/playwright-cli/references/request-mocking.md
-license: ""
-upstream_ref: https://skills.sh/microsoft/playwright-cli/playwright-cli
-github_stars: 4106
-github_forks: 154
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:20.091Z
-content_sha256: 659d700e0bdf3aab40ae6cdfc2fc79448e442d60314594b68ebc2e80deb3a16c
----
-|/data/skills-sh-microsoft-playwright-cli-playwright-cli|
-
----
-stable_id: skills/skills-sh-molezzz-openclaw-stock-skill-akshare-stock
-type: skills
-title: skills-sh-molezzz-openclaw-stock-skill-akshare-stock
-summary: |-
-  ---
-  name: akshare-stock
-  description: A股分析全能 Skill（实时行情、技术面、基本面、板块、衍生品与跨市场），基于 akshare + 自然语言路由
-  metadata:
-    openclaw:
-      emoji: "📈"
-      requires:
-        python_modules: ["akshare", "pandas", "numpy"]
-  ---
-  # A股分析全能 Skill（AKShare）
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/molezzz/openclaw-stock-skill/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/molezzz/openclaw-stock-skill/akshare-stock
-github_stars: 3
-github_forks: 0
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:09.904Z
-content_sha256: 235be18f969784adbbeb19470e245ad55469c5abb909a7948213dc8c1073cbeb
----
-|/data/skills-sh-molezzz-openclaw-stock-skill-akshare-stock|
 
 ---
 stable_id: skills/skills-sh-mrgoonie-claudekit-skills-chrome-devtools
@@ -13417,7 +6045,7 @@ upstream_ref: https://skills.sh/mrgoonie/claudekit-skills/chrome-devtools
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.256Z
+retrieved_at: 2026-12-25T14:26:11.803Z
 content_sha256: fa81fa0fda1ae94ff2c25c924cfcb16f5a6e967b6d8412ddd372dc8a1b26f601
 ---
 |/data/skills-sh-mrgoonie-claudekit-skills-chrome-devtools|
@@ -13446,39 +6074,10 @@ upstream_ref: https://skills.sh/nodnarbnitram/claude-code-extensions/tauri-v2
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.070Z
+retrieved_at: 2026-12-25T14:25:50.606Z
 content_sha256: aff274cc3d8731f4faa4bafe892b281edaf9f3e2dc5a2509c6d610819062157e
 ---
 |/data/skills-sh-nodnarbnitram-claude-code-extensions-tauri-v2|
-
----
-stable_id: skills/skills-sh-onmax-nuxt-skills-nuxt-better-auth
-type: skills
-title: skills-sh-onmax-nuxt-skills-nuxt-better-auth
-summary: |-
-  # Installation and configuration
-  ## Happy path
-  ```bash
-  npx nuxi module add @nuxtjs/better-auth
-  ```
-  Required files:
-  - `server/auth.config.ts`
-  - `app/auth.config.ts` or the equivalent file inside your `srcDir`
-  - `.env` with `NUXT_APP_SECRET` (Nuxt 4.6+) or `NUXT_BETTER_AUTH_SECRET`
-  ## Environment variables
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/onmax/nuxt-skills/HEAD/skills/nuxt-better-auth/references/installation.md
-license: ""
-upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxt-better-auth
-github_stars: 564
-github_forks: 27
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:07.909Z
-content_sha256: 3e8eb4c12cf846448cb7b7f25d0dc0dd895aff3407d21ff511a408563f2b47d9
----
-|/data/skills-sh-onmax-nuxt-skills-nuxt-better-auth|
 
 ---
 stable_id: skills/skills-sh-onmax-nuxt-skills-nuxt-content
@@ -13519,39 +6118,10 @@ upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxt-content
 github_stars: 564
 github_forks: 27
 github_is_organization: false
-retrieved_at: 2026-12-24T14:33:07.362Z
+retrieved_at: 2026-12-25T14:28:24.309Z
 content_sha256: 4fd01d8b51793c18b6235f625c2bf54b92161180fbf544109623ece5f449c7b0
 ---
 |/data/skills-sh-onmax-nuxt-skills-nuxt-content|
-
----
-stable_id: skills/skills-sh-onmax-nuxt-skills-nuxt-modules
-type: skills
-title: skills-sh-onmax-nuxt-skills-nuxt-modules
-summary: |-
-  # Module Development
-  Module anatomy, Kit utilities, and common patterns.
-  ## defineNuxtModule
-  ```ts
-  import { addPlugin, createResolver, defineNuxtModule } from '@nuxt/kit'
-  export interface ModuleOptions {
-    apiKey?: string
-    prefix?: string
-  }
-  export default defineNuxtModule<ModuleOptions>({
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/onmax/nuxt-skills/HEAD/skills/nuxt-modules/references/development.md
-license: ""
-upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxt-modules
-github_stars: 564
-github_forks: 27
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:07.149Z
-content_sha256: 407ecc10d30e7a8bae78a2494e2f3d788450f5891fd8646e5e5e46df42adfd53
----
-|/data/skills-sh-onmax-nuxt-skills-nuxt-modules|
 
 ---
 stable_id: skills/skills-sh-onmax-nuxt-skills-nuxt-seo
@@ -13577,95 +6147,10 @@ upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxt-seo
 github_stars: 564
 github_forks: 27
 github_is_organization: false
-retrieved_at: 2026-12-24T14:33:08.596Z
+retrieved_at: 2026-12-25T14:28:26.131Z
 content_sha256: 5fe0f6314f21f851027e203b33e483fa94d318ec6ac82fa047124674b82a89b0
 ---
 |/data/skills-sh-onmax-nuxt-skills-nuxt-seo|
-
----
-stable_id: skills/skills-sh-onmax-nuxt-skills-nuxthub
-type: skills
-title: skills-sh-onmax-nuxt-skills-nuxthub
-summary: >-
-  # Wrangler Configuration for NuxtHub v0.10.6
-
-  **Default (Recommended):** NuxtHub auto-generates `wrangler.json` from your
-  `hub` config in `nuxt.config.ts`. No manual wrangler.jsonc required.
-
-  **Note:** Node.js compatibility (`nodejs_compat`) is automatically enabled for
-  Cloudflare Workers in v0.10.5+.
-
-  **Manual wrangler.jsonc:** Use when you need features not auto-generated
-  (observability, migrations config, etc.) or prefer explicit file-based
-  configuration.
-
-  ## Minimal (Database Only)
-
-  ```jsonc
-
-  {
-    "$schema": "node_modules/wrangler/config-schema.json",
-    "name": "my-app",
-    "compatibility_flags": ["nodejs_compat"],
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/onmax/nuxt-skills/HEAD/skills/nuxthub/references/wrangler-templates.md
-license: ""
-upstream_ref: https://skills.sh/onmax/nuxt-skills/nuxthub
-github_stars: 564
-github_forks: 27
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:08.838Z
-content_sha256: 1df7576b8c23b52e21dc0dd36dc3b586257f66bdaa36acc8d8a48eec872add8f
----
-|/data/skills-sh-onmax-nuxt-skills-nuxthub|
-
----
-stable_id: skills/skills-sh-onmax-nuxt-skills-reka-ui
-type: skills
-title: skills-sh-onmax-nuxt-skills-reka-ui
-summary: >-
-  # Components
-
-  > Auto-generated. Run `npx tsx skills/reka-ui/scripts/generate-components.ts`
-  to update.
-
-  ## Form
-
-  | Component       | Description                                       |
-  File                         |
-
-  | --------------- | ------------------------------------------------- |
-  ---------------------------- |
-
-  | **checkbox**    | Selection control with indeterminate state        |
-  `components/checkbox.md`     |
-
-  | **combobox**    | Searchable dropdown with filtering                |
-  `components/combobox.md`     |
-
-  | **field**       | Field with label, control, and validation (v2.11) |
-  `components/field.md`        |
-
-  | **editable**    | Inline text editing with preview/edit modes       |
-  `components/editable.md`     |
-
-  | **label**       | Accessible form label                             |
-  `components/label.md`        |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/onmax/nuxt-skills/HEAD/skills/reka-ui/references/components.md
-license: ""
-upstream_ref: https://skills.sh/onmax/nuxt-skills/reka-ui
-github_stars: 599
-github_forks: 27
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:56.283Z
-content_sha256: 7b0435bbccf9fdd272bb424eeb522128ddc32bcf62b24e9e8d869bd4481933e2
----
-|/data/skills-sh-onmax-nuxt-skills-reka-ui|
 
 ---
 stable_id: skills/skills-sh-op7418-document-illustrator-skill-document-illustrator
@@ -13691,7 +6176,7 @@ upstream_ref: https://skills.sh/op7418/document-illustrator-skill/document-illus
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.716Z
+retrieved_at: 2026-12-25T14:25:53.237Z
 content_sha256: 159a7b86419b7c27afba2754781575ad5537eb7b83195d9d62dadc733debffc2
 ---
 |/data/skills-sh-op7418-document-illustrator-skill-document-illustrator|
@@ -13725,108 +6210,10 @@ upstream_ref: https://skills.sh/op7418/humanizer-zh/humanizer-zh
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.959Z
+retrieved_at: 2026-12-25T14:25:52.223Z
 content_sha256: 95627fd4437d886f98032ccc62d79136e6310f1fc04e354bb86431795ff206df
 ---
 |/data/skills-sh-op7418-humanizer-zh-humanizer-zh|
-
----
-stable_id: skills/skills-sh-op7418-youtube-clipper-skill-youtube-clipper
-type: skills
-title: skills-sh-op7418-youtube-clipper-skill-youtube-clipper
-summary: |-
-  # YouTube Clipper Skill
-  > AI-powered YouTube video clipper for Claude Code. Download videos, generate semantic chapters, clip segments, translate subtitles to bilingual format, and burn subtitles into videos.
-  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-  [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-  English | [简体中文](README.zh-CN.md)
-  [Features](#features) • [Installation](#installation) • [Usage](#usage) • [Requirements](#requirements) • [Configuration](#configuration) • [Troubleshooting](#troubleshooting)
-  ---
-  ## Features
-  - **AI Semantic Analysis** - Generate fine-grained chapters (2-5 minutes each) by understanding video content, not just mechanical time splitting
-  - **Precise Clipping** - Use FFmpeg to extract video segments with frame-accurate timing
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/op7418/youtube-clipper-skill/HEAD/README.md
-license: ""
-upstream_ref: https://skills.sh/op7418/youtube-clipper-skill/youtube-clipper
-github_stars: 1428
-github_forks: 224
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.052Z
-content_sha256: 16234a04fc31ebd88e44c294220619c4b98b331a7356101bee8d05821a831d1e
----
-|/data/skills-sh-op7418-youtube-clipper-skill-youtube-clipper|
-
----
-stable_id: skills/skills-sh-op7418-youtube-clipper-skill-youtube-clipper-af0fc3db
-type: skills
-title: skills-sh-op7418-youtube-clipper-skill-youtube-clipper-af0fc3db
-summary: |-
-  # YouTube Clipper Skill
-  > AI-powered YouTube video clipper for Claude Code. Download videos, generate semantic chapters, clip segments, translate subtitles to bilingual format, and burn subtitles into videos.
-  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-  [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-  English | [简体中文](README.zh-CN.md)
-  [Features](#features) • [Installation](#installation) • [Usage](#usage) • [Requirements](#requirements) • [Configuration](#configuration) • [Troubleshooting](#troubleshooting)
-  ---
-  ## Features
-  - **AI Semantic Analysis** - Generate fine-grained chapters (2-5 minutes each) by understanding video content, not just mechanical time splitting
-  - **Precise Clipping** - Use FFmpeg to extract video segments with frame-accurate timing
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/op7418/youtube-clipper-skill/main/README.md
-license: ""
-upstream_ref: https://skills.sh/op7418/youtube-clipper-skill/youtube-clipper
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.025Z
-content_sha256: 16234a04fc31ebd88e44c294220619c4b98b331a7356101bee8d05821a831d1e
----
-|/data/skills-sh-op7418-youtube-clipper-skill-youtube-clipper-af0fc3db|
-
----
-stable_id: skills/skills-sh-othmanadi-planning-with-files-pi-planning-with-files
-type: skills
-title: skills-sh-othmanadi-planning-with-files-pi-planning-with-files
-summary: >-
-  # Task Plan: [Brief Description]
-
-  Use this file as the durable roadmap for the task. Create it before complex
-  work and keep it current as phases change.
-
-  ## Goal
-
-  State the intended end result in one clear sentence.
-
-  [One sentence describing the end state]
-
-  ## Next Step
-
-  Record the single action that should happen next. Update it whenever the
-  active phase or immediate action changes.
-
-  [The single next action. Update whenever phase status changes.]
-
-  ## Current Phase
-
-  Name the phase currently being worked on.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/othmanadi/planning-with-files/HEAD/.pi/skills/planning-with-files/templates/task_plan.md
-license: ""
-upstream_ref: https://skills.sh/othmanadi/planning-with-files/pi-planning-with-files
-github_stars: 16661
-github_forks: 1525
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:57.947Z
-content_sha256: 3f5f7c1a7d7d57d0238b6c30998be4b7f9170d1b667f59e69a9bed7577dcf600
----
-|/data/skills-sh-othmanadi-planning-with-files-pi-planning-with-files|
 
 ---
 stable_id: skills/skills-sh-othmanadi-planning-with-files-planning-with-files
@@ -13863,7 +6250,7 @@ upstream_ref: https://skills.sh/othmanadi/planning-with-files/planning-with-file
 github_stars: 16661
 github_forks: 1525
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.778Z
+retrieved_at: 2026-12-25T14:25:38.919Z
 content_sha256: 3f5f7c1a7d7d57d0238b6c30998be4b7f9170d1b667f59e69a9bed7577dcf600
 ---
 |/data/skills-sh-othmanadi-planning-with-files-planning-with-files|
@@ -13892,55 +6279,10 @@ upstream_ref: https://skills.sh/payloadcms/skills/payload
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.669Z
+retrieved_at: 2026-12-25T14:26:18.420Z
 content_sha256: e7e93833a67b4064fde7d0a8d17e32e4f34cdc6b0c695656e2f88547ced32058
 ---
 |/data/skills-sh-payloadcms-skills-payload|
-
----
-stable_id: skills/skills-sh-pexoai-pexo-skills-videoagent-video-studio
-type: skills
-title: skills-sh-pexoai-pexo-skills-videoagent-video-studio
-summary: >-
-  # Video Generation Models
-
-  All models supported by the video-studio proxy. Pass `model` in the request
-  body or use `--model` in the CLI.
-
-  For per-model endpoint details and input parameters, see
-  [calling_guide.md](calling_guide.md).
-
-  ## Generation Modes
-
-  | Mode | Description | Supported Models |
-
-  |------|-------------|-----------------|
-
-  | **text-to-video** | Text prompt only → video | minimax, kling, veo, hunyuan,
-  grok, seedance |
-
-  | **image-to-video** | Single image + prompt → animated clip | minimax, kling,
-  veo, pixverse, grok, seedance |
-
-  | **reference-based** | Reference images or video → consistent output |
-  minimax, kling, veo, hunyuan, grok, seedance |
-
-  Reference-based generation uses a separate endpoint per model. Supported
-  models return `ref: true` and `referenceToVideoEndpoint` in `GET
-  /api/generate`.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/pexoai/pexo-skills/HEAD/skills/videoagent-video-studio/references/models.md
-license: ""
-upstream_ref: https://skills.sh/pexoai/pexo-skills/videoagent-video-studio
-github_stars: 299
-github_forks: 14
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.858Z
-content_sha256: c18c3b7a89765b6c1292e074c22ed56a6334b71e91ef192fb86de60dcd754f74
----
-|/data/skills-sh-pexoai-pexo-skills-videoagent-video-studio|
 
 ---
 stable_id: skills/skills-sh-planetscale-database-skills-postgres
@@ -13976,93 +6318,10 @@ upstream_ref: https://skills.sh/planetscale/database-skills/postgres
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.402Z
+retrieved_at: 2026-12-25T14:28:22.929Z
 content_sha256: a831161ebd0343cfb506a069e0d6d4b274c671c81d2580c544c4ffed136a04ba
 ---
 |/data/skills-sh-planetscale-database-skills-postgres|
-
----
-stable_id: skills/skills-sh-pleaseprompto-notebooklm-skill-notebooklm
-type: skills
-title: skills-sh-pleaseprompto-notebooklm-skill-notebooklm
-summary: >-
-  ---
-
-  name: notebooklm
-
-  description: Use this skill to query your Google NotebookLM notebooks directly
-  from Claude Code for source-grounded, citation-backed answers from Gemini.
-  Browser automation, library management, persistent auth. Drastically reduced
-  hallucinations through document-only responses.
-
-  ---
-
-  # NotebookLM Research Assistant Skill
-
-  Interact with Google NotebookLM to query documentation with Gemini's
-  source-grounded answers. Each question opens a fresh browser session,
-  retrieves the answer exclusively from your uploaded documents, and closes.
-
-  ## When to Use This Skill
-
-  Trigger when user:
-
-  - Mentions NotebookLM explicitly
-
-  - Shares NotebookLM URL (`https://notebooklm.google.com/notebook/...`)
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/pleaseprompto/notebooklm-skill/master/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/pleaseprompto/notebooklm-skill/notebooklm
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.378Z
-content_sha256: 8fcfe1aa04523483c1d1a5aa10835bc796228d2de9a66460a767bf2d6ed7432e
----
-|/data/skills-sh-pleaseprompto-notebooklm-skill-notebooklm|
-
----
-stable_id: skills/skills-sh-pproenca-dot-skills-clean-architecture
-type: skills
-title: skills-sh-pproenca-dot-skills-clean-architecture
-summary: >-
-  ---
-
-  title: Source Dependencies Point Inward Only
-
-  impact: CRITICAL
-
-  impactDescription: prevents cascade failures across all layers
-
-  tags: dep, dependency-rule, layers, architecture
-
-  ---
-
-  ## Source Dependencies Point Inward Only
-
-  The Dependency Rule states that source code dependencies can only point inward
-  toward higher-level policies. Inner circles must never reference outer
-  circles.
-
-  **Incorrect (inner layer imports from outer layer):**
-
-  ```typescript
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/pproenca/dot-skills/HEAD/skills/.experimental/clean-architecture/references/dep-inward-only.md
-license: ""
-upstream_ref: https://skills.sh/pproenca/dot-skills/clean-architecture
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.371Z
-content_sha256: f7c28c5d06988ac8103107c643864bbf8fbdb4710379cc04099970ca7be1a54f
----
-|/data/skills-sh-pproenca-dot-skills-clean-architecture|
 
 ---
 stable_id: skills/skills-sh-pproenca-dot-skills-nuqs
@@ -14099,7 +6358,7 @@ upstream_ref: https://skills.sh/pproenca/dot-skills/nuqs
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.883Z
+retrieved_at: 2026-12-25T14:26:13.050Z
 content_sha256: b9e4443768bf511646481557c779ff23c1045b0978750577dc0699c1ce759b82
 ---
 |/data/skills-sh-pproenca-dot-skills-nuqs|
@@ -14141,53 +6400,10 @@ upstream_ref: https://skills.sh/pproenca/dot-skills/typescript
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:12.910Z
+retrieved_at: 2026-12-25T14:26:14.860Z
 content_sha256: bd6767139e4f005dc79cb3d8c5dec25a25eb2b0ac6e2fa0f1571fe8595ca2ffe
 ---
 |/data/skills-sh-pproenca-dot-skills-typescript|
-
----
-stable_id: skills/skills-sh-pproenca-dot-skills-zod
-type: skills
-title: skills-sh-pproenca-dot-skills-zod
-summary: >-
-  # Sections
-
-  This file defines all sections, their ordering, impact levels, and
-  descriptions.
-
-  The section ID (in parentheses) is the filename prefix used to group rules.
-
-  ---
-
-  ## 1. Schema Definition (schema)
-
-  **Impact:** CRITICAL
-
-  **Description:** Schema definition is the foundation of all Zod validation;
-  incorrect or overly permissive schemas cascade errors through your entire
-  application, allowing invalid data to corrupt downstream logic.
-
-  ## 2. Parsing & Validation (parse)
-
-  **Impact:** CRITICAL
-
-  **Description:** Parsing is the core Zod operation; using `parse()` vs
-  `safeParse()` incorrectly causes either unhandled exceptions crashing your app
-  or silent failures that let invalid data through.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/pproenca/dot-skills/HEAD/skills/.curated/zod/references/_sections.md
-license: ""
-upstream_ref: https://skills.sh/pproenca/dot-skills/zod
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.327Z
-content_sha256: f9518bb5e0e5dff531041fd82962a307495f034ec0259217ab4a47a1090236c2
----
-|/data/skills-sh-pproenca-dot-skills-zod|
 
 ---
 stable_id: skills/skills-sh-pulumi-agent-skills-pulumi-arm-to-pulumi
@@ -14227,140 +6443,10 @@ upstream_ref: https://skills.sh/pulumi/agent-skills/pulumi-arm-to-pulumi
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:20.410Z
+retrieved_at: 2026-12-25T14:26:28.095Z
 content_sha256: ea39de8e596c580b86a0d0e4878bd3a29acf19b65549d641c50bff203bdb24b5
 ---
 |/data/skills-sh-pulumi-agent-skills-pulumi-arm-to-pulumi|
-
----
-stable_id: skills/skills-sh-ramziddin-solid-skills-solid
-type: skills
-title: skills-sh-ramziddin-solid-skills-solid
-summary: |-
-  # Test-Driven Development
-  ## The Core Loop
-  ```
-  RED → GREEN → REFACTOR → RED → ...
-  ```
-  ### RED Phase
-  Write a failing test that describes the behavior you want. The test should:
-  - Use domain language, not technical jargon
-  - Describe WHAT, not HOW
-  - Be a concrete example, not an abstract statement
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ramziddin/solid-skills/HEAD/skills/solid/references/tdd.md
-license: ""
-upstream_ref: https://skills.sh/ramziddin/solid-skills/solid
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:13.105Z
-content_sha256: 3d8ba447496e8cb11ef7bf06b00eb34b3a89da78cc9f02d3ac0519698086fc12
----
-|/data/skills-sh-ramziddin-solid-skills-solid|
-
----
-stable_id: skills/skills-sh-resciencelab-opc-skills-banner-creator
-type: skills
-title: skills-sh-resciencelab-opc-skills-banner-creator
-summary: |-
-  # Banner Formats Reference
-  ## Platform-Specific Sizes
-  | Platform | Size (px) | Ratio | Notes |
-  |----------|-----------|-------|-------|
-  | **GitHub README** | 1280×640 | 2:1 | Most common for project banners |
-  | **Twitter/X Header** | 1500×500 | 3:1 | Profile header image |
-  | **LinkedIn Banner** | 1584×396 | 4:1 | Personal profile background |
-  | **LinkedIn Company** | 1128×191 | ~6:1 | Company page banner |
-  | **YouTube Channel** | 2560×1440 | 16:9 | Channel art (safe area: 1546×423) |
-  | **Facebook Cover** | 820×312 | ~2.6:1 | Personal profile |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/resciencelab/opc-skills/HEAD/skills/banner-creator/references/formats.md
-license: ""
-upstream_ref: https://skills.sh/resciencelab/opc-skills/banner-creator
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.249Z
-content_sha256: 71286bbaf6ae664977dcbcca899d13643ed5a9a794c812e0c42c1f1356eea16a
----
-|/data/skills-sh-resciencelab-opc-skills-banner-creator|
-
----
-stable_id: skills/skills-sh-resciencelab-opc-skills-banner-creator-b321459d
-type: skills
-title: skills-sh-resciencelab-opc-skills-banner-creator-b321459d
-summary: |-
-  # Banner Formats Reference
-  ## Platform-Specific Sizes
-  | Platform | Size (px) | Ratio | Notes |
-  |----------|-----------|-------|-------|
-  | **GitHub README** | 1280×640 | 2:1 | Most common for project banners |
-  | **Twitter/X Header** | 1500×500 | 3:1 | Profile header image |
-  | **LinkedIn Banner** | 1584×396 | 4:1 | Personal profile background |
-  | **LinkedIn Company** | 1128×191 | ~6:1 | Company page banner |
-  | **YouTube Channel** | 2560×1440 | 16:9 | Channel art (safe area: 1546×423) |
-  | **Facebook Cover** | 820×312 | ~2.6:1 | Personal profile |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ReScienceLab/opc-skills/main/skills/banner-creator/references/formats.md
-license: ""
-upstream_ref: https://skills.sh/resciencelab/opc-skills/banner-creator
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.235Z
-content_sha256: 71286bbaf6ae664977dcbcca899d13643ed5a9a794c812e0c42c1f1356eea16a
----
-|/data/skills-sh-resciencelab-opc-skills-banner-creator-b321459d|
-
----
-stable_id: skills/skills-sh-resciencelab-opc-skills-domain-hunter
-type: skills
-title: skills-sh-resciencelab-opc-skills-domain-hunter
-summary: >-
-  # Domain Registrar Reference
-
-  ## Recommended Registrars
-
-  | Registrar | Best For | Pros | Cons |
-
-  |-----------|----------|------|------|
-
-  | **Cloudflare** | At-cost pricing | No markup, same renewal price, free
-  privacy | Must add zone first |
-
-  | **Spaceship** | Cheapest prices | Often lowest .ai/.io prices, clean UI |
-  Newer company |
-
-  | **NameSilo** | Consistent pricing | Low renewal, bulk discounts | Basic UI |
-
-  | **Porkbun** | Budget friendly | Good prices, fun branding, free SSL |
-  Limited enterprise features |
-
-  | **Namecheap** | Features | Free WhoisGuard year 1, good support | Renewal
-  can be higher |
-
-  | **Dynadot** | Domain auctions | Good aftermarket, bulk tools | Interface
-  dated |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/resciencelab/opc-skills/HEAD/skills/domain-hunter/references/registrars.md
-license: ""
-upstream_ref: https://skills.sh/resciencelab/opc-skills/domain-hunter
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.351Z
-content_sha256: 3f36d8253a88fad4526356ade419c97393b075e7c4d3a288e519525be0463078
----
-|/data/skills-sh-resciencelab-opc-skills-domain-hunter|
 
 ---
 stable_id: skills/skills-sh-resciencelab-opc-skills-domain-hunter-6d172174
@@ -14400,7 +6486,7 @@ upstream_ref: https://skills.sh/resciencelab/opc-skills/domain-hunter
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:02.173Z
+retrieved_at: 2026-12-25T14:25:55.941Z
 content_sha256: 3f36d8253a88fad4526356ade419c97393b075e7c4d3a288e519525be0463078
 ---
 |/data/skills-sh-resciencelab-opc-skills-domain-hunter-6d172174|
@@ -14440,39 +6526,10 @@ upstream_ref: https://skills.sh/resciencelab/opc-skills/logo-creator
 github_stars: 480
 github_forks: 47
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:07.524Z
+retrieved_at: 2026-12-25T14:28:24.575Z
 content_sha256: 3586f209bc6f7f3e0addbeb289d240f3d0b13cfae654a33512b12ba1bd2df80e
 ---
 |/data/skills-sh-resciencelab-opc-skills-logo-creator|
-
----
-stable_id: skills/skills-sh-resciencelab-opc-skills-nanobanana
-type: skills
-title: skills-sh-resciencelab-opc-skills-nanobanana
-summary: |-
-  # Nano Banana Prompt Reference
-  ## Prompt Structure
-  A good prompt typically includes:
-  1. **Subject** - What to generate
-  2. **Style** - Artistic style or aesthetic
-  3. **Details** - Lighting, colors, composition
-  4. **Quality** - Resolution hints, professional quality
-  ## Categories
-  ### Pixel Art / 8-bit
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/resciencelab/opc-skills/HEAD/skills/nanobanana/references/prompts.md
-license: ""
-upstream_ref: https://skills.sh/resciencelab/opc-skills/nanobanana
-github_stars: 480
-github_forks: 47
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:08.210Z
-content_sha256: f48d19fe05684f799698b03b46178dc7f2003acc3407b6b78fe5f102de721b24
----
-|/data/skills-sh-resciencelab-opc-skills-nanobanana|
 
 ---
 stable_id: skills/skills-sh-resciencelab-opc-skills-seo-geo
@@ -14508,121 +6565,10 @@ upstream_ref: https://skills.sh/resciencelab/opc-skills/seo-geo
 github_stars: 606
 github_forks: 62
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:49.409Z
+retrieved_at: 2026-12-25T14:25:35.077Z
 content_sha256: 76f781cd26f929b87d943775db223523a444ef4c66e8ee143c4d9ccdb8850457
 ---
 |/data/skills-sh-resciencelab-opc-skills-seo-geo|
-
----
-stable_id: skills/skills-sh-resend-react-email-react-email
-type: skills
-title: skills-sh-resend-react-email-react-email
-summary: >-
-  # React Email Components Reference
-
-  Complete reference for all React Email components. All examples use the
-  Tailwind component for styling.
-
-  **Important:** Only import the components you need. Do not use components in
-  the code if you are not importing them.
-
-  ## Available Components
-
-  All components are imported from `react-email`:
-
-  - **Body** - A React component to wrap emails
-
-  - **Button** - A link that is styled to look like a button
-
-  - **CodeBlock** - Display code with a selected theme and regex highlighting
-  using Prism.js
-
-  - **CodeInline** - Display a predictable inline code HTML element that works
-  on all email clients
-
-  - **Column** - Display a column that separates content areas vertically in
-  your email (must be used with Row)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/resend/react-email/HEAD/skills/react-email/references/COMPONENTS.md
-license: ""
-upstream_ref: https://skills.sh/resend/react-email/react-email
-github_stars: 18106
-github_forks: 921
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:19.881Z
-content_sha256: c70a474382ec0a32711d9c56e28681adf8f1bad5bdb1d2f04b89c968a2c5fd21
----
-|/data/skills-sh-resend-react-email-react-email|
-
----
-stable_id: skills/skills-sh-rivet-dev-skills-sandbox-agent
-type: skills
-title: skills-sh-rivet-dev-skills-sandbox-agent
-summary: |-
-  # llms.txt
-  > Source: `sandbox-agent/docs/content/docs/ai/llms-txt.mdx`
-  > Canonical URL: https://rivet.dev/sandbox-agent/docs/ai/llms-txt
-  > Description: LLM-friendly documentation manifests.
-  ---
-  Mintlify publishes `llms.txt` and `llms-full.txt` for this documentation site.
-  Access them at:
-  ```
-  https://rivet.dev/sandbox-agent/docs/llms.txt
-  https://rivet.dev/sandbox-agent/docs/llms-full.txt
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/rivet-dev/skills/HEAD/skills/sandbox-agent/references/ai/llms-txt.md
-license: ""
-upstream_ref: https://skills.sh/rivet-dev/skills/sandbox-agent
-github_stars: 6
-github_forks: 2
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:20.339Z
-content_sha256: b0bc6f55671066206c1295729c1065510da253fc67013c9fa822f5a4fbdcd9c8
----
-|/data/skills-sh-rivet-dev-skills-sandbox-agent|
-
----
-stable_id: skills/skills-sh-samhvw8-dot-claude-ui-design-system
-type: skills
-title: skills-sh-samhvw8-dot-claude-ui-design-system
-summary: >-
-  # Design Token Architecture
-
-  ## Three-Tier Token System (Industry Standard)
-
-  Based on USWDS, IBM Carbon, and Shopify Polaris patterns.
-
-  ### Tier 1: Primitive Tokens (Foundation Layer)
-
-  - Raw design values without context
-
-  - Examples: `gray-50`, `gray-900`, `spacing-4`, `font-sans`
-
-  - Purpose: "The most basic form of tokens, reducing infinite possibilities to
-  a select few"
-
-  - Never reference other tokens
-
-  - Immutable across themes
-
-  ### Tier 2: Semantic Tokens (Context Layer)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/samhvw8/dot-claude/HEAD/skills/ui-design-system/references/DESIGN_TOKENS.md
-license: ""
-upstream_ref: https://skills.sh/samhvw8/dot-claude/ui-design-system
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:36.902Z
-content_sha256: 8d12d8d26d288f383e36dabea1cda9f1a9bbd96b6d8d23b7e364403dd2cb5c8f
----
-|/data/skills-sh-samhvw8-dot-claude-ui-design-system|
 
 ---
 stable_id: skills/skills-sh-shadcn-ui-shadcn
@@ -14658,106 +6604,10 @@ upstream_ref: https://skills.sh/shadcn/ui/shadcn
 github_stars: 110214
 github_forks: 8267
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:48.588Z
+retrieved_at: 2026-12-25T14:25:33.988Z
 content_sha256: f88fbd72dff862805b786dc7d7e4c74c83030fc278c5b97c993e4e665001798c
 ---
 |/data/skills-sh-shadcn-ui-shadcn|
-
----
-stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-active-directory-attacks
-type: skills
-title: skills-sh-sickn33-antigravity-awesome-skills-active-directory-attacks
-summary: >-
-  # Advanced AD trust-boundary reference
-
-  Use only within the root skill's explicit confirmation gate. This is a review
-  checklist, not an instruction to extract credentials or deploy persistence.
-  All active testing belongs in an owner-approved synthetic lab.
-
-  ## Delegation
-
-  - Unconstrained delegation: inspect effective configuration and whether a
-  delegatable principal actually authenticates to the service. A TGT is not
-  guaranteed for every authentication; account protections and protocol behavior
-  matter. Do not coerce a real controller or collect other users' tickets.
-
-  - Constrained delegation: inspect allowed service principals, protocol
-  transition and the delegating identity's actual credentials/permissions. A
-  listed target alone does not demonstrate arbitrary impersonation.
-
-  - Resource-based constrained delegation: inspect who can write the target's
-  delegation descriptor and which principals are allowed. Creating a machine or
-  changing the descriptor is a persistent directory mutation, not
-  reconnaissance. Preserve the original descriptor and use a synthetic account
-  if a lab change is authorized.
-
-  ## GPO control
-
-  Trace effective edit/ownership rights, GPO links, filtering, target OU and
-  policy application. A writable GPO can imply significant risk, but actual
-  affected computers/users and resulting privileges must be established. Do not
-  add admin users, immediate tasks or disguised update jobs as a routine proof.
-  Use an inert lab policy marker and verify removal/application afterward.
-
-  ## RODC
-
-  Inspect password-replication policy, filtered attribute set, cached/revealed
-  principals and effective rights for the actual configuration. Do not assume
-  all sensitive attributes or all users are automatically excluded or that every
-  RODC key enables unrestricted domain impersonation. RODC key/credential
-  disclosure is incident material; avoid acquiring it for a checklist.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/active-directory-attacks/references/advanced-attacks.md
-license: ""
-upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/active-directory-attacks
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:03.337Z
-content_sha256: f5e12b3c982b1cef082787bb12528d3183161bbebf8f0e15fbca148bfa2a2d44
----
-|/data/skills-sh-sickn33-antigravity-awesome-skills-active-directory-attacks|
-
----
-stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-app-builder
-type: skills
-title: skills-sh-sickn33-antigravity-awesome-skills-app-builder
-summary: >-
-  ---
-
-  name: nextjs-fullstack
-
-  description: Next.js full-stack template principles. App Router, Prisma,
-  Tailwind.
-
-  ---
-
-  # Next.js Full-Stack Template
-
-  ## Tech Stack
-
-  | Component | Technology |
-
-  |-----------|------------|
-
-  | Framework | Next.js 14 (App Router) |
-
-  | Language | TypeScript |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/HEAD/skills/app-builder/templates/nextjs-fullstack/TEMPLATE.md
-license: ""
-upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/app-builder
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:11.458Z
-content_sha256: ab1216024dafc747c61a5aa1164ea3d1b278eb7f92381cd8a5ca93e41f2bc81c
----
-|/data/skills-sh-sickn33-antigravity-awesome-skills-app-builder|
 
 ---
 stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-aws-penetration-testing
@@ -14793,133 +6643,10 @@ upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/aws-penetrati
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.386Z
+retrieved_at: 2026-12-25T14:26:07.638Z
 content_sha256: 1addcca71a17ec7cef0565ed37b43e3cee90b9b23fe5a80d03a0acfa7741c9bc
 ---
 |/data/skills-sh-sickn33-antigravity-awesome-skills-aws-penetration-testing|
-
----
-stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-cloud-penetration-testing
-type: skills
-title: skills-sh-sickn33-antigravity-awesome-skills-cloud-penetration-testing
-summary: >-
-  # Advanced Cloud Pentesting Scripts
-
-  Reference: [Cloud Pentesting Cheatsheet by Beau
-  Bullock](https://github.com/dafthack/CloudPentestCheatsheets)
-
-  ## Scope and handling
-
-  The all-subscription loops below are templates, not permission to broaden the
-  engagement. Replace discovery with an explicit authorized
-  subscription/resource allowlist and private output directory. Runbooks, job
-  output, function settings and ScoutSuite exports may contain secrets; redact
-  before reporting. Service-principal resets, new users and role assignments can
-  break access or create persistence: document a path without executing it
-  unless a separate lab mutation plan and cleanup are approved. Old
-  module/API/JSON schemas must be checked before use.
-
-  ## Azure Automation Runbooks
-
-  ### Export All Runbooks from All Subscriptions
-
-  ```powershell
-
-  $subs = Get-AzSubscription
-
-  Foreach($s in $subs){
-      $subscriptionid = $s.SubscriptionId
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/cloud-penetration-testing/references/advanced-cloud-scripts.md
-license: ""
-upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/cloud-penetration-testing
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.322Z
-content_sha256: 87fd4cd420c6e9c49be150b9cc28fa36e980e6c2626da67bbf6b1ee40067e5e9
----
-|/data/skills-sh-sickn33-antigravity-awesome-skills-cloud-penetration-testing|
-
----
-stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-playwright-skill
-type: skills
-title: skills-sh-sickn33-antigravity-awesome-skills-playwright-skill
-summary: >-
-  # Playwright Skill - Selected API Patterns
-
-  This document contains the selected Playwright API patterns and advanced
-  patterns. For quick-start execution patterns, see [SKILL.md](SKILL.md).
-
-  ## Table of Contents
-
-  - [Installation & Setup](#installation--setup)
-
-  - [Core Patterns](#core-patterns)
-
-  - [Selectors & Locators](#selectors--locators)
-
-  - [Common Actions](#common-actions)
-
-  - [Waiting Strategies](#waiting-strategies)
-
-  - [Assertions](#assertions)
-
-  - [Page Object Model](#page-object-model-pom)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/HEAD/skills/playwright-skill/API_REFERENCE.md
-license: ""
-upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/playwright-skill
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.135Z
-content_sha256: f7970d98b2898548d9b68398cde8947b9ad37b1f03924d356bd202c29c8d2371
----
-|/data/skills-sh-sickn33-antigravity-awesome-skills-playwright-skill|
-
----
-stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-skill-developer
-type: skills
-title: skills-sh-sickn33-antigravity-awesome-skills-skill-developer
-summary: >-
-  # skill-rules.json - Complete Reference
-
-  Complete schema and configuration reference for
-  `.claude/skills/skill-rules.json`.
-
-  ## Table of Contents
-
-  - [File Location](#file-location)
-
-  - [Complete TypeScript Schema](#complete-typescript-schema)
-
-  - [Field Guide](#field-guide)
-
-  - [Example: Guardrail Skill](#example-guardrail-skill)
-
-  - [Example: Domain Skill](#example-domain-skill)
-
-  - [Validation](#validation)
-
-  ---
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/HEAD/skills/skill-developer/SKILL_RULES_REFERENCE.md
-license: ""
-upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/skill-developer
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.936Z
-content_sha256: 63fd872db92ec29919eb18fe0a788ef6b8b2fc37a5174b5018a4b05b8f091329
----
-|/data/skills-sh-sickn33-antigravity-awesome-skills-skill-developer|
 
 ---
 stable_id: skills/skills-sh-sickn33-antigravity-awesome-skills-vulnerability-scanner
@@ -14956,7 +6683,7 @@ upstream_ref: https://skills.sh/sickn33/antigravity-awesome-skills/vulnerability
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.860Z
+retrieved_at: 2026-12-25T14:26:10.621Z
 content_sha256: f058b24a658b4cab508c5a25365f963a367c49803cc6a8f0d776bccc71ae037a
 ---
 |/data/skills-sh-sickn33-antigravity-awesome-skills-vulnerability-scanner|
@@ -14996,50 +6723,10 @@ upstream_ref: https://skills.sh/softaworks/agent-toolkit/c4-architecture
 github_stars: 1144
 github_forks: 86
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.551Z
+retrieved_at: 2026-12-25T14:25:47.086Z
 content_sha256: 608b39dd6ece1c2d4367fb06f3bd7d190332291e279391bfedb82f4749ced414
 ---
 |/data/skills-sh-softaworks-agent-toolkit-c4-architecture|
-
----
-stable_id: skills/skills-sh-softaworks-agent-toolkit-difficult-workplace-conversations
-type: skills
-title: skills-sh-softaworks-agent-toolkit-difficult-workplace-conversations
-summary: >-
-  # Difficult Conversation Framework
-
-  Complete guide to the three-phase framework for challenging workplace
-  conversations.
-
-  ## The Three Phases in Depth
-
-  ### Phase 1: Preparation (40% of Success)
-
-  Most difficult conversations fail before they start. Thorough preparation
-  dramatically improves outcomes.
-
-  #### Step 1: Clarify the Facts
-
-  ##### What happened? (Objective)
-
-  Write down only observable facts:
-
-  - What did you see or hear?
-
-  - When and where did it happen?
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/softaworks/agent-toolkit/HEAD/skills/difficult-workplace-conversations/references/conversation-framework.md
-license: ""
-upstream_ref: https://skills.sh/softaworks/agent-toolkit/difficult-workplace-conversations
-github_stars: 1144
-github_forks: 86
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.625Z
-content_sha256: 7bde1cefd202a596a383e612c8bbe9746ff38fe60fbb982b087ce98b244b3139
----
-|/data/skills-sh-softaworks-agent-toolkit-difficult-workplace-conversations|
 
 ---
 stable_id: skills/skills-sh-softaworks-agent-toolkit-gepetto
@@ -15065,49 +6752,10 @@ upstream_ref: https://skills.sh/softaworks/agent-toolkit/gepetto
 github_stars: 716
 github_forks: 56
 github_is_organization: true
-retrieved_at: 2026-12-24T14:33:05.845Z
+retrieved_at: 2026-12-25T14:28:22.421Z
 content_sha256: d219729ce530953d53aeb0a0831567a577981ee79df4f713c01845ced6214163
 ---
 |/data/skills-sh-softaworks-agent-toolkit-gepetto|
-
----
-stable_id: skills/skills-sh-softaworks-agent-toolkit-meme-factory
-type: skills
-title: skills-sh-softaworks-agent-toolkit-meme-factory
-summary: >-
-  # The Complete Practical Guide to Memes in Markdown Blog Posts
-
-  *A comprehensive toolbox for creating textual and image memes in
-  Markdown-based blogs (MkDocs, Jekyll, Hugo, Astro, etc.)*
-
-  ---
-
-  ## 📖 Table of Contents
-
-  1. [Why Markdown for Memes?](#why-markdown-for-memes)
-
-  2. [Core Markdown Techniques](#core-markdown-techniques)
-
-  3. [Layout Patterns for Text Memes](#layout-patterns-for-text-memes)
-
-  4. [Textual Meme Formats](#textual-meme-formats)
-
-  5. [Image Memes via Pure URL](#image-memes-via-pure-url)
-
-  6. [Mixing Text + Image Memes](#mixing-text--image-memes)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/softaworks/agent-toolkit/HEAD/skills/meme-factory/references/markdown-memes-guide.md
-license: ""
-upstream_ref: https://skills.sh/softaworks/agent-toolkit/meme-factory
-github_stars: 672
-github_forks: 53
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:19.676Z
-content_sha256: 6dd8e5fcc6d674a6abd592ef8f87455b6557fbf59d13608d2dfc5599df47d11e
----
-|/data/skills-sh-softaworks-agent-toolkit-meme-factory|
 
 ---
 stable_id: skills/skills-sh-softaworks-agent-toolkit-mermaid-diagrams
@@ -15141,39 +6789,10 @@ upstream_ref: https://skills.sh/softaworks/agent-toolkit/mermaid-diagrams
 github_stars: 1144
 github_forks: 86
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.214Z
+retrieved_at: 2026-12-25T14:25:46.565Z
 content_sha256: 5eba3606f37be8409843826901f0c846a1bd4796e2e9145c787d4e5ba1646ce3
 ---
 |/data/skills-sh-softaworks-agent-toolkit-mermaid-diagrams|
-
----
-stable_id: skills/skills-sh-softaworks-agent-toolkit-qa-test-planner
-type: skills
-title: skills-sh-softaworks-agent-toolkit-qa-test-planner
-summary: |-
-  # Test Case Templates
-  Standard templates for creating consistent, comprehensive test cases.
-  ---
-  ## Standard Test Case Template
-  ```markdown
-  ## TC-[ID]: [Test Case Title]
-  **Priority:** P0 (Critical) | P1 (High) | P2 (Medium) | P3 (Low)
-  **Type:** Functional | UI | Integration | Regression | Performance | Security
-  **Status:** Not Run | Pass | Fail | Blocked | Skipped
-  **Estimated Time:** X minutes
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/softaworks/agent-toolkit/HEAD/skills/qa-test-planner/references/test_case_templates.md
-license: ""
-upstream_ref: https://skills.sh/softaworks/agent-toolkit/qa-test-planner
-github_stars: 672
-github_forks: 53
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:19.598Z
-content_sha256: 42072c5db347039476bd1d045e5f7124018d50c4fd48a0d30cb3aceeb301ff68
----
-|/data/skills-sh-softaworks-agent-toolkit-qa-test-planner|
 
 ---
 stable_id: skills/skills-sh-softaworks-agent-toolkit-react-dev
@@ -15206,75 +6825,10 @@ upstream_ref: https://skills.sh/softaworks/agent-toolkit/react-dev
 github_stars: 1144
 github_forks: 86
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.822Z
+retrieved_at: 2026-12-25T14:25:47.526Z
 content_sha256: 385551bdf34ca46da9241299cc3850b801e98087f8a192c872691d3209d90738
 ---
 |/data/skills-sh-softaworks-agent-toolkit-react-dev|
-
----
-stable_id: skills/skills-sh-softaworks-agent-toolkit-react-useeffect
-type: skills
-title: skills-sh-softaworks-agent-toolkit-react-useeffect
-summary: |-
-  # useEffect Anti-Patterns
-  ## 1. Redundant State for Derived Values
-  ```tsx
-  // BAD: Extra state + Effect for derived value
-  function Form() {
-    const [firstName, setFirstName] = useState('Taylor');
-    const [lastName, setLastName] = useState('Swift');
-    const [fullName, setFullName] = useState('');
-    useEffect(() => {
-      setFullName(firstName + ' ' + lastName);
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/softaworks/agent-toolkit/HEAD/skills/react-useeffect/anti-patterns.md
-license: ""
-upstream_ref: https://skills.sh/softaworks/agent-toolkit/react-useeffect
-github_stars: 672
-github_forks: 53
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:19.744Z
-content_sha256: 69146321260d67972646ba3cc98465d516431f543c4908cc60c2d60886a8dda9
----
-|/data/skills-sh-softaworks-agent-toolkit-react-useeffect|
-
----
-stable_id: skills/skills-sh-softaworks-agent-toolkit-session-handoff
-type: skills
-title: skills-sh-softaworks-agent-toolkit-session-handoff
-summary: >-
-  # Handoff Template
-
-  Use this template structure when creating handoff documents. The smart
-  scaffold script will pre-fill metadata sections; complete the remaining
-  sections based on session context.
-
-  ## Table of Contents
-
-  - [Session Metadata](#session-metadata)
-
-  - [Current State Summary](#current-state-summary)
-
-  - [Codebase Understanding](#codebase-understanding)
-    - [Architecture Overview](#architecture-overview)
-    - [Critical Files](#critical-files)
-    - [Key Patterns Discovered](#key-patterns-discovered)
-  - [Work Completed](#work-completed)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/softaworks/agent-toolkit/HEAD/skills/session-handoff/references/handoff-template.md
-license: ""
-upstream_ref: https://skills.sh/softaworks/agent-toolkit/session-handoff
-github_stars: 1144
-github_forks: 86
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:56.487Z
-content_sha256: 35492711db3a903cf431fe221b82b2d79e3e18aa9d9900dfc3685ee202e3e0e9
----
-|/data/skills-sh-softaworks-agent-toolkit-session-handoff|
 
 ---
 stable_id: skills/skills-sh-stripe-ai-stripe-best-practices
@@ -15300,80 +6854,10 @@ upstream_ref: https://skills.sh/stripe/ai/stripe-best-practices
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:58.218Z
+retrieved_at: 2026-12-25T14:25:50.890Z
 content_sha256: 5797b68695e6a542b17f92efd086dda970d64336ad910100c811e8415ef21586
 ---
 |/data/skills-sh-stripe-ai-stripe-best-practices|
-
----
-stable_id: skills/skills-sh-supercent-io-skills-template-codebase-search
-type: skills
-title: skills-sh-supercent-io-skills-template-codebase-search
-summary: |-
-  ## User Guide
-  This guide is intended to give an elementary description of ripgrep and an
-  overview of its capabilities. This guide assumes that ripgrep is
-  [installed](README.md#installation)
-  and that readers have passing familiarity with using command line tools. This
-  also assumes a Unix-like system, although most commands are probably easily
-  translatable to any command line shell environment.
-  ### Table of Contents
-  * [Basics](#basics)
-  * [Recursive search](#recursive-search)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/BurntSushi/ripgrep/master/GUIDE.md
-license: ""
-upstream_ref: https://skills.sh/supercent-io/skills-template/codebase-search
-github_stars: 61172
-github_forks: 2438
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:50.939Z
-content_sha256: 97b449c077d11ffbbcf33dae3449850fec880004179ccd5e0468c92ac4b5e911
----
-|/data/skills-sh-supercent-io-skills-template-codebase-search|
-
----
-stable_id: skills/skills-sh-supercent-io-skills-template-llm-monitoring-dashboard
-type: skills
-title: skills-sh-supercent-io-skills-template-llm-monitoring-dashboard
-summary: >-
-  # Guide: Adding Support for New Models
-
-  This guide will help you add support for a new LLM model/provider to
-  prompt-tokens.
-
-  > **Important**: Before starting, please review the [Rust Best
-  Practices](../OPEN_SOURCE_PLAN.md#-rust-best-practices) section to ensure your
-  code follows project standards.
-
-  ## Overview
-
-  Adding a new model involves:
-
-  1. Understanding the model's tokenizer
-
-  2. Implementing the `Tokenizer` trait
-
-  3. Registering the model in the registry
-
-  4. Adding pricing information
-
-  5. Writing tests
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/nooscraft/tokuin/main/ADDING_MODELS_GUIDE.md
-license: ""
-upstream_ref: https://skills.sh/supercent-io/skills-template/llm-monitoring-dashboard
-github_stars: 129
-github_forks: 3
-github_is_organization: false
-retrieved_at: 2026-12-24T14:31:54.706Z
-content_sha256: 1975b4cb7f02dafe3cbd299b52918bcf4cfb37e5823d59ea7f8720a52d001922
----
-|/data/skills-sh-supercent-io-skills-template-llm-monitoring-dashboard|
 
 ---
 stable_id: skills/skills-sh-supercent-io-skills-template-plannotator
@@ -15399,48 +6883,10 @@ upstream_ref: https://skills.sh/supercent-io/skills-template/plannotator
 github_stars: 3402
 github_forks: 204
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:51.398Z
+retrieved_at: 2026-12-25T14:25:37.872Z
 content_sha256: 7489263be9c4a8612decef80bdcb756e6ff283fdc34999e71cffab3c8b6fa203
 ---
 |/data/skills-sh-supercent-io-skills-template-plannotator|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-address-sanitizer
-type: skills
-title: skills-sh-trailofbits-skills-address-sanitizer
-summary: >-
-  # What makes a good fuzz target
-
-  This document explains the concept of a *fuzz target* and
-
-  gives advice on how to make your fuzz targets really good.
-
-  # Basics
-
-  A *fuzz target* is a function that accepts an array of bytes and does
-  something interesting with these bytes using the API under test.
-
-  We define a specific signature for fuzz targets:
-
-  ```cpp
-
-  // fuzz_target.cc
-
-  extern "C" int LLVMFuzzerTestOneInput(const uint8_t *Data, size_t Size) {
-    DoSomethingInterestingWithMyAPI(Data, Size);
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/google/fuzzing/master/docs/good-fuzz-target.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/address-sanitizer
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.493Z
-content_sha256: 27557aaef97cc5f580f247e803eea591e7f8006f55b1beb5acb2d7ebcf6c64fa
----
-|/data/skills-sh-trailofbits-skills-address-sanitizer|
 
 ---
 stable_id: skills/skills-sh-trailofbits-skills-aflpp
@@ -15472,52 +6918,10 @@ upstream_ref: https://skills.sh/trailofbits/skills/aflpp
 github_stars: 6326
 github_forks: 1262
 github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.485Z
+retrieved_at: 2026-12-25T14:26:29.372Z
 content_sha256: 52dc5a3ae5119d7b8584c2bf0bfb0504e2a41129d6b30b0020e42bb54a1459c1
 ---
 |/data/skills-sh-trailofbits-skills-aflpp|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-atheris
-type: skills
-title: skills-sh-trailofbits-skills-atheris
-summary: >-
-  # Using Instrumentation with Atheris and Native Extensions
-
-  In order for native fuzzing to be effective, your native extensions must be
-  built with Clang, using the argument `-fsanitize=fuzzer-no-link` (and
-  optionally other sanitizers).
-
-  ## Step 1: Compiling your Extension
-
-  While this doesn't work for every extension and build system, if you are using
-
-  setuptools, you can typically compile a sanitized extension like this:
-
-  ```
-
-  CC="/usr/bin/clang" CFLAGS="-fsanitize=address,fuzzer-no-link"
-  CXX="/usr/bin/clang++" CXXFLAGS="-fsanitize=address,fuzzer-no-link"
-  LDSHARED="/usr/bin/clang -shared" pip3 install .
-
-  ```
-
-  Here, `address` means Address Sanitizer. You can also use `undefined` for the
-
-  Undefined Behavior Sanitizer.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/google/atheris/master/native_extension_fuzzing.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/atheris
-github_stars: 1588
-github_forks: 119
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.409Z
-content_sha256: a0e6d407dee1c72505af1c5349a58c29b71dfa3c092f55ecc3b6108278b1b58b
----
-|/data/skills-sh-trailofbits-skills-atheris|
 
 ---
 stable_id: skills/skills-sh-trailofbits-skills-audit-context-building
@@ -15554,93 +6958,10 @@ upstream_ref: https://skills.sh/trailofbits/skills/audit-context-building
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.286Z
+retrieved_at: 2026-12-25T14:28:25.123Z
 content_sha256: 3351010d83b61bfb34a0359498f153817fdfa6528cead54536b06e035ff2399c
 ---
 |/data/skills-sh-trailofbits-skills-audit-context-building|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-code-maturity-assessor
-type: skills
-title: skills-sh-trailofbits-skills-code-maturity-assessor
-summary: >-
-  ## The 9 Categories
-
-  ### 1. ARITHMETIC
-
-  **Focus**: Overflow protection, precision handling, formula specification,
-  edge case testing
-
-  **I'll analyze**:
-
-  - Overflow protection mechanisms (Solidity 0.8, SafeMath, checked_*,
-  saturating_*)
-
-  - Unchecked arithmetic blocks and documentation
-
-  - Division/rounding operations
-
-  - Arithmetic in critical functions (balances, rewards, fees)
-
-  - Test coverage for arithmetic edge cases
-
-  - Arithmetic specification documents
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/building-secure-contracts/skills/code-maturity-assessor/resources/ASSESSMENT_CRITERIA.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/code-maturity-assessor
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.935Z
-content_sha256: 0ffe131842b209de7910cc2ac77fc1e2cdea1e16455bfba79505c8ba8179009f
----
-|/data/skills-sh-trailofbits-skills-code-maturity-assessor|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-codeql
-type: skills
-title: skills-sh-trailofbits-skills-codeql
-summary: >-
-  # Build Database Workflow
-
-  Create high-quality CodeQL databases by trying build methods in sequence until
-  one produces good results.
-
-  ## Overview
-
-  What matters is which build modes a language accepts, not whether it is
-  interpreted.
-
-  Go is compiled but has no `none` mode; C# and Java are compiled and do.
-  Confirm against
-
-  your own CLI with `codeql database create --help`, and note its `none` list is
-
-  incomplete — it omits C/C++ and Rust, both of which do support `none`
-  (2.25.6).
-
-  ### No build needed (Python, JavaScript/TypeScript, Ruby)
-
-  - CodeQL extracts source directly
-
-  - **Exclusion config supported** — use `--codescanning-config` to skip
-  irrelevant files
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/static-analysis/skills/codeql/workflows/build-database.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/codeql
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:20.754Z
-content_sha256: 06794bb67182303b0c81d30b3772531537d9f986b7b2cbe2a9ffa4b4f3e230ba
----
-|/data/skills-sh-trailofbits-skills-codeql|
 
 ---
 stable_id: skills/skills-sh-trailofbits-skills-constant-time-analysis
@@ -15677,7 +6998,7 @@ upstream_ref: https://skills.sh/trailofbits/skills/constant-time-analysis
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.385Z
+retrieved_at: 2026-12-25T14:28:26.714Z
 content_sha256: 7c6f69897fc9629c4f26011507685e6cb4b79f1e1881f6f3a23d8e136f1d42fb
 ---
 |/data/skills-sh-trailofbits-skills-constant-time-analysis|
@@ -15716,50 +7037,10 @@ upstream_ref: https://skills.sh/trailofbits/skills/differential-review
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:14.895Z
+retrieved_at: 2026-12-25T14:26:18.894Z
 content_sha256: 16b335d24cf2145e3dc4a37f50056550d29db2efa20e6df78fec95ec1e6fb0b4
 ---
 |/data/skills-sh-trailofbits-skills-differential-review|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-firebase-apk-scanner
-type: skills
-title: skills-sh-trailofbits-skills-firebase-apk-scanner
-summary: >-
-  # Firebase Security Vulnerability Patterns
-
-  Detailed vulnerability patterns, exploitation techniques, and audit checklists
-  for Firebase implementations in mobile applications.
-
-  ---
-
-  ## 1. OPEN EMAIL/PASSWORD SIGNUP (Critical)
-
-  **The Problem:** Firebase Authentication allows anyone to create accounts via
-  the Identity Toolkit API, even if the app UI doesn't expose registration.
-
-  **Vulnerable Configuration:**
-
-  ```
-
-  Firebase Console → Authentication → Sign-in method → Email/Password: Enabled
-
-  ```
-
-  **Exploitation:**
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/firebase-apk-scanner/skills/firebase-apk-scanner/references/vulnerabilities.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/firebase-apk-scanner
-github_stars: 2952
-github_forks: 236
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.216Z
-content_sha256: 7ae89875a6e0f5a0dfc0da6172f1bdfe6d2719e66dcea6b94c62158d5e9ae1fa
----
-|/data/skills-sh-trailofbits-skills-firebase-apk-scanner|
 
 ---
 stable_id: skills/skills-sh-trailofbits-skills-guidelines-advisor
@@ -15785,293 +7066,10 @@ upstream_ref: https://skills.sh/trailofbits/skills/guidelines-advisor
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.515Z
+retrieved_at: 2026-12-25T14:28:25.892Z
 content_sha256: 951352a5e7c3afa717ed62770ae1b7c152c4792480e3beebefc68f9c96d2a46c
 ---
 |/data/skills-sh-trailofbits-skills-guidelines-advisor|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-harness-writing
-type: skills
-title: skills-sh-trailofbits-skills-harness-writing
-summary: >-
-  # Structure-Aware Fuzzing with libFuzzer
-
-  Generation-based fuzzers usually target a single input type, generating inputs
-
-  according to a pre-defined grammar. Good examples of such fuzzers are
-
-  [csmith](https://github.com/csmith-project/csmith/) (generates valid C
-  programs)
-
-  and
-
-  [Peach](https://peachtech.gitlab.io/peach-fuzzer-community/WhatIsPeach.html)
-
-  (generates inputs of any type, but requires such a
-
-  type to be expressed as a grammar definition).
-
-  Coverage-guided mutation-based fuzzers, such as
-
-  [libFuzzer](http://libfuzzer.info) or
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/google/fuzzing/master/docs/structure-aware-fuzzing.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/harness-writing
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.442Z
-content_sha256: 8d02acadc413ae8aca770761382c32a0d468a4616ecca91bcabe171c0c89587a
----
-|/data/skills-sh-trailofbits-skills-harness-writing|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-modern-python
-type: skills
-title: skills-sh-trailofbits-skills-modern-python
-summary: >-
-  # prek: Fast Pre-commit Hooks
-
-  [prek](https://github.com/j178/prek) is a fast, Rust-native drop-in
-  replacement for pre-commit. It uses the same `.pre-commit-config.yaml` format
-  and is fully compatible with existing configurations.
-
-  ## Why prek over pre-commit?
-
-  | Feature | prek | pre-commit |
-
-  |---------|------|------------|
-
-  | Speed | ~7x faster hook installation | Slower |
-
-  | Dependencies | Single binary, no runtime needed | Requires Python |
-
-  | Disk usage | Shared toolchains between hooks | Isolated environments |
-
-  | Parallelism | Parallel repo cloning and hook execution | Sequential |
-
-  | Python management | Uses uv automatically | Manual Python setup |
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/modern-python/skills/modern-python/references/prek.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/modern-python
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.127Z
-content_sha256: 4be1c181c71aab64ba58573242a1c451d576a5c61ceeb400bb5827f4e1f9532a
----
-|/data/skills-sh-trailofbits-skills-modern-python|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-ossfuzz
-type: skills
-title: skills-sh-trailofbits-skills-ossfuzz
-summary: |-
-  # [xpdf](https://storage.googleapis.com/oss-fuzz-introspector/xpdf/inspector-report/20220321/fuzz_report.html)
-  Introspector report: [link](https://storage.googleapis.com/oss-fuzz-introspector/xpdf/inspector-report/20220321/fuzz_report.html)
-  A [previous blog post by Project Zero](https://googleprojectzero.blogspot.com/2021/12/a-deep-dive-into-nso-zero-click.html)
-  details a vulnerability exploited by NSO to hack iOS users in xpdf. This vulnerability is in the `JBIG2Stream::readTextRegionSeg`
-  function in xpdf.
-  xpdf is integrated into OSS-Fuzz, but the existing fuzzing did not cover [`JBIG2Stream::readTextRegionSeg`](https://storage.googleapis.com/oss-fuzz-coverage/xpdf/reports/20220331/linux/src/xpdf-4.03/xpdf/JBIG2Stream.cc.html#L1953).
-  As shown in Figure 1, in the "Optimal target analysis" section of Fuzz Introspector report for xpdf, the
-  second function suggested is `JBIG2Stream::reset()`.
-  The main function called by `JBIG2Stream::reset()` is `JBIG2Stream::readSegments`.
-  `readSegments` actually calls the vulnerable function `readTextRegionSeg`.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ossf/fuzz-introspector/main/doc/CaseStudies.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/ossfuzz
-github_stars: 447
-github_forks: 81
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.281Z
-content_sha256: d56091780455026c0e196ef220a339b081bada399e43384d3d85578210591297
----
-|/data/skills-sh-trailofbits-skills-ossfuzz|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-secure-workflow-guide
-type: skills
-title: skills-sh-trailofbits-skills-secure-workflow-guide
-summary: |-
-  ## The 5-Step Workflow
-  ### Step 1: Check for Known Security Issues
-  I'll run Slither with 70+ built-in detectors:
-  ```bash
-  slither . --exclude-dependencies
-  ```
-  Then I'll:
-  - Parse findings by severity
-  - Explain each issue with file references
-  - Recommend fixes
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/building-secure-contracts/skills/secure-workflow-guide/resources/WORKFLOW_STEPS.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/secure-workflow-guide
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:07.434Z
-content_sha256: 8b048011407a9a123a01ba4548b62a944f8cd5f271e4e0cdfe58b09583bd9291
----
-|/data/skills-sh-trailofbits-skills-secure-workflow-guide|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-semgrep
-type: skills
-title: skills-sh-trailofbits-skills-semgrep
-summary: >-
-  # Scan Modes Reference
-
-  ## Mode: Run All
-
-  Full scan with all rulesets and severity levels. Current default behavior. No
-  filtering applied — all findings are reported and triaged.
-
-  ## Mode: Important Only
-
-  Focused on high-confidence security vulnerabilities. Excludes code quality,
-  best practices, and low-confidence audit findings.
-
-  ### Pre-Filter: CLI Severity Flag
-
-  Add these flags to every `semgrep` command:
-
-  ```bash
-
-  --severity WARNING --severity ERROR
-
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/static-analysis/skills/semgrep/references/scan-modes.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/semgrep
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:06.669Z
-content_sha256: 99ed0ffb9e9ee68bcb175da469f1310f28f96e356c69c65918a0afc430027d3d
----
-|/data/skills-sh-trailofbits-skills-semgrep|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-sharp-edges
-type: skills
-title: skills-sh-trailofbits-skills-sharp-edges
-summary: |-
-  # Configuration Security Patterns
-  Dangerous configuration patterns that enable security failures.
-  ## Zero/Empty/Null Semantics
-  ### The Lifetime Zero Problem
-  ```yaml
-  # What does 0 mean?
-  session_timeout: 0    # Infinite timeout? Immediate expiry? Disabled?
-  token_lifetime: 0     # Never expires? Already expired? Use default?
-  max_attempts: 0       # No attempts allowed? Unlimited attempts?
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/sharp-edges/skills/sharp-edges/references/config-patterns.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/sharp-edges
-github_stars: 2952
-github_forks: 236
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.034Z
-content_sha256: 1d99f2716f7bef18efe71015ce0c56e0f4961c042faa503d796d6d4d1626fdc6
----
-|/data/skills-sh-trailofbits-skills-sharp-edges|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-solana-vulnerability-scanner
-type: skills
-title: skills-sh-trailofbits-skills-solana-vulnerability-scanner
-summary: >-
-  ### 6.1 ARBITRARY CPI (Cross-Program Invocation) ⚠️ CRITICAL
-
-  **Description**: Using `invoke()` or `invoke_signed()` with user-controlled
-  program IDs allows attackers to call malicious programs instead of the
-  intended program.
-
-  **Detection Patterns**:
-
-  ```rust
-
-  // VULNERABLE: User-provided program ID without validation
-
-  pub fn transfer_tokens(
-      ctx: Context<TransferTokens>,
-      amount: u64,
-  ) -> Result<()> {
-      // User provides token_program account
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/building-secure-contracts/skills/solana-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/solana-vulnerability-scanner
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.664Z
-content_sha256: 15e16aaf36eb2d8edad7586dd59968723327798848ee966baa6fef5edb2abb7e
----
-|/data/skills-sh-trailofbits-skills-solana-vulnerability-scanner|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-substrate-vulnerability-scanner
-type: skills
-title: skills-sh-trailofbits-skills-substrate-vulnerability-scanner
-summary: >-
-  # Substrate Vulnerability Patterns (7 Patterns)
-
-  This document contains detailed descriptions, detection patterns, and
-  mitigations for 7 critical Substrate/FRAME vulnerabilities.
-
-  ---
-
-  ## 6.1 ARITHMETIC OVERFLOW ⚠️ CRITICAL
-
-  **Description**: Primitive integer types wrap in release mode instead of
-  panicking on overflow/underflow. In debug mode they panic, but production
-  builds silently produce incorrect values.
-
-  **Detection Patterns**:
-
-  ```rust
-
-  // VULNERABLE: Direct arithmetic on primitive types
-
-  #[pallet::call]
-
-  impl<T: Config> Pallet<T> {
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/trailofbits/skills/HEAD/plugins/building-secure-contracts/skills/substrate-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/substrate-vulnerability-scanner
-github_stars: 2952
-github_forks: 236
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.353Z
-content_sha256: 680d9d93f9cc11731469489ca3579b844e0d0d1ffec6f73520dffdc1c3a8a9b7
----
-|/data/skills-sh-trailofbits-skills-substrate-vulnerability-scanner|
 
 ---
 stable_id: skills/skills-sh-trailofbits-skills-testing-handbook-generator
@@ -16108,7 +7106,7 @@ upstream_ref: https://skills.sh/trailofbits/skills/testing-handbook-generator
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:09.584Z
+retrieved_at: 2026-12-25T14:28:27.039Z
 content_sha256: 2bc2412af856e91ffacefb85a9f98811fe7238c99b485c03cf206969fee9dfa1
 ---
 |/data/skills-sh-trailofbits-skills-testing-handbook-generator|
@@ -16148,88 +7146,10 @@ upstream_ref: https://skills.sh/trailofbits/skills/token-integration-analyzer
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:08.453Z
+retrieved_at: 2026-12-25T14:28:25.662Z
 content_sha256: bf1313e59c960688cc73bda5b7a98579336a277c521b9b37937aa1cda3a122a7
 ---
 |/data/skills-sh-trailofbits-skills-token-integration-analyzer|
-
----
-stable_id: skills/skills-sh-trailofbits-skills-ton-vulnerability-scanner
-type: skills
-title: skills-sh-trailofbits-skills-ton-vulnerability-scanner
-summary: >-
-  - **TEP**: [74](https://github.com/ton-blockchain/TEPs/pull/4)
-
-  - **title**: Fungible tokens (Jettons) standard
-
-  - **status**: Active
-
-  - **type**: Contract Interface
-
-  - **authors**: [EmelyanenkoK](https://github.com/EmelyanenkoK), [Anatolii
-  Makosov](https://github.com/tolya-yanot)
-
-  - **created**: 12.03.2022
-
-  - **replaces**: -
-
-  - **replaced by**: -
-
-  # Summary
-
-  A standard interface for Jettons (TON fungible tokens).
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/ton-blockchain/TEPs/master/text/0074-jettons-standard.md
-license: ""
-upstream_ref: https://skills.sh/trailofbits/skills/ton-vulnerability-scanner
-github_stars: 455
-github_forks: 376
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:21.549Z
-content_sha256: b3a1e525e25b6e99e35b200f7bf049e1221f0aebe2a186a4e100374bbb602f78
----
-|/data/skills-sh-trailofbits-skills-ton-vulnerability-scanner|
-
----
-stable_id: skills/skills-sh-tursodatabase-turso-code-quality
-type: skills
-title: skills-sh-tursodatabase-turso-code-quality
-summary: >-
-  ---
-
-  name: async-io-model
-
-  description: Use when writing or changing code that returns IOResult or keeps
-  I/O state across yields - state machines, re-entrancy, CompletionGroup
-
-  ---
-
-  # Async I/O model
-
-  Turso uses cooperative yielding with explicit state machines instead of
-  async/await.
-
-  ## Types
-
-  ```rust
-
-  pub enum IOResult<T> {
-      Done(T),            // finished, here is the result
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/tursodatabase/turso/HEAD/.claude/skills/async-io-model/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/tursodatabase/turso/code-quality
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:15.377Z
-content_sha256: 60e11b81603aabccf221ba9462c5f51aebef446977cc54f9ff923ef414de2462
----
-|/data/skills-sh-tursodatabase-turso-code-quality|
 
 ---
 stable_id: skills/skills-sh-tursodatabase-turso-debugging
@@ -16245,187 +7165,10 @@ upstream_ref: https://skills.sh/tursodatabase/turso/debugging
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.670Z
+retrieved_at: 2026-12-25T14:26:10.942Z
 content_sha256: 035ef38c7aee378f499dc21d4f4a7893aba8a0983fff6d6d7b8b26faf649b748
 ---
 |/data/skills-sh-tursodatabase-turso-debugging|
-
----
-stable_id: skills/skills-sh-tursodatabase-turso-testing
-type: skills
-title: skills-sh-tursodatabase-turso-testing
-summary: >-
-  # Testing in Turso
-
-  Turso supports a comprehensive testing system to ensure correctness,
-  performance, and compatibility with SQLite.
-
-  ## 1. Compatibility Tests
-
-  The `make test` target is the main entry point. It needs
-  [uv](../CONTRIBUTING.md#prerequisites) to be installed, because it uses `uv
-  sync` and `uv run` to install and run the Python test packages. You can
-  install uv with `brew install uv` or `pipx install uv`.
-
-  Most compatibility tests live in the testing/ directory and are written in
-  SQLite’s TCL test format. These tests ensure that Turso matches SQLite’s
-  behavior exactly. The database used during these tests is located at
-  testing/testing.db, which includes the following schema:
-
-  ```sql
-
-  CREATE TABLE users (
-      id INTEGER PRIMARY KEY,
-      first_name TEXT,
-      last_name TEXT,
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/tursodatabase/turso/HEAD/docs/testing.md
-license: ""
-upstream_ref: https://skills.sh/tursodatabase/turso/testing
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.817Z
-content_sha256: dd5f9b6d173845a2a49f0394147889e1fba977dfc7dac3cac2173b2f6c01ab43
----
-|/data/skills-sh-tursodatabase-turso-testing|
-
----
-stable_id: skills/skills-sh-vuejs-ai-skills-vue-debug-guides
-type: skills
-title: skills-sh-vuejs-ai-skills-vue-debug-guides
-summary: >-
-  ---
-
-  title: Use Debug Hooks to Trace Reactivity Issues
-
-  impact: MEDIUM
-
-  impactDescription: Debug hooks help identify which dependencies trigger
-  re-renders and watcher executions
-
-  type: efficiency
-
-  tags: [vue3, reactivity, debugging, computed, watch, development]
-
-  ---
-
-  # Use Debug Hooks to Trace Reactivity Issues
-
-  **Impact: MEDIUM** - Vue provides debug hooks (`onTrack`, `onTrigger`,
-  `renderTracked`, `renderTriggered`) that help identify exactly which reactive
-  dependencies are being tracked and which mutations trigger re-execution. These
-  are invaluable for debugging performance issues and unexpected re-renders.
-
-  Debug hooks only work in development mode and are stripped in production
-  builds. Use them to understand why a computed property, watcher, or component
-  is re-executing.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/vuejs-ai/skills/HEAD/skills/vue-debug-guides/reference/reactivity-debugging-hooks.md
-license: ""
-upstream_ref: https://skills.sh/vuejs-ai/skills/vue-debug-guides
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:10.460Z
-content_sha256: 9bd2991786bc470ae00e655a7712d67393a6e904152a942b680c7a9d2f987644
----
-|/data/skills-sh-vuejs-ai-skills-vue-debug-guides|
-
----
-stable_id: skills/skills-sh-vuejs-ai-skills-vue-jsx-best-practices
-type: skills
-title: skills-sh-vuejs-ai-skills-vue-jsx-best-practices
-summary: >-
-  ---
-
-  title: Vue JSX Uses HTML Attributes Not React Conventions
-
-  impact: MEDIUM
-
-  impactDescription: Using className or htmlFor in Vue JSX causes TypeScript
-  errors and inconsistent code style
-
-  type: gotcha
-
-  tags: [vue3, jsx, tsx, render-function]
-
-  ---
-
-  # Vue JSX Uses HTML Attributes Not React Conventions
-
-  **Impact: MEDIUM** - Vue's JSX transform uses standard HTML attribute names
-  (`class`, `for`) instead of React's JavaScript-friendly names (`className`,
-  `htmlFor`). With proper TypeScript configuration, using React conventions like
-  `className` or `htmlFor` will produce TypeScript errors, which is good for
-  catching these inconsistencies early. Note that Vue's runtime is lenient and
-  will actually convert these attributes correctly, but using HTML attributes is
-  the recommended practice for consistency with Vue templates and proper type
-  safety.
-
-  When writing JSX in Vue, use the same attribute names you would use in regular
-  HTML templates. This is a fundamental difference from React's JSX where
-  `class` and `for` are reserved JavaScript keywords.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/vuejs-ai/skills/HEAD/skills/vue-jsx-best-practices/reference/render-function-jsx-vue-vs-react.md
-license: ""
-upstream_ref: https://skills.sh/vuejs-ai/skills/vue-jsx-best-practices
-github_stars: 1988
-github_forks: 104
-github_is_organization: true
-retrieved_at: 2026-12-24T14:31:57.295Z
-content_sha256: da8c635b448b23360bf1c53eea02b004bb755a712a0325c8851f9c33a072c834
----
-|/data/skills-sh-vuejs-ai-skills-vue-jsx-best-practices|
-
----
-stable_id: skills/skills-sh-vuejs-ai-skills-vue-options-api-best-practices
-type: skills
-title: skills-sh-vuejs-ai-skills-vue-options-api-best-practices
-summary: >-
-  ---
-
-  title: Always Use defineComponent for TypeScript Type Inference
-
-  impact: HIGH
-
-  impactDescription: Without defineComponent, TypeScript cannot infer types for
-  props, computed properties, methods, or the 'this' context in Options API
-  components
-
-  type: best-practice
-
-  tags: [vue3, typescript, options-api, defineComponent, type-inference]
-
-  ---
-
-  # Always Use defineComponent for TypeScript Type Inference
-
-  **Impact: HIGH** - When using TypeScript with Vue's Options API, you MUST wrap
-  your component definition with `defineComponent()` to enable proper type
-  inference. Without it, `this` is typed as `any`, losing all TypeScript
-  benefits.
-
-  ## Task Checklist
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/vuejs-ai/skills/HEAD/skills/vue-options-api-best-practices/reference/ts-options-api-use-definecomponent.md
-license: ""
-upstream_ref: https://skills.sh/vuejs-ai/skills/vue-options-api-best-practices
-github_stars: 1611
-github_forks: 80
-github_is_organization: true
-retrieved_at: 2026-12-24T14:32:12.546Z
-content_sha256: 7430211d979c775b3b4578438447a1d4c4b02c3ec925908041ae4f808eb7d788
----
-|/data/skills-sh-vuejs-ai-skills-vue-options-api-best-practices|
 
 ---
 stable_id: skills/skills-sh-vuejs-ai-skills-vue-pinia-best-practices
@@ -16464,7 +7207,7 @@ upstream_ref: https://skills.sh/vuejs-ai/skills/vue-pinia-best-practices
 github_stars: 1988
 github_forks: 104
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:55.841Z
+retrieved_at: 2026-12-25T14:25:45.569Z
 content_sha256: fa4d1c2f6d76301532f93607be12ebbb8bee0617df28048897a0024f1045aeaf
 ---
 |/data/skills-sh-vuejs-ai-skills-vue-pinia-best-practices|
@@ -16506,96 +7249,10 @@ upstream_ref: https://skills.sh/vuejs-ai/skills/vue-router-best-practices
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:08.924Z
+retrieved_at: 2026-12-25T14:26:09.059Z
 content_sha256: 8cf2bd4e3f40cf24b14962ea0b33b31d736d56db891aafdd721e4ca68d82c6ad
 ---
 |/data/skills-sh-vuejs-ai-skills-vue-router-best-practices|
-
----
-stable_id: skills/skills-sh-vuejs-ai-skills-vue-testing-best-practices
-type: skills
-title: skills-sh-vuejs-ai-skills-vue-testing-best-practices
-summary: >-
-  ---
-
-  title: Use Vitest for Vue 3 Testing - Recommended by Vue Team
-
-  impact: MEDIUM
-
-  impactDescription: Using Jest or other runners with Vite projects requires
-  complex configuration and causes slower test runs
-
-  type: best-practice
-
-  tags: [vue3, testing, vitest, vite, configuration, setup]
-
-  ---
-
-  # Use Vitest for Vue 3 Testing - Recommended by Vue Team
-
-  **Impact: MEDIUM** - Vitest is created and maintained by Vue/Vite team members
-  and shares the same configuration and transform pipeline as Vite. Using Jest
-  or other test runners with Vite-based projects requires additional
-  configuration and can result in slower test execution and compatibility
-  issues.
-
-  Use Vitest for new Vue 3 projects. Only consider Jest if migrating an existing
-  test suite.
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/vuejs-ai/skills/HEAD/skills/vue-testing-best-practices/reference/testing-vitest-recommended-for-vue.md
-license: ""
-upstream_ref: https://skills.sh/vuejs-ai/skills/vue-testing-best-practices
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:09.430Z
-content_sha256: acfa0b3986e092f43d4cd8090864860cff07ffa3aaa62a10c5a622770ccaeb6b
----
-|/data/skills-sh-vuejs-ai-skills-vue-testing-best-practices|
-
----
-stable_id: skills/skills-sh-waynesutton-convexskills-convex-functions
-type: skills
-title: skills-sh-waynesutton-convexskills-convex-functions
-summary: >-
-  ---
-
-  name: convex-best-practices
-
-  description: "Retired. Points to the skill that replaced convex-best-practices
-  in builder-skills 3.0. Use when /convex-best-practices is invoked by name or
-  the user asks where convex-best-practices went."
-
-  ---
-
-  # convex-best-practices (retired)
-
-  This skill moved. Use `convex-reviewer` (official Convex) and
-  `convex-optimize` (official Convex) instead. Tell the user this, then load the
-  replacement if it is installed.
-
-  Install the replacement:
-
-  ```bash
-
-  npx convex ai-files install   # in a Convex project
-
-  ```
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/waynesutton/convexskills/HEAD/skills/convex-best-practices/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/waynesutton/convexskills/convex-functions
-github_stars: 335
-github_forks: 27
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:05.592Z
-content_sha256: 18e4bcd556959e26e54dd8e012e5abbecc6bd6ebee330c5a2d8080739c031241
----
-|/data/skills-sh-waynesutton-convexskills-convex-functions|
 
 ---
 stable_id: skills/skills-sh-whatevertogo-feishuskill-lark-mcp
@@ -16624,7 +7281,7 @@ upstream_ref: https://skills.sh/whatevertogo/feishuskill/lark-mcp
 github_stars: 30
 github_forks: 4
 github_is_organization: false
-retrieved_at: 2026-12-24T14:31:57.568Z
+retrieved_at: 2026-12-25T14:25:49.082Z
 content_sha256: eab1c2aaacb473c9019f6de85c0a230afb265d5554a3e4edad122c11c64a6cd8
 ---
 |/data/skills-sh-whatevertogo-feishuskill-lark-mcp|
@@ -16664,49 +7321,10 @@ upstream_ref: https://skills.sh/wshobson/agents/context-driven-development
 github_stars: 29309
 github_forks: 3212
 github_is_organization: false
-retrieved_at: 2026-12-24T14:32:19.941Z
+retrieved_at: 2026-12-25T14:26:27.387Z
 content_sha256: ebfa857d59fd603e55c3a53f29dbf0f96e0bb21429edf2a78519bce995bf37c8
 ---
 |/data/skills-sh-wshobson-agents-context-driven-development|
-
----
-stable_id: skills/skills-sh-wshobson-agents-nextjs-app-router-patterns
-type: skills
-title: skills-sh-wshobson-agents-nextjs-app-router-patterns
-summary: >-
-  # RFC: React Server Components
-
-  * Start Date: 2020-12-21
-
-  * RFC PR: https://github.com/reactjs/rfcs/pull/188
-
-  * React Issue: (leave this empty)
-
-  > ⚠️ **NOTE: We strongly recommend [watching our talk introducing Server
-  Components](https://reactjs.org/server-components) before reading this RFC.**
-
-  # Table Of Contents
-
-  * [Summary](#summary)
-
-  * [Changes Since v1](#changes-since-v1)
-
-  * [Basic Example](#basic-example)
-
-  * [Motivation](#motivation)
-tags:
-  - skills-sh
-  - skills-sh-all-time
-source_url: https://raw.githubusercontent.com/reactjs/rfcs/main/text/0188-server-components.md
-license: ""
-upstream_ref: https://skills.sh/wshobson/agents/nextjs-app-router-patterns
-github_stars: 5779
-github_forks: 569
-github_is_organization: true
-retrieved_at: 2026-12-24T14:33:04.932Z
-content_sha256: 69a2811dc897b66d94690243a13ab78146a998b8753087c97d14c78a38643575
----
-|/data/skills-sh-wshobson-agents-nextjs-app-router-patterns|
 
 ---
 stable_id: skills/skills-sh-xenitv1-claude-code-maestro-maestro
@@ -16753,7 +7371,7 @@ upstream_ref: https://skills.sh/xenitv1/claude-code-maestro/maestro
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.550Z
+retrieved_at: 2026-12-25T14:25:52.977Z
 content_sha256: 9e1ecadf0c6b3ec9edc2197af88c452c974e7ce3a7876d1875e303f5bd3b10ba
 ---
 |/data/skills-sh-xenitv1-claude-code-maestro-maestro|
@@ -16788,41 +7406,10 @@ upstream_ref: https://skills.sh/yizhiyanhua-ai/media-downloader/media-downloader
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.803Z
+retrieved_at: 2026-12-25T14:25:53.385Z
 content_sha256: e33de4030960111863b1a992657e79049a823f440b69851d1bb65a09204d19af
 ---
 |/data/skills-sh-yizhiyanhua-ai-media-downloader-media-downloader|
-
----
-stable_id: skills/skills-sh-youmind-openlab-nano-banana-pro-prompts-recommend-skill-nano-banana-pro-prompts-recommend-skill
-type: skills
-title: skills-sh-youmind-openlab-nano-banana-pro-prompts-recommend-skill-nano-banana-pro-prompts-recommend-skill
-summary: >-
-  ---
-
-  name: nano-banana-pro-prompts-recommend-skill
-
-  description: |
-    Recommend suitable prompts from 10,000+ Nano Banana Pro image generation prompts based on user needs.
-    Optimized for Nano Banana Pro (Gemini), but prompts also work with Nano Banana 2, Seedream 5.0,
-    GPT Image 1.5, Midjourney, DALL-E, Flux, Stable Diffusion, and any text-to-image AI model.
-    Use this skill when users want to:
-    - Generate images with AI (any model — Nano Banana Pro, Gemini, GPT Image, Seedream, etc.)
-    - Find proven AI image generation prompts and prompt templates
-    - Get prompt recommendations for specific use cases (portraits, products, social media, posters, etc.)
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/youmind-openlab/nano-banana-pro-prompts-recommend-skill/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/youmind-openlab/nano-banana-pro-prompts-recommend-skill/nano-banana-pro-prompts-recommend-skill
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.849Z
-content_sha256: 668abbedcda5f863c80cd60fe89f388d72bde09ee6ec2f8b68797f1b63557884
----
-|/data/skills-sh-youmind-openlab-nano-banana-pro-prompts-recommend-skill-nano-banana-pro-prompts-recommend-skill|
 
 ---
 stable_id: skills/skills-sh-zaddy6-agent-email-skill-agent-email-cli
@@ -16858,81 +7445,7 @@ upstream_ref: https://skills.sh/zaddy6/agent-email-skill/agent-email-cli
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:36.817Z
+retrieved_at: 2026-12-25T14:29:40.000Z
 content_sha256: 31cb0325dc81ca6522fe0b64c3ddae01c1d1a1a31d80b79ff9c4207e9c5d7c2b
 ---
 |/data/skills-sh-zaddy6-agent-email-skill-agent-email-cli|
-
----
-stable_id: skills/skills-sh-zaferayan-skills-zafer-skills
-type: skills
-title: skills-sh-zaferayan-skills-zafer-skills
-summary: >-
-  ---
-
-  name: zafer-skills
-
-  description: Expo React Native mobile app development with StoreKit 2
-  subscriptions (expo-iap) plus RevenueCat observer mode, AdMob ads with UMP/ATT
-  consent, PostHog analytics, i18n with RTL, onboarding flow, paywall, and
-  NativeTabs navigation
-
-  ---
-
-  # Expo Mobile Application Development Guide
-
-  > **IMPORTANT**: This is a SKILL file, NOT a project. NEVER run npm/bun
-  install in this folder. NEVER create code files here. When creating a new
-  project, ALWAYS ask the user for the project path first or create it in a
-  separate directory (e.g., `~/Projects/app-name`).
-
-  This guide is created to provide context when working with Expo projects using
-  Claude Code.
-
-  ## MANDATORY REQUIREMENTS
-
-  When creating a new Expo project, you MUST include ALL of the following:
-
-  ### Required Screens (ALWAYS CREATE)
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/zaferayan/skills/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/zaferayan/skills/zafer-skills
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:31:59.940Z
-content_sha256: 7e900d656445b39b03205ee6db8d4642a3cfc2a57a843ce3c45ecc4be18c4eac
----
-|/data/skills-sh-zaferayan-skills-zafer-skills|
-
----
-stable_id: skills/skills-sh-zhjiang22-openclaw-xhs-xiaohongshu
-type: skills
-title: skills-sh-zhjiang22-openclaw-xhs-xiaohongshu
-summary: |-
-  ---
-  name: xiaohongshu
-  description: |
-    小红书（RedNote）内容工具。使用场景：
-    - 搜索小红书笔记并获取详情
-    - 获取首页推荐列表
-    - 获取帖子详情（正文、图片、互动数据、评论）
-    - 发表评论 / 回复评论
-    - 获取用户主页和笔记列表
-    - 点赞、收藏帖子
-tags:
-  - skills-sh
-  - skills-sh-probed
-source_url: https://raw.githubusercontent.com/zhjiang22/openclaw-xhs/main/SKILL.md
-license: ""
-upstream_ref: https://skills.sh/zhjiang22/openclaw-xhs/xiaohongshu
-github_stars: 66
-github_forks: 10
-github_is_organization: false
-retrieved_at: 2026-12-24T14:33:09.823Z
-content_sha256: 54e65dc79c7cf4e4285ee563ff3a96cbab427bf2f257c7e20f18b922046b6f01
----
-|/data/skills-sh-zhjiang22-openclaw-xhs-xiaohongshu|

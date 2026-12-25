@@ -32,6 +32,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/agent-tools
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-24T14:31:47.764Z
+retrieved_at: 2026-12-25T14:25:33.175Z
 content_sha256: 21c0fcc4fa9e27bea519f1fdf4d064cab32d1e2cccc8d7fd9a4b18b45b978099
 ---

@@ -3,7 +3,7 @@
 | Category | Search & Research |
 | --- | --- |
 | Slug | search-research |
-| Count | 11 |
+| Count | 6 |
 
 ---
 stable_id: skills/knowledge-work-plugins-bio-research-skills-instrument-data-to-allotrope-skill
@@ -29,65 +29,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.302Z
+retrieved_at: 2026-12-25T14:26:03.877Z
 content_sha256: 6167bf1731e568b63110a8f27e987cfe386f44e64cd2d78d9080d5d7628a79c5
 ---
 |/data/knowledge-work-plugins-bio-research-skills-instrument-data-to-allotrope-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-nextflow-development-skill
-type: skills
-title: nextflow-development
-summary: Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on
-  sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data—either
-  local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow,
-  FASTQ analysis, variant calling, gene expression, differential expression, GEO
-  reanalysis, GSE/GSM/SRR accessions, or samplesheet creation.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/nextflow-development/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/nextflow-development/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.409Z
-content_sha256: f30017df5d499427a701ec6cedfc5c9948ca3bd04ee1a2b6a585a29cd93ad0d7
----
-|/data/knowledge-work-plugins-bio-research-skills-nextflow-development-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-scientific-problem-selection-skill
-type: skills
-title: scientific-problem-selection
-summary: This skill should be used when scientists need help with research
-  problem selection, project ideation, troubleshooting stuck projects, or
-  strategic scientific decisions. Use this skill when users ask to pitch a new
-  research idea, work through a project problem, evaluate project risks, plan
-  research strategy, navigate decision trees, or get help choosing what
-  scientific problem to work on. Typical requests include "I have an idea for a
-  project", "I'm stuck on my research", "help me evaluate this project", "what
-  should I work on", or "I need strategic advice about my research".
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/scientific-problem-selection/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/scientific-problem-selection/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.565Z
-content_sha256: 9ec99e3e5b2f4cd7474ef2bb8a1b10ee1f97dbe688c7723c7ec0b18deb8ff0f4
----
-|/data/knowledge-work-plugins-bio-research-skills-scientific-problem-selection-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-bio-research-skills-scvi-tools-skill
@@ -115,7 +60,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.459Z
+retrieved_at: 2026-12-25T14:26:04.272Z
 content_sha256: 03a69b32b77db86afe5f87b75db2ae4c92b03b6e9e16e2c5e66cde2d4ad9c5bc
 ---
 |/data/knowledge-work-plugins-bio-research-skills-scvi-tools-skill|
@@ -141,35 +86,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:06.525Z
+retrieved_at: 2026-12-25T14:26:04.520Z
 content_sha256: 49cb573916deec6fcf6cc2cb1b573469cbc8c34b84326597ce2db22d0202393f
 ---
 |/data/knowledge-work-plugins-bio-research-skills-single-cell-rna-qc-skill|
-
----
-stable_id: skills/knowledge-work-plugins-bio-research-skills-start-skill
-type: skills
-title: start
-summary: Set up your bio-research environment and explore available tools. Use
-  when first getting oriented with the plugin, checking which literature,
-  drug-discovery, or visualization MCP servers are connected, or surveying
-  available analysis skills before starting a new project.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-bio-research
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/bio-research/skills/start/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/bio-research/skills/start/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:33:02.569Z
-content_sha256: 6016fe5c28952feef14ac851134b35b56a1c86614d9163d21fb82205d7e7694b
----
-|/data/knowledge-work-plugins-bio-research-skills-start-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-digest-skill
@@ -191,34 +111,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.807Z
+retrieved_at: 2026-12-25T14:28:21.190Z
 content_sha256: d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-digest-skill|
-
----
-stable_id: skills/knowledge-work-plugins-enterprise-search-skills-knowledge-synthesis-skill
-type: skills
-title: knowledge-synthesis
-summary: Combines search results from multiple sources into coherent,
-  deduplicated answers with source attribution. Handles confidence scoring based
-  on freshness and authority, and summarizes large result sets effectively.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-enterprise-search
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/enterprise-search/skills/knowledge-synthesis/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/enterprise-search/skills/knowledge-synthesis/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.230Z
-content_sha256: 8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6
----
-|/data/knowledge-work-plugins-enterprise-search-skills-knowledge-synthesis-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-search-skill
@@ -240,35 +136,10 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:33:04.748Z
+retrieved_at: 2026-12-25T14:28:20.969Z
 content_sha256: 5330512ac1f71c4526a7cb8a072902053220a924db052fbace20d584d7cf1d52
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-search-skill|
-
----
-stable_id: skills/knowledge-work-plugins-enterprise-search-skills-search-strategy-skill
-type: skills
-title: search-strategy
-summary: Query decomposition and multi-source search orchestration. Breaks
-  natural language questions into targeted searches per source, translates
-  queries into source-specific syntax, ranks results by relevance, and handles
-  ambiguity and fallback strategies.
-tags:
-  - source-knowledge-work-plugins
-  - plugin-enterprise-search
-  - plugin-component-skills
-  - plugin-skill
-  - category-search-research
-source_url: https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/enterprise-search/skills/search-strategy/SKILL.md
-license: ""
-upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/enterprise-search/skills/search-strategy/SKILL.md
-github_stars: null
-github_forks: null
-github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.284Z
-content_sha256: 71d5ba2d219a72d696e079885cba2fb5455ba5da6b1404491f8b945bdd8694c6
----
-|/data/knowledge-work-plugins-enterprise-search-skills-search-strategy-skill|
 
 ---
 stable_id: skills/knowledge-work-plugins-enterprise-search-skills-source-management-skill
@@ -289,7 +160,7 @@ upstream_ref: https://github.com/anthropics/knowledge-work-plugins/blob/main/ent
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-24T14:32:07.191Z
+retrieved_at: 2026-12-25T14:26:06.099Z
 content_sha256: 221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d
 ---
 |/data/knowledge-work-plugins-enterprise-search-skills-source-management-skill|
