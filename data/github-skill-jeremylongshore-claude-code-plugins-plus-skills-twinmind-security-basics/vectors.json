@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "github-skill-jeremylongshore-claude-code-plugins-plus-skills-twinmind-security-basics",
-  "generated_at": "2026-12-25T14:29:51.001Z",
+  "generated_at": "2026-12-26T13:56:25.095Z",
   "records": [
     {
       "id": "skills/github-skill-jeremylongshore-claude-code-plugins-plus-skills-twinmind-security-basics#head",
@@ -21,8 +21,8 @@
           "github-repo-claude-code-plugins-plus-skills"
         ],
         "source_url": "https://raw.githubusercontent.com/jeremylongshore/claude-code-plugins-plus-skills/main/plugins/saas-packs/twinmind-pack/skills/twinmind-security-basics/SKILL.md",
-        "retrieved_at": "2026-12-25T14:29:51.001Z",
-        "content_sha256": "0861b68f408fd4fd76a05df3566760ff279d9a30ff91cc3de1656ad51cf31d0e"
+        "retrieved_at": "2026-12-26T13:56:25.095Z",
+        "content_sha256": "8c05b538bfee259048ce24fc4aca61c2ff19e0fa23f5fb2cf6780fe2c15892c7"
       }
     }
   ]

@@ -34,6 +34,6 @@ upstream_ref: https://skills.sh/jimliu/baoyu-skills/baoyu-article-illustrator
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-25T14:25:55.766Z
+retrieved_at: 2026-12-26T13:53:56.728Z
 content_sha256: 9dab264a9d5a52c503432107d9d6c851480a0abb8b095d442c2838c8e357f4aa
 ---
