@@ -8,7 +8,7 @@ summary: |-
   ## Multi-Agent Orchestration
   Delegate tasks to specialized sub-agents:
   ```typescript
-  import { inference, agentTool, string } from '@inferencesh/sdk';
+  import { inference, agentTool, string } from '@maku-ai/sdk';
   const client = inference({ apiKey: 'inf_...' });
   // Define sub-agents as tools
   const researcher = agentTool('research', 'my-org/researcher@latest')
@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/javascript-sdk
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-26T13:53:43.653Z
-content_sha256: 81d7e3e42f5803e8e820edf19ca4b5e54c54ad18afa3c0be98b7d3949b8adbd8
+retrieved_at: 2026-12-28T17:23:51.109Z
+content_sha256: d505b9fc88a44916f011907fb545506544e5179af54e470fa7fa19b55a436d97
 ---

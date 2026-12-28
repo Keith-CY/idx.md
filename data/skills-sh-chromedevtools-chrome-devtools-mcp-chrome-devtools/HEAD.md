@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/chromedevtools/chrome-devtools-mcp/chrome-devtoo
 github_stars: 26831
 github_forks: 1565
 github_is_organization: true
-retrieved_at: 2026-12-26T13:54:20.775Z
+retrieved_at: 2026-12-28T17:24:21.414Z
 content_sha256: e904743cd9ca9682eb39ba138687c8e8997ec671c6b49fd25b2ca95efb921b24
 ---

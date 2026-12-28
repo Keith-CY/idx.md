@@ -8,7 +8,7 @@ summary: |-
   ## Multi-Agent Orchestration
   Delegate tasks to specialized sub-agents:
   ```python
-  from inferencesh import inference, agent_tool, string
+  from maku import inference, agent_tool, string
   client = inference(api_key="inf_...")
   # Define sub-agents as tools
   researcher = (
@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/python-sdk
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-26T13:53:43.516Z
-content_sha256: da24fe3d637d13163a570db4f0a25d840b7e61076662500826a10f80b4d4db4e
+retrieved_at: 2026-12-28T17:23:51.025Z
+content_sha256: eda6caa38bcd0cc5236c2c4eb0ea12d59ebcca5bd75cce40873795002b4125d1
 ---

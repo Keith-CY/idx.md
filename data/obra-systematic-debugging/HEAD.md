@@ -33,6 +33,6 @@ upstream_ref: https://github.com/obra/superpowers/blob/main/skills/systematic-de
 github_stars: 101712
 github_forks: 8129
 github_is_organization: false
-retrieved_at: 2026-12-26T13:53:53.090Z
+retrieved_at: 2026-12-28T17:23:58.792Z
 content_sha256: 4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
 ---

@@ -20,6 +20,6 @@ upstream_ref: https://github.com/jeremylongshore/claude-code-plugins-plus-skills
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-26T13:56:25.095Z
+retrieved_at: 2026-12-28T17:25:56.760Z
 content_sha256: 8c05b538bfee259048ce24fc4aca61c2ff19e0fa23f5fb2cf6780fe2c15892c7
 ---
