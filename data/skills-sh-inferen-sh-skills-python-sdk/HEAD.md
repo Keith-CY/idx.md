@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/python-sdk
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-28T17:23:51.025Z
+retrieved_at: 2026-12-30T14:52:45.220Z
 content_sha256: eda6caa38bcd0cc5236c2c4eb0ea12d59ebcca5bd75cce40873795002b4125d1
 ---

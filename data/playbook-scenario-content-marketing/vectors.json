@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "playbook-scenario-content-marketing",
-  "generated_at": "2026-12-28T17:25:59.751Z",
+  "generated_at": "2026-12-30T14:53:00.518Z",
   "records": [
     {
       "id": "playbooks/playbook-scenario-content-marketing#head",
@@ -19,7 +19,7 @@
           "category-marketing-sales"
         ],
         "source_url": "",
-        "retrieved_at": "2026-12-28T17:25:59.751Z",
+        "retrieved_at": "2026-12-30T14:53:00.518Z",
         "content_sha256": "d71ccd45f40f23342c317548510b1eb8bbc39f4ed6d1a889b141aa8b5a036349"
       }
     }
