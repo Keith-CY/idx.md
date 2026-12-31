@@ -1,7 +1,7 @@
 {
   "schema": "idx.md/vectors@1",
   "topic": "skills-sh-inferen-sh-skills-javascript-sdk",
-  "generated_at": "2026-12-30T14:52:45.330Z",
+  "generated_at": "2026-12-31T14:58:59.445Z",
   "records": [
     {
       "id": "skills/skills-sh-inferen-sh-skills-javascript-sdk#head",
@@ -18,7 +18,7 @@
           "skills-sh-all-time"
         ],
         "source_url": "https://raw.githubusercontent.com/inferen-sh/skills/HEAD/sdk/javascript-sdk/references/agent-patterns.md",
-        "retrieved_at": "2026-12-30T14:52:45.330Z",
+        "retrieved_at": "2026-12-31T14:58:59.445Z",
         "content_sha256": "d505b9fc88a44916f011907fb545506544e5179af54e470fa7fa19b55a436d97"
       }
     }

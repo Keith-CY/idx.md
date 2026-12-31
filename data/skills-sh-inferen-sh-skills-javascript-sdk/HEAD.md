@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/inferen-sh/skills/javascript-sdk
 github_stars: 169
 github_forks: 24
 github_is_organization: true
-retrieved_at: 2026-12-30T14:52:45.330Z
+retrieved_at: 2026-12-31T14:58:59.445Z
 content_sha256: d505b9fc88a44916f011907fb545506544e5179af54e470fa7fa19b55a436d97
 ---

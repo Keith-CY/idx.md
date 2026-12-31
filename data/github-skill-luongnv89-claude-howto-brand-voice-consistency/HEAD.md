@@ -17,6 +17,6 @@ upstream_ref: https://github.com/luongnv89/claude-howto/blob/main/03-skills/bran
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-30T14:52:28.447Z
+retrieved_at: 2026-12-31T15:02:11.229Z
 content_sha256: 322d026bb2294ba41be30c08f2665d6b3a60aeb5f9c86f089be87a3c9731ca6b
 ---

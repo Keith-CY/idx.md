@@ -37,6 +37,6 @@ upstream_ref: https://skills.sh/assistant-ui/skills/assistant-ui
 github_stars: 5
 github_forks: 2
 github_is_organization: true
-retrieved_at: 2026-12-30T14:48:46.639Z
+retrieved_at: 2026-12-31T14:59:33.858Z
 content_sha256: f79bc736f739e546657a34c1ba850009bd505489236920784445b4268ea99d13
 ---

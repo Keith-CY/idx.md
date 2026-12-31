@@ -22,6 +22,6 @@ upstream_ref: https://skills.sh/axtonliu/axton-obsidian-visual-skills/excalidraw
 github_stars: null
 github_forks: null
 github_is_organization: null
-retrieved_at: 2026-12-30T14:51:02.064Z
+retrieved_at: 2026-12-31T15:01:05.417Z
 content_sha256: fad20b2be4d7dd0672e4ad37cda861292b42808a4743266f49145705a78119e7
 ---
